@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 500" width="380" height="500">
+  <style>
+    .logo-text { fill: #555555; font-family: 'Arial', sans-serif; font-weight: bold; }
+    .logo-b { fill: none; stroke: #14B5AB; stroke-width: 8; }
+  </style>
+  
+  <!-- Stylized B logo -->
+  <path class="logo-b" d="M50 50 C50 50, 200 50, 280 100 C360 150, 330 250, 280 300 C230 350, 150 340, 130 330 C110 320, 100 310, 100 310 C100 310, 180 320, 230 360 C280 400, 300 450, 280 500 C260 550, 200 580, 150 580 C100 580, 50 550, 50 500 L50 50 Z" transform="scale(0.65) translate(30, -10)"/>
+  
+  <!-- Inner details of the B -->
+  <path class="logo-b" d="M120 150 C120 150, 150 150, 180 170 C210 190, 210 230, 180 250 C150 270, 120 270, 120 270" transform="scale(0.65) translate(30, -10)"/>
+  <path class="logo-b" d="M120 330 C120 330, 160 330, 190 350 C220 370, 220 410, 190 430 C160 450, 120 450, 120 450" transform="scale(0.65) translate(30, -10)"/>
+  
+  <!-- BRAVE text -->
+  <text class="logo-text" x="50" y="480" font-size="60" letter-spacing="5">BRAVE</text>
+</svg>

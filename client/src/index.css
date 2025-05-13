@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 20 14.3% 4.1%;
+  --muted: 60 4.8% 95.9%;
+  --muted-foreground: 25 5.3% 44.7%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 20 14.3% 4.1%;
+  --card: 0 0% 100%;
+  --card-foreground: 20 14.3% 4.1%;
+  --border: 20 5.9% 90%;
+  --input: 20 5.9% 90%;
+  --primary: 174 81% 39%;  /* BRAVE teal */
+  --primary-foreground: 211 100% 99%;
+  --secondary: 60 4.8% 95.9%;
+  --secondary-foreground: 24 9.8% 10%;
+  --accent: 60 4.8% 95.9%;
+  --accent-foreground: 24 9.8% 10%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 60 9.1% 97.8%;
+  --ring: 174 81% 39%;
+  --radius: 0.5rem;
+
+  /* BRAVE specific colors */
+  --brave-teal: 174 81% 39%;
+  --brave-teal-dark: 174 81% 30%;
+  --brave-gray: 0 0% 20%;
+  --brave-light-gray: 0 0% 96%;
+  --brave-orange: 24 100% 70%;
+}
+
+.dark {
+  --background: 240 10% 3.9%;
+  --foreground: 0 0% 98%;
+  --muted: 240 3.7% 15.9%;
+  --muted-foreground: 240 5% 64.9%;
+  --popover: 240 10% 3.9%;
+  --popover-foreground: 0 0% 98%;
+  --card: 240 10% 3.9%;
+  --card-foreground: 0 0% 98%;
+  --border: 240 3.7% 15.9%;
+  --input: 240 3.7% 15.9%;
+  --primary: 174 81% 39%;
+  --primary-foreground: 211 100% 99%;
+  --secondary: 240 3.7% 15.9%;
+  --secondary-foreground: 0 0% 98%;
+  --accent: 240 3.7% 15.9%;
+  --accent-foreground: 0 0% 98%;
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 0 0% 98%;
+  --ring: 240 4.9% 83.9%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-open-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-montserrat font-bold;
+  }
+
+  /* Nav link styles */
+  .nav-link {
+    @apply relative text-brave-gray hover:text-brave-teal transition-colors duration-300;
+  }
+
+  .nav-link::after {
+    content: '';
+    @apply absolute w-0 h-0.5 bg-brave-teal bottom-[-4px] left-0 transition-all duration-300;
+  }
+
+  .nav-link:hover::after, .nav-link.active::after {
+    @apply w-full;
+  }
+}
+
+@layer utilities {
+  .font-montserrat {
+    font-family: 'Montserrat', sans-serif;
+  }
+
+  .font-open-sans {
+    font-family: 'Open Sans', sans-serif;
+  }
+
+  .bg-brave-teal {
+    background-color: hsl(var(--brave-teal));
+  }
+
+  .bg-brave-teal-dark {
+    background-color: hsl(var(--brave-teal-dark));
+  }
+
+  .bg-brave-gray {
+    background-color: hsl(var(--brave-gray));
+  }
+
+  .bg-brave-light-gray {
+    background-color: hsl(var(--brave-light-gray));
+  }
+
+  .bg-brave-orange {
+    background-color: hsl(var(--brave-orange));
+  }
+
+  .text-brave-teal {
+    color: hsl(var(--brave-teal));
+  }
+
+  .text-brave-teal-dark {
+    color: hsl(var(--brave-teal-dark));
+  }
+
+  .text-brave-gray {
+    color: hsl(var(--brave-gray));
+  }
+
+  .btn-brave {
+    @apply transition-all duration-300;
+  }
+
+  .btn-brave:hover {
+    @apply transform -translate-y-0.5 shadow-md;
+  }
+}
