@@ -1,4 +1,8 @@
 import { Helmet } from 'react-helmet';
+import { Calendar, MapPin, Clock } from 'lucide-react';
+import danceClub1 from "@assets/dance-club-1.jpg";
+import danceClub2 from "@assets/dance-club-2.jpg";
+import danceClub3 from "@assets/dance-club-3.jpg";
 
 const Events = () => {
   return (
@@ -14,13 +18,185 @@ const Events = () => {
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://brave-foundation.org/events" />
       </Helmet>
-      <div className="min-h-[60vh] py-16 flex items-center justify-center">
+      
+      {/* Hero Section */}
+      <div className="relative bg-brave-light-gray">
+        <div 
+          className="h-[40vh] bg-cover bg-center" 
+          style={{ 
+            backgroundImage: "url('https://images.unsplash.com/photo-1511578314322-379afb476865?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=600')" 
+          }}
+        >
+          <div className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+            <div className="container mx-auto px-4 text-center">
+              <h1 className="text-4xl md:text-6xl font-bold text-white font-montserrat mb-6">Events & Activities</h1>
+              <p className="text-xl md:text-2xl text-white max-w-3xl mx-auto">
+                Join us for inspiring workshops, dance sessions, and community gatherings
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Current Activities Section */}
+      <div className="py-16 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">Our Activities</h2>
+            <p className="text-lg max-w-3xl mx-auto">
+              BRAVE offers various programs and activities designed to empower girls through 
+              movement, creativity, and community building.
+            </p>
+          </div>
+
+          {/* Dance Club Feature */}
+          <div className="mb-16">
+            <h3 className="text-2xl font-bold mb-8 text-center font-montserrat text-brave-gray">Dance Club</h3>
+            <div className="grid md:grid-cols-3 gap-8 mb-8">
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <img 
+                  src={danceClub1} 
+                  alt="BRAVE Dance Club - Group Performance" 
+                  className="w-full h-64 object-cover"
+                />
+                <div className="p-4 bg-brave-light-gray">
+                  <h4 className="font-semibold mb-2">Creative Expression</h4>
+                  <p className="text-sm">
+                    Our dance sessions encourage girls to express themselves through movement and build confidence.
+                  </p>
+                </div>
+              </div>
+              
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <img 
+                  src={danceClub2} 
+                  alt="BRAVE Dance Club - Floor Work" 
+                  className="w-full h-64 object-cover"
+                />
+                <div className="p-4 bg-brave-light-gray">
+                  <h4 className="font-semibold mb-2">Strength & Flexibility</h4>
+                  <p className="text-sm">
+                    Dance classes help build physical strength, flexibility, and body awareness.
+                  </p>
+                </div>
+              </div>
+              
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <img 
+                  src={danceClub3} 
+                  alt="BRAVE Dance Club - Solo Performance" 
+                  className="w-full h-64 object-cover"
+                />
+                <div className="p-4 bg-brave-light-gray">
+                  <h4 className="font-semibold mb-2">Individual Growth</h4>
+                  <p className="text-sm">
+                    Each girl develops her own style while learning to perform with confidence.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Upcoming Events Section */}
+      <div className="py-16 bg-brave-light-gray">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">Upcoming Events</h2>
+            <p className="text-lg max-w-3xl mx-auto">
+              Stay tuned for announcements about workshops, performances, and community events.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {/* Event Card 1 */}
+            <div className="bg-white rounded-lg shadow-lg p-6">
+              <div className="flex items-center mb-4">
+                <Calendar className="h-6 w-6 text-brave-teal mr-2" />
+                <span className="text-brave-teal font-semibold">Weekly Sessions</span>
+              </div>
+              <h3 className="text-xl font-bold mb-3 font-montserrat">Dance Club</h3>
+              <p className="text-gray-600 mb-4">
+                Join our regular dance sessions where girls learn choreography, build confidence, and express creativity.
+              </p>
+              <div className="flex items-center text-sm text-gray-500 mb-2">
+                <Clock className="h-4 w-4 mr-1" />
+                <span>Saturdays, 2:00 PM - 4:00 PM</span>
+              </div>
+              <div className="flex items-center text-sm text-gray-500">
+                <MapPin className="h-4 w-4 mr-1" />
+                <span>BRAVE Community Center</span>
+              </div>
+            </div>
+
+            {/* Event Card 2 */}
+            <div className="bg-white rounded-lg shadow-lg p-6">
+              <div className="flex items-center mb-4">
+                <Calendar className="h-6 w-6 text-brave-teal mr-2" />
+                <span className="text-brave-teal font-semibold">Monthly</span>
+              </div>
+              <h3 className="text-xl font-bold mb-3 font-montserrat">Leadership Workshops</h3>
+              <p className="text-gray-600 mb-4">
+                Interactive sessions focused on building leadership skills, public speaking, and confidence.
+              </p>
+              <div className="flex items-center text-sm text-gray-500 mb-2">
+                <Clock className="h-4 w-4 mr-1" />
+                <span>First Saturday of each month</span>
+              </div>
+              <div className="flex items-center text-sm text-gray-500">
+                <MapPin className="h-4 w-4 mr-1" />
+                <span>Various locations</span>
+              </div>
+            </div>
+
+            {/* Event Card 3 */}
+            <div className="bg-white rounded-lg shadow-lg p-6 md:col-span-2 lg:col-span-1">
+              <div className="flex items-center mb-4">
+                <Calendar className="h-6 w-6 text-brave-teal mr-2" />
+                <span className="text-brave-teal font-semibold">Special Events</span>
+              </div>
+              <h3 className="text-xl font-bold mb-3 font-montserrat">Community Performances</h3>
+              <p className="text-gray-600 mb-4">
+                Showcase events where our girls perform and share their stories with the broader community.
+              </p>
+              <div className="flex items-center text-sm text-gray-500 mb-2">
+                <Clock className="h-4 w-4 mr-1" />
+                <span>Quarterly events</span>
+              </div>
+              <div className="flex items-center text-sm text-gray-500">
+                <MapPin className="h-4 w-4 mr-1" />
+                <span>Community venues</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Call to Action */}
+      <div className="py-16 bg-white">
         <div className="container mx-auto px-4 text-center">
-          <h1 className="text-4xl md:text-6xl font-bold text-brave-gray mb-6">Events</h1>
-          <p className="text-xl max-w-2xl mx-auto">
-            This page is under construction. Check back soon to learn about upcoming 
-            BRAVE events and activities.
+          <h3 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">
+            Want to Join Our Events?
+          </h3>
+          <p className="text-lg max-w-2xl mx-auto mb-8">
+            Our events are open to girls in the Manenberg community. Contact us to learn more 
+            about participation opportunities and upcoming activities.
           </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <a 
+              href="/about" 
+              className="btn-brave inline-block bg-brave-teal hover:bg-brave-teal-dark text-white font-bold py-3 px-8 rounded-full transition-all duration-300"
+            >
+              Learn More About BRAVE
+            </a>
+            <a 
+              href="/programmes" 
+              className="btn-brave inline-block bg-white border-2 border-brave-teal text-brave-teal hover:bg-brave-teal hover:text-white font-bold py-3 px-8 rounded-full transition-all duration-300"
+            >
+              Our Programmes
+            </a>
+          </div>
         </div>
       </div>
     </>
