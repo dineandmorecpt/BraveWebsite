@@ -1,6 +1,7 @@
 import { Helmet } from 'react-helmet';
 import { Button } from "@/components/ui/button";
 import { Heart, Gift, Users } from "lucide-react";
+import donateBgImage from "@assets/donate-hero-bg.jpg";
 import portrait3 from "@assets/portrait-3.jpg";
 import portrait5 from "@assets/portrait-5.jpg";
 
@@ -24,7 +25,7 @@ const Donate = () => {
         <div 
           className="h-[40vh] bg-cover bg-center" 
           style={{ 
-            backgroundImage: "url('https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=600')" 
+            backgroundImage: `url('${donateBgImage}')` 
           }}
         >
           <div className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
