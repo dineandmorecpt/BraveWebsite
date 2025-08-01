@@ -1,6 +1,7 @@
 import { Helmet } from 'react-helmet';
 import amahnPhoto from "@assets/Amahn Heuvel Alumni jpg_1754034990616.jpg";
 import sunePhoto from "@assets/sune-gordon-intern.jpg";
+import dominiquePhoto from "@assets/dominique-fortune.jpg";
 
 const Impact = () => {
   return (
@@ -160,14 +161,56 @@ const Impact = () => {
         </div>
       </div>
 
-      {/* Call to Action */}
+      {/* Dominique's Story Section */}
       <div className="py-16 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto">
+            {/* Name */}
+            <h2 className="text-4xl font-bold text-center mb-8 font-montserrat text-brave-gray">
+              Dominique Fortune
+            </h2>
+            
+            {/* Photo */}
+            <div className="flex justify-center mb-12">
+              <img 
+                src={dominiquePhoto} 
+                alt="Dominique Fortune, BRAVE Participant" 
+                className="w-80 h-80 object-cover rounded-lg shadow-lg"
+              />
+            </div>
+            
+            {/* Story */}
+            <div className="prose prose-lg max-w-none">
+              <div className="text-lg leading-relaxed space-y-6">
+                <p>
+                  Hello my name is Dominique Fortune I am 17 years old currently completing my final year of high school at Manenberg High in Cape Town, South Africa. I am one of the top achievers at school.
+                </p>
+                
+                <p>
+                  My experience of BRAVE has been one that has changed my entire life and it shaped me into the strong and independent young woman I am today. I started BRAVE at the age of 13 and at this time I had just become a teenager and that was a whole new territory for me. I was usually a very quiet person and I didn't have much confidence to express my opinions but little did I know that was all about to change. From my first session at BRAVE I was always put into a position where I had to voice my opinion and at first I was very reluctant but as time went on I became more comfortable and confident.
+                </p>
+                
+                <p>
+                  I live in Manenberg, one of the most dangerous areas in Cape Town surrounded by gang violence, poverty and drugs. Here in Manenberg, being in the house isn't always safe. BRAVE offers a safe space for girls to come together and vent (Speak about challenges and issues). BRAVE has created a sisterhood amongst girls in my area and although we didn't think we needed it, it was exactly what the doctor ordered. BRAVE is always there to offer unwavering support and dedication to making sure that every girl succeeds despite her circumstances.
+                </p>
+                
+                <p className="text-brave-teal font-semibold text-xl">
+                  I would like to study law at a university close to home. The reason why I chose this career was because a lot of bad things happen in my community and most of the time the perpetrators aren't held accountable and I want to change that. I also want to inspire young men and women that the world is so much bigger than Manenberg and that all dreams can become a reality. I aspire one day to be successful so that I am able to support organizations like BRAVE who empowers impoverished communities.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Call to Action */}
+      <div className="py-16 bg-brave-light-gray">
         <div className="container mx-auto px-4 text-center">
           <h3 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">
             Be Part of the Change
           </h3>
           <p className="text-lg max-w-2xl mx-auto mb-8">
-            These are just two of the many inspiring stories from BRAVE participants. 
+            These are just three of the many inspiring stories from BRAVE participants. 
             Join us in empowering more girls to become confident leaders in their communities.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
