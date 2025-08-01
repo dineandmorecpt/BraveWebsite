@@ -14,7 +14,7 @@ const Footer = () => {
   ];
 
   const socialLinks = [
-    { icon: <FaFacebookF className="w-4 h-4" />, url: "#", ariaLabel: "Facebook" },
+    { icon: <FaFacebookF className="w-4 h-4" />, url: "https://www.facebook.com/BRAVE.RockGirl/", ariaLabel: "Facebook" },
     { icon: <FaTwitter className="w-4 h-4" />, url: "#", ariaLabel: "Twitter" },
     { icon: <FaInstagram className="w-4 h-4" />, url: "https://www.instagram.com/brave_rockgirl/", ariaLabel: "Instagram" },
     { icon: <FaLinkedinIn className="w-4 h-4" />, url: "#", ariaLabel: "LinkedIn" },
