@@ -3,6 +3,10 @@ import { Calendar, MapPin, Clock } from 'lucide-react';
 import danceClub1 from "@assets/dance-club-1.jpg";
 import danceClub2 from "@assets/dance-club-2.jpg";
 import danceClub3 from "@assets/dance-club-3.jpg";
+import radicalMeetup1 from "@assets/radical-meetup-1.jpg";
+import radicalMeetup2 from "@assets/radical-meetup-2.jpg";
+import radicalMeetup3 from "@assets/radical-meetup-3.jpg";
+import radicalMeetup4 from "@assets/radical-meetup-4.jpg";
 
 const Events = () => {
   return (
@@ -96,6 +100,76 @@ const Events = () => {
               </div>
             </div>
           </div>
+
+          {/* Radical Meet Ups Feature */}
+          <div className="mb-16">
+            <h3 className="text-2xl font-bold mb-8 text-center font-montserrat text-brave-gray">Radical Meet Ups</h3>
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <img 
+                  src={radicalMeetup1} 
+                  alt="BRAVE Radical Meet Up - Small Group Discussion" 
+                  className="w-full h-48 object-cover"
+                />
+                <div className="p-4 bg-brave-light-gray">
+                  <h4 className="font-semibold mb-2">Interactive Learning</h4>
+                  <p className="text-sm">
+                    Small group sessions focused on personal development and educational goals.
+                  </p>
+                </div>
+              </div>
+              
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <img 
+                  src={radicalMeetup2} 
+                  alt="BRAVE Radical Meet Up - Leadership Presentation" 
+                  className="w-full h-48 object-cover"
+                />
+                <div className="p-4 bg-brave-light-gray">
+                  <h4 className="font-semibold mb-2">Leadership Development</h4>
+                  <p className="text-sm">
+                    Girls learn to present, facilitate discussions, and lead their peers.
+                  </p>
+                </div>
+              </div>
+              
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <img 
+                  src={radicalMeetup3} 
+                  alt="BRAVE Radical Meet Up - Speaking Confidence" 
+                  className="w-full h-48 object-cover"
+                />
+                <div className="p-4 bg-brave-light-gray">
+                  <h4 className="font-semibold mb-2">Public Speaking</h4>
+                  <p className="text-sm">
+                    Building confidence to speak up and share ideas in group settings.
+                  </p>
+                </div>
+              </div>
+              
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <img 
+                  src={radicalMeetup4} 
+                  alt="BRAVE Radical Meet Up - Group Celebration" 
+                  className="w-full h-48 object-cover"
+                />
+                <div className="p-4 bg-brave-light-gray">
+                  <h4 className="font-semibold mb-2">Community Building</h4>
+                  <p className="text-sm">
+                    Celebrating achievements and building strong peer support networks.
+                  </p>
+                </div>
+              </div>
+            </div>
+            
+            <div className="text-center">
+              <p className="text-lg max-w-3xl mx-auto text-gray-600">
+                Our Radical Meet Ups bring together girls from different age groups to share experiences, 
+                learn from each other, and develop leadership skills in a supportive environment. These 
+                sessions focus on personal growth, educational planning, and building confidence to speak up and lead.
+              </p>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -136,17 +210,17 @@ const Events = () => {
                 <Calendar className="h-6 w-6 text-brave-teal mr-2" />
                 <span className="text-brave-teal font-semibold">Monthly</span>
               </div>
-              <h3 className="text-xl font-bold mb-3 font-montserrat">Leadership Workshops</h3>
+              <h3 className="text-xl font-bold mb-3 font-montserrat">Radical Meet Ups</h3>
               <p className="text-gray-600 mb-4">
-                Interactive sessions focused on building leadership skills, public speaking, and confidence.
+                Interactive sessions where girls share experiences, develop leadership skills, and build confidence in group settings.
               </p>
               <div className="flex items-center text-sm text-gray-500 mb-2">
                 <Clock className="h-4 w-4 mr-1" />
-                <span>First Saturday of each month</span>
+                <span>Second Saturday of each month</span>
               </div>
               <div className="flex items-center text-sm text-gray-500">
                 <MapPin className="h-4 w-4 mr-1" />
-                <span>Various locations</span>
+                <span>BRAVE Community Center</span>
               </div>
             </div>
 
