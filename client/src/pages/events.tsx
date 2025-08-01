@@ -9,6 +9,8 @@ import radicalMeetup3 from "@assets/radical-meetup-3.jpg";
 import radicalMeetup4 from "@assets/radical-meetup-4.jpg";
 import microadventure1 from "@assets/microadventure-1.jpg";
 import microadventure2 from "@assets/microadventure-2.jpg";
+import awardsDayImg1 from "@assets/Awards Day_1754042182630.jpg";
+import awardsDayImg2 from "@assets/Awards Day-2_1754042199256.jpg";
 
 const Events = () => {
   return (
@@ -212,6 +214,49 @@ const Events = () => {
                 Through activities like surfing, hiking, and outdoor exploration, participants develop courage, 
                 resilience, and a deep connection with their environment. These adventures teach girls that they 
                 can overcome any challenge - in the water and in life.
+              </p>
+            </div>
+          </div>
+
+          {/* Awards Day Feature */}
+          <div className="mb-16">
+            <h3 className="text-2xl font-bold mb-8 text-center font-montserrat text-brave-gray">Awards Day Celebration</h3>
+            <div className="grid md:grid-cols-2 gap-8 mb-8">
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <img 
+                  src={awardsDayImg1} 
+                  alt="BRAVE Awards Day - Celebrating achievements with joy and community spirit" 
+                  className="w-full h-80 object-cover"
+                />
+                <div className="p-4 bg-brave-light-gray">
+                  <h4 className="font-semibold mb-2">Celebrating Success</h4>
+                  <p className="text-sm">
+                    Our Awards Day brings together participants, families, and the community to celebrate achievements and milestones.
+                  </p>
+                </div>
+              </div>
+              
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <img 
+                  src={awardsDayImg2} 
+                  alt="BRAVE Awards Day - Community gathering celebrating educational achievements" 
+                  className="w-full h-80 object-cover"
+                />
+                <div className="p-4 bg-brave-light-gray">
+                  <h4 className="font-semibold mb-2">Community Pride</h4>
+                  <p className="text-sm">
+                    Families and community members come together to witness and celebrate the growth and achievements of our girls.
+                  </p>
+                </div>
+              </div>
+            </div>
+            
+            <div className="text-center">
+              <p className="text-lg max-w-3xl mx-auto text-gray-600">
+                Awards Day is our annual celebration of achievement, recognizing the hard work, dedication, and 
+                growth of our participants. This special event brings together girls, families, mentors, and 
+                community members to honor educational milestones, leadership development, and personal growth. 
+                It's a powerful reminder of what's possible when a community comes together to support young women's dreams.
               </p>
             </div>
           </div>
