@@ -7,6 +7,8 @@ import radicalMeetup1 from "@assets/radical-meetup-1.jpg";
 import radicalMeetup2 from "@assets/radical-meetup-2.jpg";
 import radicalMeetup3 from "@assets/radical-meetup-3.jpg";
 import radicalMeetup4 from "@assets/radical-meetup-4.jpg";
+import microadventure1 from "@assets/microadventure-1.jpg";
+import microadventure2 from "@assets/microadventure-2.jpg";
 
 const Events = () => {
   return (
@@ -170,6 +172,49 @@ const Events = () => {
               </p>
             </div>
           </div>
+
+          {/* Microadventures Feature */}
+          <div className="mb-16">
+            <h3 className="text-2xl font-bold mb-8 text-center font-montserrat text-brave-gray">Microadventures</h3>
+            <div className="grid md:grid-cols-2 gap-8 mb-8">
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <img 
+                  src={microadventure1} 
+                  alt="BRAVE Microadventure - Surfing Success" 
+                  className="w-full h-80 object-cover"
+                />
+                <div className="p-4 bg-brave-light-gray">
+                  <h4 className="font-semibold mb-2">Conquering Fears</h4>
+                  <p className="text-sm">
+                    Girls learn to ride waves and overcome challenges, building confidence that carries into all aspects of life.
+                  </p>
+                </div>
+              </div>
+              
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <img 
+                  src={microadventure2} 
+                  alt="BRAVE Microadventure - Ocean Achievement" 
+                  className="w-full h-80 object-cover"
+                />
+                <div className="p-4 bg-brave-light-gray">
+                  <h4 className="font-semibold mb-2">Achievement & Joy</h4>
+                  <p className="text-sm">
+                    The pure joy of mastering new skills in nature builds resilience and self-belief.
+                  </p>
+                </div>
+              </div>
+            </div>
+            
+            <div className="text-center">
+              <p className="text-lg max-w-3xl mx-auto text-gray-600">
+                Our Microadventures take girls beyond their comfort zones and into the natural world of Cape Town. 
+                Through activities like surfing, hiking, and outdoor exploration, participants develop courage, 
+                resilience, and a deep connection with their environment. These adventures teach girls that they 
+                can overcome any challenge - in the water and in life.
+              </p>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -225,6 +270,26 @@ const Events = () => {
             </div>
 
             {/* Event Card 3 */}
+            <div className="bg-white rounded-lg shadow-lg p-6">
+              <div className="flex items-center mb-4">
+                <Calendar className="h-6 w-6 text-brave-teal mr-2" />
+                <span className="text-brave-teal font-semibold">Seasonal</span>
+              </div>
+              <h3 className="text-xl font-bold mb-3 font-montserrat">Microadventures</h3>
+              <p className="text-gray-600 mb-4">
+                Outdoor adventure activities like surfing, hiking, and nature exploration to build courage and resilience.
+              </p>
+              <div className="flex items-center text-sm text-gray-500 mb-2">
+                <Clock className="h-4 w-4 mr-1" />
+                <span>Seasonal outings</span>
+              </div>
+              <div className="flex items-center text-sm text-gray-500">
+                <MapPin className="h-4 w-4 mr-1" />
+                <span>Cape Town beaches & nature spots</span>
+              </div>
+            </div>
+
+            {/* Event Card 4 */}
             <div className="bg-white rounded-lg shadow-lg p-6 md:col-span-2 lg:col-span-1">
               <div className="flex items-center mb-4">
                 <Calendar className="h-6 w-6 text-brave-teal mr-2" />
