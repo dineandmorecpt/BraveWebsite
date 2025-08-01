@@ -64,7 +64,7 @@ const Footer = () => {
               </li>
               <li className="flex items-center">
                 <Mail className="w-6 h-6" />
-                <span className="ml-2">info@bravefoundation.org</span>
+                <span className="ml-2">info@bravesa.org.za</span>
               </li>
             </ul>
           </div>
