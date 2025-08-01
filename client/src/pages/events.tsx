@@ -1,6 +1,6 @@
 import { Helmet } from 'react-helmet';
 import { Calendar, MapPin, Clock } from 'lucide-react';
-import eventsBgImage from "@assets/events-hero-bg.jpg";
+import eventsBgImage from "@assets/events-hero-bg-new.jpg";
 import danceClub1 from "@assets/dance-club-1.jpg";
 import danceClub2 from "@assets/dance-club-2.jpg";
 import danceClub3 from "@assets/dance-club-3.jpg";
