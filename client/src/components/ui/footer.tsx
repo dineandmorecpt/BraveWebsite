@@ -16,7 +16,7 @@ const Footer = () => {
   const socialLinks = [
     { icon: <FaFacebookF className="w-4 h-4" />, url: "#", ariaLabel: "Facebook" },
     { icon: <FaTwitter className="w-4 h-4" />, url: "#", ariaLabel: "Twitter" },
-    { icon: <FaInstagram className="w-4 h-4" />, url: "#", ariaLabel: "Instagram" },
+    { icon: <FaInstagram className="w-4 h-4" />, url: "https://www.instagram.com/brave_rockgirl/", ariaLabel: "Instagram" },
     { icon: <FaLinkedinIn className="w-4 h-4" />, url: "#", ariaLabel: "LinkedIn" },
   ];
 
@@ -77,6 +77,8 @@ const Footer = () => {
                 <a
                   key={index}
                   href={social.url}
+                  target={social.url !== "#" ? "_blank" : undefined}
+                  rel={social.url !== "#" ? "noopener noreferrer" : undefined}
                   className="bg-white text-brave-gray hover:bg-brave-teal hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition duration-300"
                   aria-label={social.ariaLabel}
                 >
