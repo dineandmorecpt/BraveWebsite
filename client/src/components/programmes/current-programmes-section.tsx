@@ -113,7 +113,7 @@ const CurrentProgrammesSection = () => {
         </div>
         
         {/* Radical Meet Ups Detailed Section */}
-        <div className="mt-16 pt-16 border-t border-gray-200">
+        <div className="mt-16 pt-16">
           <h3 className="text-2xl font-bold mb-8 text-center font-montserrat text-brave-gray">Radical Meet Ups in Action</h3>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
             <div className="rounded-lg overflow-hidden shadow-lg">
