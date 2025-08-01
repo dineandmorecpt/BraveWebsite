@@ -6,6 +6,7 @@ import radicalMeetup4 from "@assets/radical-meetup-4.jpg";
 import careerPathwaysImg from "@assets/career-pathways.jpg";
 import mentorshipImg from "@assets/mentorship-session.jpg";
 import creativeExpressionImg from "@assets/creative-expression.jpg";
+import academicSupportImg from "@assets/academic-support-group.jpg";
 
 interface Programme {
   title: string;
@@ -21,8 +22,8 @@ const CurrentProgrammesSection = () => {
     {
       title: "After-School Academic Support",
       description: "Our core program provides daily after-school academic support in mathematics, science, languages, and other key subjects. Experienced tutors work with small groups to provide personalized attention and address individual learning needs.",
-      image: "https://images.unsplash.com/photo-1522661067900-ab829854a57f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=500",
-      altText: "Students engaged in collaborative learning in a classroom setting",
+      image: academicSupportImg,
+      altText: "BRAVE programme participants and mentors in matching BRAVE t-shirts showcasing the supportive academic community",
       ageGroup: "Grades 8-12",
       featured: true
     },
