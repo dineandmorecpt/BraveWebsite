@@ -1,4 +1,3 @@
-import VideoPlayer from "@/components/ui/video-player";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 
@@ -6,13 +5,7 @@ const BraveTodaySection = () => {
   return (
     <div className="py-16 bg-white">
       <div className="container mx-auto px-4">
-        <div className="grid md:grid-cols-2 gap-12 items-center">
-          {/* Video Player */}
-          <VideoPlayer
-            posterImage="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=1080"
-          />
-          
-          {/* Content */}
+        <div className="max-w-4xl mx-auto text-center">
           <div>
             <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">BRAVE Today</h2>
             <p className="text-lg leading-relaxed mb-6">
