@@ -3,11 +3,15 @@ import radicalMeetup1 from "@assets/radical-meetup-1.jpg";
 import radicalMeetup2 from "@assets/radical-meetup-2.jpg";
 import radicalMeetup3 from "@assets/radical-meetup-3.jpg";
 import radicalMeetup4 from "@assets/radical-meetup-4.jpg";
+import careerPathwaysImg from "@assets/career-pathways.jpg";
+import mentorshipImg from "@assets/mentorship-session.jpg";
+import creativeExpressionImg from "@assets/creative-expression.jpg";
 
 interface Programme {
   title: string;
   description: string;
   image: string;
+  altText: string;
   ageGroup: string;
   featured?: boolean;
 }
@@ -18,6 +22,7 @@ const CurrentProgrammesSection = () => {
       title: "After-School Academic Support",
       description: "Our core program provides daily after-school academic support in mathematics, science, languages, and other key subjects. Experienced tutors work with small groups to provide personalized attention and address individual learning needs.",
       image: "https://images.unsplash.com/photo-1522661067900-ab829854a57f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=500",
+      altText: "Students engaged in collaborative learning in a classroom setting",
       ageGroup: "Grades 8-12",
       featured: true
     },
@@ -25,25 +30,29 @@ const CurrentProgrammesSection = () => {
       title: "Radical Meet Ups",
       description: "Interactive leadership development sessions where girls share experiences, learn from each other, and develop confidence to speak up and lead. These sessions focus on personal growth, educational planning, and building strong peer support networks.",
       image: radicalMeetup1,
+      altText: "BRAVE participants in an interactive leadership development session",
       ageGroup: "Ages 13-18",
       featured: true
     },
     {
       title: "Career Pathways",
       description: "Exposing girls to diverse career possibilities through workshops, site visits, and interactions with professionals from various fields.",
-      image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=500",
+      image: careerPathwaysImg,
+      altText: "BRAVE participants learning to surf as part of career exploration and outdoor adventure activities",
       ageGroup: "Grades 10-12"
     },
     {
       title: "Big Sister Mentorship",
       description: "Pairing girls with successful women mentors who provide guidance, support, and real-world perspectives on overcoming challenges.",
-      image: "https://images.unsplash.com/photo-1543269865-cbf427effbad?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=500",
+      image: mentorshipImg,
+      altText: "Three BRAVE participants wearing matching BRAVE t-shirts showing sisterhood and peer support",
       ageGroup: "All ages"
     },
     {
       title: "Creative Expression",
       description: "Using art, music, writing, and performance to build confidence, process experiences, and develop creative thinking skills.",
-      image: "https://images.unsplash.com/photo-1460518451285-97b6aa326961?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=500",
+      image: creativeExpressionImg,
+      altText: "BRAVE participants engaging in group activities and creative expression during a programme session",
       ageGroup: "All ages"
     }
   ];
@@ -64,7 +73,7 @@ const CurrentProgrammesSection = () => {
             <div key={index} className="bg-white rounded-lg shadow-md overflow-hidden">
               <img 
                 src={programme.image}
-                alt={programme.title}
+                alt={programme.altText}
                 className="w-full h-60 object-cover"
               />
               <div className="p-6">
@@ -91,7 +100,7 @@ const CurrentProgrammesSection = () => {
             <div key={index} className="bg-white rounded-lg shadow-md overflow-hidden">
               <img 
                 src={programme.image}
-                alt={programme.title}
+                alt={programme.altText}
                 className="w-full h-48 object-cover"
               />
               <div className="p-6">
