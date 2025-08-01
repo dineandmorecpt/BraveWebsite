@@ -6,6 +6,7 @@ import { Helmet } from 'react-helmet';
 import groupPortrait from "@assets/group-portrait.jpg";
 import portrait4 from "@assets/portrait-4.jpg";
 import portrait6 from "@assets/portrait-6.jpg";
+import portraitFeatured from "@assets/portrait-featured.jpg";
 
 const About = () => {
   return (
@@ -23,6 +24,27 @@ const About = () => {
       </Helmet>
       <div>
         <AboutHeroSection />
+        
+        {/* Featured Portrait Section */}
+        <div className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto text-center">
+              <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">Empowering the Next Generation</h2>
+              <div className="mb-8">
+                <img 
+                  src={portraitFeatured} 
+                  alt="BRAVE participant portrait showcasing confidence and determination" 
+                  className="w-full max-w-md mx-auto h-96 object-cover rounded-lg shadow-xl"
+                />
+              </div>
+              <p className="text-lg text-gray-700 max-w-2xl mx-auto">
+                Each young woman in our programme represents hope, potential, and the power of education. 
+                Through BRAVE, girls discover their strength, build confidence, and develop the skills needed 
+                to create positive change in their communities.
+              </p>
+            </div>
+          </div>
+        </div>
         
         <OriginStorySection />
         
