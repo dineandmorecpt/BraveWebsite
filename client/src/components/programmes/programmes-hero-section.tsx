@@ -1,10 +1,12 @@
+import programmesBgImage from "@assets/programmes-hero-bg.jpg";
+
 const ProgrammesHeroSection = () => {
   return (
     <div className="relative bg-brave-light-gray">
       <div 
         className="h-[50vh] bg-cover bg-center" 
         style={{ 
-          backgroundImage: "url('https://images.unsplash.com/photo-1588075592446-265fd1e6e76f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=1080')" 
+          backgroundImage: `url('${programmesBgImage}')` 
         }}
       >
         <div className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
