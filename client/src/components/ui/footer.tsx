@@ -22,7 +22,7 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="bg-cyan-600 text-cyan-50 py-12">
+    <footer className="bg-cyan-400 text-cyan-900 py-12">
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-4 gap-8">
           {/* Logo and description */}
@@ -44,7 +44,7 @@ const Footer = () => {
               {quickLinks.map((link) => (
                 <li key={link.path}>
                   <Link href={link.path}>
-                    <a className="hover:text-cyan-200 transition duration-300">{link.name}</a>
+                    <a className="hover:text-cyan-100 transition duration-300">{link.name}</a>
                   </Link>
                 </li>
               ))}
@@ -76,7 +76,7 @@ const Footer = () => {
                   href={social.url}
                   target={social.url !== "#" ? "_blank" : undefined}
                   rel={social.url !== "#" ? "noopener noreferrer" : undefined}
-                  className="bg-cyan-100 text-cyan-800 hover:bg-cyan-200 hover:text-cyan-900 w-10 h-10 rounded-full flex items-center justify-center transition duration-300"
+                  className="bg-white text-cyan-700 hover:bg-cyan-50 hover:text-cyan-800 w-10 h-10 rounded-full flex items-center justify-center transition duration-300"
                   aria-label={social.ariaLabel}
                 >
                   {social.icon}
@@ -89,10 +89,10 @@ const Footer = () => {
                 <Input 
                   type="email" 
                   placeholder="Your email" 
-                  className="rounded-r-none focus:ring-cyan-400 text-cyan-900 bg-cyan-50"
+                  className="rounded-r-none focus:ring-cyan-600 text-cyan-900 bg-white"
                 />
                 <Button 
-                  className="bg-cyan-600 hover:bg-cyan-500 text-white rounded-l-none px-4"
+                  className="bg-cyan-700 hover:bg-cyan-800 text-white rounded-l-none px-4"
                   aria-label="Subscribe"
                 >
                   <Mail className="h-4 w-4" />
@@ -102,7 +102,7 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="border-t border-cyan-500 mt-12 pt-6 text-center text-sm">
+        <div className="border-t border-cyan-600 mt-12 pt-6 text-center text-sm">
           <p>&copy; {new Date().getFullYear()} BRAVE Foundation. All rights reserved.</p>
         </div>
       </div>
