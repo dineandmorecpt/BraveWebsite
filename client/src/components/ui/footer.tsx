@@ -3,6 +3,7 @@ import { Mail, MapPin } from "lucide-react";
 import { FaFacebookF, FaTwitter, FaInstagram, FaLinkedinIn } from "react-icons/fa";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
+import braveLogo from "@assets/brave-logo-teal.png";
 
 const Footer = () => {
   const quickLinks = [
@@ -28,7 +29,7 @@ const Footer = () => {
           <div>
             <Link href="/">
               <a>
-                <img src="/assets/brave-logo.svg" alt="BRAVE Logo" className="h-16 mb-4" />
+                <img src={braveLogo} alt="BRAVE Foundation Logo" className="h-16 w-auto mb-4" />
               </a>
             </Link>
             <p className="text-sm">

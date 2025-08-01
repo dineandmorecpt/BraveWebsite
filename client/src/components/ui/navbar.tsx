@@ -3,6 +3,7 @@ import { Link, useLocation } from "wouter";
 import { Menu, X, Search } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import SearchComponent from "@/components/ui/search";
+import braveLogo from "@assets/brave-logo-teal.png";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -52,9 +53,9 @@ const Navbar = () => {
           <Link href="/">
             <a className="flex items-center">
               <img 
-                src="/assets/brave-logo.svg" 
-                alt="BRAVE Logo" 
-                className="h-12 md:h-16"
+                src={braveLogo} 
+                alt="BRAVE Foundation Logo" 
+                className="h-12 md:h-16 w-auto"
               />
             </a>
           </Link>
