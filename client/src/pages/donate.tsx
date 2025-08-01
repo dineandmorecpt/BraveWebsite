@@ -1,6 +1,8 @@
 import { Helmet } from 'react-helmet';
 import { Button } from "@/components/ui/button";
 import { Heart, Gift, Users } from "lucide-react";
+import portrait3 from "@assets/portrait-3.jpg";
+import portrait5 from "@assets/portrait-5.jpg";
 
 const Donate = () => {
   return (
@@ -94,6 +96,45 @@ const Donate = () => {
                 <Button className="btn-brave bg-brave-teal hover:bg-brave-teal-dark text-white font-bold py-3 px-8 rounded-full">
                   Sign Up for Updates
                 </Button>
+              </div>
+            </div>
+            
+            {/* Meet Our Impact Section */}
+            <div className="py-16 bg-white">
+              <div className="text-center mb-12">
+                <h2 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">Meet Our Impact</h2>
+                <p className="text-lg max-w-3xl mx-auto">
+                  Your donations support real girls with real dreams. See the confidence and 
+                  leadership your contributions help build in our community.
+                </p>
+              </div>
+              
+              <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div className="text-center">
+                  <img 
+                    src={portrait3} 
+                    alt="BRAVE participants working together in unity" 
+                    className="w-full h-80 object-cover rounded-lg shadow-lg mb-4"
+                  />
+                  <h3 className="font-semibold text-lg mb-2">Together We Rise</h3>
+                  <p className="text-gray-600">
+                    Your support helps girls build strong friendships and collaborative skills 
+                    that last a lifetime.
+                  </p>
+                </div>
+                
+                <div className="text-center">
+                  <img 
+                    src={portrait5} 
+                    alt="BRAVE participant showing confident leadership" 
+                    className="w-full h-80 object-cover rounded-lg shadow-lg mb-4"
+                  />
+                  <h3 className="font-semibold text-lg mb-2">Confident Leaders</h3>
+                  <p className="text-gray-600">
+                    With your help, we develop strong, confident young women ready to 
+                    lead positive change in their communities.
+                  </p>
+                </div>
               </div>
             </div>
             

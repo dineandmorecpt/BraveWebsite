@@ -2,6 +2,9 @@ import ProgrammesHeroSection from "@/components/programmes/programmes-hero-secti
 import TheoryOfChangeSection from "@/components/programmes/theory-of-change-section";
 import CurrentProgrammesSection from "@/components/programmes/current-programmes-section";
 import { Helmet } from 'react-helmet';
+import portrait1 from "@assets/portrait-1.jpg";
+import portrait2 from "@assets/portrait-2.jpg";
+import portrait7 from "@assets/portrait-7.jpg";
 
 const Programmes = () => {
   return (
@@ -21,6 +24,59 @@ const Programmes = () => {
         <ProgrammesHeroSection />
         <TheoryOfChangeSection />
         <CurrentProgrammesSection />
+        
+        {/* Programme Impact Gallery */}
+        <div className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">
+                Programme Impact
+              </h2>
+              <p className="text-lg max-w-3xl mx-auto">
+                See the transformation in our participants as they grow through our programmes, 
+                developing confidence, leadership skills, and joy in learning.
+              </p>
+            </div>
+            
+            <div className="grid md:grid-cols-3 gap-8">
+              <div className="text-center">
+                <img 
+                  src={portrait1} 
+                  alt="BRAVE participant radiating confidence and joy" 
+                  className="w-full h-72 object-cover rounded-lg shadow-lg mb-4"
+                />
+                <h3 className="font-semibold text-lg mb-2">Confidence & Joy</h3>
+                <p className="text-gray-600">
+                  Our programmes help girls develop genuine confidence and find joy in their achievements.
+                </p>
+              </div>
+              
+              <div className="text-center">
+                <img 
+                  src={portrait2} 
+                  alt="BRAVE participant engaged in learning discussion" 
+                  className="w-full h-72 object-cover rounded-lg shadow-lg mb-4"
+                />
+                <h3 className="font-semibold text-lg mb-2">Active Learning</h3>
+                <p className="text-gray-600">
+                  Through interactive sessions, girls learn to engage actively and share their thoughts openly.
+                </p>
+              </div>
+              
+              <div className="text-center">
+                <img 
+                  src={portrait7} 
+                  alt="BRAVE participants supporting each other" 
+                  className="w-full h-72 object-cover rounded-lg shadow-lg mb-4"
+                />
+                <h3 className="font-semibold text-lg mb-2">Peer Support</h3>
+                <p className="text-gray-600">
+                  Building strong friendships and support networks that extend beyond our programmes.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </>
   );
