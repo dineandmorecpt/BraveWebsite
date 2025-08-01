@@ -1,5 +1,6 @@
 import { Helmet } from 'react-helmet';
 import amahnPhoto from "@assets/Amahn Heuvel Alumni jpg_1754034990616.jpg";
+import sunePhoto from "@assets/sune-gordon-intern.jpg";
 
 const Impact = () => {
   return (
@@ -97,22 +98,84 @@ const Impact = () => {
         </div>
       </div>
 
-      {/* Call to Action */}
+      {/* Sune's Story Section */}
       <div className="py-16 bg-brave-light-gray">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto">
+            {/* Name */}
+            <h2 className="text-4xl font-bold text-center mb-8 font-montserrat text-brave-gray">
+              Sunè Gordon
+            </h2>
+            
+            {/* Photo */}
+            <div className="flex justify-center mb-12">
+              <img 
+                src={sunePhoto} 
+                alt="Sunè Gordon, BRAVE Intern" 
+                className="w-80 h-80 object-cover rounded-lg shadow-lg"
+              />
+            </div>
+            
+            {/* Story */}
+            <div className="prose prose-lg max-w-none">
+              <div className="text-lg leading-relaxed space-y-6">
+                <p>
+                  Hello my name is Sunè Gordon, a 19 year old young woman from Manenberg. I am currently an Intern at Brave Rock Girl.
+                </p>
+                
+                <p>
+                  I was in the sixth grade when I had heard about Brave for the first time from my teacher, Mr Hendricks. That time it was only known to us as 'Rock Girl' and not Brave Rock Girl yet. He & others spoke of how Brave was such a good program for young girls. I remember always seeing one of the famous Rock Girl benches at school & thought how cool it would be to be able to be one of the girls that made one. It all really started In the seventh grade when they started recruiting girls from my class.
+                </p>
+                
+                <p>
+                  The moment two young women walked into my classroom, I knew my life was going to change, I didn't know in what way it would change but I trusted those two young ladies as they spoke about how they were from BRAVE and what their role was in the organisation. I was very excited that they finally came and that I could meet the ladies my teacher always bragged about. When the two young ladies Introduced themselves, I immediately wanted to know more about them and their journey of how they got to BRAVE.
+                </p>
+                
+                <p>
+                  My classmates and I who were picked later met with Lee-Anne and Kelly in another classroom with the other girls from the other grade 7 classes. We were more or less about 20 girls picked, we all were sitting with Lee-Anne and Kelly listening to them talk more about themselves and introducing ourselves to them, most of the girls knew each other from just seeing each other on the school grounds but we never really cared enough to get to know each other, so that was also the time we got to know each other better.
+                </p>
+                
+                <p>
+                  My grade 7 year was full of wonders and adventures being part of BRAVE. I learned so much about myself in that single year being in BRAVE. Along the way I got to be part of the creation of a new BRAVE Rock Girl bench, which has been the first thing i have wanted to do when i heard of the Rock Girl's. In the beginning I was a girl with really low confidence, I was my own bully, I was the one who told myself I wasn't good enough this or that, the one who made myself feel small. What BRAVE did was they helped me see that I was actually worth something.
+                </p>
+                
+                <p>
+                  The two young women - Lee-Anne and Kelly - who Mentored us together, were truly BRAVE women, they were such young ladies who took that responsibility of building us girls to the future Leaders of our generation.
+                </p>
+                
+                <p>
+                  Over the years, going from primary school to high school BRAVE has always been there, they've been there in so many ways. When I needed support in any way, BRAVE was there and my fellow sisters were there too. Our mentors who became our Senior leaders over the first few years have grown together with us, they have grown close to my heart because of the time we've spent together and the love we had for each other.
+                </p>
+                
+                <p>
+                  My senior leader Lee-Anne was like a big sister to me. She was still that strong woman who supported me whenever I went through some heavy times. She helped me build my confidence as the years went by, she was like a rainbow after a rainy day in my life, when I saw her I always knew that whatever i was going through, was going be okay, And I have BRAVE to thank for giving me this opportunity to have such amazing experiences in my life.
+                </p>
+                
+                <p className="text-brave-teal font-semibold text-xl">
+                  BRAVE has given me many opportunities to build my character and to have my own identity and I'm so glad I took every single one of those opportunities and used them. I can say that the ride wasn't the smoothest but the destination was worth it. Today I stand head up high as a young woman and not that little girl with close to nothing confidence anymore, but a young woman who is BRAVE. My life has definitely changed, and I can definitely say BRAVE played a big role in that.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Call to Action */}
+      <div className="py-16 bg-white">
         <div className="container mx-auto px-4 text-center">
           <h3 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">
-            More Stories Coming Soon
+            Be Part of the Change
           </h3>
           <p className="text-lg max-w-2xl mx-auto mb-8">
-            Amahn's story is just one of many. We're working to share more inspiring stories 
-            from BRAVE alumni and current participants who are making a difference in their communities.
+            These are just two of the many inspiring stories from BRAVE participants. 
+            Join us in empowering more girls to become confident leaders in their communities.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a 
-              href="/about" 
+              href="/donate" 
               className="btn-brave inline-block bg-brave-teal hover:bg-brave-teal-dark text-white font-bold py-3 px-8 rounded-full transition-all duration-300"
             >
-              Learn About BRAVE
+              Support Our Work
             </a>
             <a 
               href="/programmes" 
