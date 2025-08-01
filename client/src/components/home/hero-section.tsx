@@ -2,7 +2,6 @@ import { Button } from "@/components/ui/button";
 import { Play } from "lucide-react";
 import { Link } from "wouter";
 import homeBgImage from "@assets/home-hero-bg.jpg";
-import braveLogo from "@assets/brave-logo-teal.png";
 
 const HeroSection = () => {
   return (
@@ -15,15 +14,6 @@ const HeroSection = () => {
           backgroundPosition: "center" 
         }}
       >
-        {/* BRAVE Logo in top left corner */}
-        <div className="absolute top-8 left-8 z-10">
-          <img 
-            src={braveLogo} 
-            alt="BRAVE Foundation Logo" 
-            className="h-16 md:h-20 w-auto opacity-90"
-          />
-        </div>
-        
         <div className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
           <div className="container mx-auto px-4 text-center">
             <h1 className="text-4xl md:text-6xl font-bold text-white font-montserrat mb-6">
