@@ -1,4 +1,5 @@
 import { Helmet } from 'react-helmet';
+import impactBgImage from "@assets/impact-hero-bg.jpg";
 import amahnPhoto from "@assets/Amahn Heuvel Alumni jpg_1754034990616.jpg";
 import sunePhoto from "@assets/sune-gordon-intern.jpg";
 import dominiquePhoto from "@assets/dominique-fortune.jpg";
@@ -24,7 +25,7 @@ const Impact = () => {
         <div 
           className="h-[40vh] bg-cover bg-center" 
           style={{ 
-            backgroundImage: "url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=600')" 
+            backgroundImage: `url('${impactBgImage}')` 
           }}
         >
           <div className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
