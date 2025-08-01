@@ -2,6 +2,7 @@ import { Helmet } from 'react-helmet';
 import amahnPhoto from "@assets/Amahn Heuvel Alumni jpg_1754034990616.jpg";
 import sunePhoto from "@assets/sune-gordon-intern.jpg";
 import dominiquePhoto from "@assets/dominique-fortune.jpg";
+import leeAnnePhoto from "@assets/lee-anne-jenkins.jpg";
 
 const Impact = () => {
   return (
@@ -203,14 +204,68 @@ const Impact = () => {
         </div>
       </div>
 
-      {/* Call to Action */}
+      {/* Lee-Anne's Story Section */}
       <div className="py-16 bg-brave-light-gray">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto">
+            {/* Name */}
+            <h2 className="text-4xl font-bold text-center mb-8 font-montserrat text-brave-gray">
+              Lee-Anne Jenkins
+            </h2>
+            
+            {/* Photo */}
+            <div className="flex justify-center mb-12">
+              <img 
+                src={leeAnnePhoto} 
+                alt="Lee-Anne Jenkins, BRAVE Leader" 
+                className="w-80 h-80 object-cover rounded-lg shadow-lg"
+              />
+            </div>
+            
+            {/* Story */}
+            <div className="prose prose-lg max-w-none">
+              <div className="text-lg leading-relaxed space-y-6">
+                <p>
+                  My name is Lee-Anne Jenkins, I'm a woman who believes that "your circumstances do not define your journey." I'm a 24-year-old mentor, facilitator, and a Programmes and Community Engagement Officer at Brave Rock Girl. I lived in a community where hope is my anchor. This is why I sought a way out—Brave Rock Girl became my escape from reality, and everything changed for me.
+                </p>
+                
+                <p>
+                  Everything changed for me at the age of 10 when I joined BRAVE. The impact it had on my life was profound. Growing up in Manenberg, where poverty shapes not only our living conditions but also our mindset and values, it often feels like dreams, like owning a home or driving a car, are impossible or belong to another lifetime.
+                </p>
+                
+                <p>
+                  Then came a lady by the name of India Baird, a remarkable woman with a radiant smile that lit up a classroom filled with over 60 children. Our teacher introduced her, noting she was surprised to see the girls present, and her first words was "wow all the girls are here", especially since only one girl was part of the JAG running club. India was determined to find us, despite being told it wasn't safe for girls to run. When she saw us, her joy and enthusiasm were infectious.
+                </p>
+                
+                <p>
+                  The experiences I gained through Brave transformed my perception of poverty. Suddenly, owning a home didn't seem so far-fetched, and the idea of buying a car became attainable. I realized that the most valuable thing I possessed was myself. I found worth in who I am, and my dreams began to materialize. What once felt like another life became my reality, leading me to a life filled with endless possibilities.
+                </p>
+                
+                <p>
+                  Some might say this transformation could have happened through various people or organizations. But I know for certain that I wouldn't be who I am today, confident, self-respecting, and able to speak my mind without what India said that day: "Your voice is your most powerful tool." That simple statement changed my life forever.
+                </p>
+                
+                <p>
+                  Brave isn't just an organization; it embodies the strength of a woman's voice and the lifelong decisions she makes. Brave is India, brave is me, and brave is the next generation of junior girls. It lives in my choices, in the way I speak, and even after India and I are long gone, Brave will endure. It represents our commitment to changing the narrative that our circumstances dictate our futures. We decide our paths.
+                </p>
+                
+                <p className="text-brave-teal font-semibold text-xl">
+                  This journey has taken me from a junior girl to an intern, to a senior leader, and now to a community engagement officer. When I think of Brave, I think of myself and my voice. BRAVE was a dream with a deadline, and I pursued it, now greatness follows me throughout my life with endless opportunities.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Call to Action */}
+      <div className="py-16 bg-white">
         <div className="container mx-auto px-4 text-center">
           <h3 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">
             Be Part of the Change
           </h3>
           <p className="text-lg max-w-2xl mx-auto mb-8">
-            These are just three of the many inspiring stories from BRAVE participants. 
+            These are just four of the many inspiring stories from BRAVE participants. 
             Join us in empowering more girls to become confident leaders in their communities.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
