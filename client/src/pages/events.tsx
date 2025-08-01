@@ -6,6 +6,10 @@ import danceClub3 from "@assets/dance-club-3.jpg";
 
 import microadventure1 from "@assets/microadventure-1.jpg";
 import microadventure2 from "@assets/microadventure-2.jpg";
+import microadventure3 from "@assets/Microadventure-3_1754043601675.jpg";
+import websiteSurfing from "@assets/website surfing_1754043644514.jpg";
+import websiteImg from "@assets/website_1754043652704.jpg";
+import tarahWebsite from "@assets/Tarah website_1754043844788.jpg";
 import awardsDayImg1 from "@assets/Awards Day_1754042182630.jpg";
 import awardsDayImg2 from "@assets/Awards Day-2_1754042199256.jpg";
 
@@ -107,31 +111,77 @@ const Events = () => {
           {/* Microadventures Feature */}
           <div className="mb-16">
             <h3 className="text-2xl font-bold mb-8 text-center font-montserrat text-brave-gray">Microadventures</h3>
+            {/* Main Featured Photos */}
             <div className="grid md:grid-cols-2 gap-8 mb-8">
               <div className="rounded-lg overflow-hidden shadow-lg">
                 <img 
-                  src={microadventure1} 
-                  alt="BRAVE Microadventure - Surfing Success" 
+                  src={websiteImg} 
+                  alt="BRAVE Microadventure - Surfing mastery with stunning Cape Town backdrop" 
                   className="w-full h-80 object-cover"
                 />
                 <div className="p-4 bg-brave-light-gray">
-                  <h4 className="font-semibold mb-2">Conquering Fears</h4>
+                  <h4 className="font-semibold mb-2">Riding the Waves</h4>
                   <p className="text-sm">
-                    Girls learn to ride waves and overcome challenges, building confidence that carries into all aspects of life.
+                    Against the backdrop of Cape Town's beautiful mountains, girls master surfing while building confidence and courage.
                   </p>
                 </div>
               </div>
               
               <div className="rounded-lg overflow-hidden shadow-lg">
                 <img 
-                  src={microadventure2} 
-                  alt="BRAVE Microadventure - Ocean Achievement" 
+                  src={tarahWebsite} 
+                  alt="BRAVE Microadventure - Determined participant conquering the ocean" 
                   className="w-full h-80 object-cover"
                 />
                 <div className="p-4 bg-brave-light-gray">
-                  <h4 className="font-semibold mb-2">Achievement & Joy</h4>
+                  <h4 className="font-semibold mb-2">Pure Determination</h4>
                   <p className="text-sm">
-                    The pure joy of mastering new skills in nature builds resilience and self-belief.
+                    The focus and determination required for surfing builds mental strength that applies to all areas of life.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* Additional Activity Photos */}
+            <div className="grid md:grid-cols-3 gap-6 mb-8">
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <img 
+                  src={websiteSurfing} 
+                  alt="BRAVE Microadventure - Group surf lesson with professional instruction" 
+                  className="w-full h-64 object-cover"
+                />
+                <div className="p-4 bg-brave-light-gray">
+                  <h4 className="font-semibold mb-2">Learning Together</h4>
+                  <p className="text-sm">
+                    Professional instruction ensures safe, fun learning experiences for all skill levels.
+                  </p>
+                </div>
+              </div>
+              
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <img 
+                  src={microadventure3} 
+                  alt="BRAVE Microadventure - Mentorship and bonding on the beach" 
+                  className="w-full h-64 object-cover"
+                />
+                <div className="p-4 bg-brave-light-gray">
+                  <h4 className="font-semibold mb-2">Mentorship & Connection</h4>
+                  <p className="text-sm">
+                    Building meaningful relationships between participants and mentors in natural settings.
+                  </p>
+                </div>
+              </div>
+              
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <img 
+                  src={microadventure1} 
+                  alt="BRAVE Microadventure - Celebrating ocean achievements" 
+                  className="w-full h-64 object-cover"
+                />
+                <div className="p-4 bg-brave-light-gray">
+                  <h4 className="font-semibold mb-2">Celebrating Success</h4>
+                  <p className="text-sm">
+                    Every wave conquered is a victory worth celebrating with friends and mentors.
                   </p>
                 </div>
               </div>
