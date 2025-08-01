@@ -1,15 +1,16 @@
 import { Button } from "@/components/ui/button";
 import { Play } from "lucide-react";
 import { Link } from "wouter";
+import homeBgImage from "@assets/home-hero-bg.jpg";
 
 const HeroSection = () => {
   return (
     <div className="relative bg-brave-light-gray">
-      {/* Hero background image showing students engaged in learning */}
+      {/* Hero background image showing BRAVE participants in authentic group discussion */}
       <div 
         className="h-[60vh] md:h-[70vh] bg-cover bg-center"
         style={{ 
-          backgroundImage: "url('https://images.unsplash.com/photo-1544507888-56d73eb6046e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=1080')", 
+          backgroundImage: `url('${homeBgImage}')`, 
           backgroundPosition: "center" 
         }}
       >
