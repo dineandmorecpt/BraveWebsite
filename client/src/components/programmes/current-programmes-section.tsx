@@ -1,4 +1,8 @@
 import { ArrowRight } from "lucide-react";
+import radicalMeetup1 from "@assets/radical-meetup-1.jpg";
+import radicalMeetup2 from "@assets/radical-meetup-2.jpg";
+import radicalMeetup3 from "@assets/radical-meetup-3.jpg";
+import radicalMeetup4 from "@assets/radical-meetup-4.jpg";
 
 interface Programme {
   title: string;
@@ -18,9 +22,9 @@ const CurrentProgrammesSection = () => {
       featured: true
     },
     {
-      title: "Girls Lead Programme",
-      description: "This program focuses on developing leadership skills, self-confidence, and personal agency. Through workshops, team projects, and community service, girls learn to advocate for themselves and others while making positive contributions.",
-      image: "https://images.unsplash.com/photo-1546779643-333b9f83e1a3?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=500",
+      title: "Radical Meet Ups",
+      description: "Interactive leadership development sessions where girls share experiences, learn from each other, and develop confidence to speak up and lead. These sessions focus on personal growth, educational planning, and building strong peer support networks.",
+      image: radicalMeetup1,
       ageGroup: "Ages 13-18",
       featured: true
     },
@@ -106,6 +110,76 @@ const CurrentProgrammesSection = () => {
               </div>
             </div>
           ))}
+        </div>
+        
+        {/* Radical Meet Ups Detailed Section */}
+        <div className="mt-16 pt-16 border-t border-gray-200">
+          <h3 className="text-2xl font-bold mb-8 text-center font-montserrat text-brave-gray">Radical Meet Ups in Action</h3>
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+            <div className="rounded-lg overflow-hidden shadow-lg">
+              <img 
+                src={radicalMeetup1} 
+                alt="BRAVE Radical Meet Up - Small Group Discussion" 
+                className="w-full h-48 object-cover"
+              />
+              <div className="p-4 bg-brave-light-gray">
+                <h4 className="font-semibold mb-2">Interactive Learning</h4>
+                <p className="text-sm">
+                  Small group sessions focused on personal development and educational goals.
+                </p>
+              </div>
+            </div>
+            
+            <div className="rounded-lg overflow-hidden shadow-lg">
+              <img 
+                src={radicalMeetup2} 
+                alt="BRAVE Radical Meet Up - Leadership Presentation" 
+                className="w-full h-48 object-cover"
+              />
+              <div className="p-4 bg-brave-light-gray">
+                <h4 className="font-semibold mb-2">Leadership Development</h4>
+                <p className="text-sm">
+                  Girls learn to present, facilitate discussions, and lead their peers.
+                </p>
+              </div>
+            </div>
+            
+            <div className="rounded-lg overflow-hidden shadow-lg">
+              <img 
+                src={radicalMeetup3} 
+                alt="BRAVE Radical Meet Up - Speaking Confidence" 
+                className="w-full h-48 object-cover"
+              />
+              <div className="p-4 bg-brave-light-gray">
+                <h4 className="font-semibold mb-2">Public Speaking</h4>
+                <p className="text-sm">
+                  Building confidence to speak up and share ideas in group settings.
+                </p>
+              </div>
+            </div>
+            
+            <div className="rounded-lg overflow-hidden shadow-lg">
+              <img 
+                src={radicalMeetup4} 
+                alt="BRAVE Radical Meet Up - Group Celebration" 
+                className="w-full h-48 object-cover"
+              />
+              <div className="p-4 bg-brave-light-gray">
+                <h4 className="font-semibold mb-2">Community Building</h4>
+                <p className="text-sm">
+                  Celebrating achievements and building strong peer support networks.
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <div className="text-center">
+            <p className="text-lg max-w-3xl mx-auto text-gray-600">
+              Our Radical Meet Ups bring together girls from different age groups to share experiences, 
+              learn from each other, and develop leadership skills in a supportive environment. These 
+              sessions focus on personal growth, educational planning, and building confidence to speak up and lead.
+            </p>
+          </div>
         </div>
       </div>
     </div>
