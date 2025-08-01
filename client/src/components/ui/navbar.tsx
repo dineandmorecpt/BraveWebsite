@@ -47,7 +47,7 @@ const Navbar = () => {
   };
 
   return (
-    <header className={`sticky top-0 bg-white z-50 transition-shadow duration-300 ${scrolled ? 'shadow-md' : ''}`}>
+    <header className={`sticky top-0 bg-stone-50 z-50 transition-shadow duration-300 ${scrolled ? 'shadow-md' : ''}`}>
       <div className="container mx-auto px-4 py-3 flex justify-between items-center">
         <div className="flex items-center">
           <Link href="/">
@@ -80,7 +80,7 @@ const Navbar = () => {
         <div className="md:hidden flex items-center">
           <button 
             onClick={toggleMenu}
-            className="p-2 rounded-md text-brave-gray focus:outline-none"
+            className="p-2 rounded-md text-stone-700 focus:outline-none"
             aria-label="Toggle menu"
           >
             {isOpen ? <X size={24} /> : <Menu size={24} />}
@@ -90,7 +90,7 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="md:hidden bg-white border-t border-gray-200 transition-all duration-300">
+        <div className="md:hidden bg-stone-50 border-t border-stone-200 transition-all duration-300">
           <nav className="px-4 py-2 space-y-2">
             {navLinks.map((link) => (
               <Link key={link.path} href={link.path}>

@@ -71,7 +71,7 @@
 
   /* Nav link styles */
   .nav-link {
-    @apply relative text-brave-gray hover:text-brave-teal transition-colors duration-300;
+    @apply relative text-stone-700 hover:text-amber-600 transition-colors duration-300;
   }
 
   .nav-link::after {
