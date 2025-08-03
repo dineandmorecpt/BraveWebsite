@@ -22,7 +22,7 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="bg-cyan-400 text-cyan-900 py-12">
+    <footer className="bg-brave-teal text-white py-12">
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-4 gap-8">
           {/* Logo and description */}
@@ -44,7 +44,7 @@ const Footer = () => {
               {quickLinks.map((link) => (
                 <li key={link.path}>
                   <Link href={link.path}>
-                    <a className="hover:text-cyan-100 transition duration-300">{link.name}</a>
+                    <a className="hover:text-gray-200 transition duration-300">{link.name}</a>
                   </Link>
                 </li>
               ))}
