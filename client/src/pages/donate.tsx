@@ -88,15 +88,119 @@ const Donate = () => {
               </div>
             </div>
             
-            <div className="bg-brave-light-gray p-8 rounded-lg mb-12">
-              <h3 className="text-2xl font-bold mb-4 font-montserrat text-center">Donation Options Coming Soon</h3>
-              <p className="text-center mb-8">
-                We're currently updating our donation system. Please check back soon for more ways to contribute.
-              </p>
-              <div className="text-center">
-                <Button className="btn-brave bg-brave-teal hover:bg-brave-teal-dark text-white font-bold py-3 px-8 rounded-full">
-                  Sign Up for Updates
-                </Button>
+            {/* How to Support Us Section */}
+            <div className="mb-16">
+              <h3 className="text-2xl font-bold mb-8 font-montserrat text-center text-brave-gray">How to Support Us</h3>
+              
+              {/* General vs Programme-Specific Donations */}
+              <div className="grid md:grid-cols-2 gap-8 mb-12">
+                <div className="bg-brave-light-gray p-6 rounded-lg">
+                  <h4 className="text-xl font-bold mb-4 font-montserrat text-brave-teal">General Donation</h4>
+                  <p className="mb-4">
+                    Support BRAVE's overall mission and allow us to allocate funds where they're needed most across all our programmes and activities.
+                  </p>
+                  <div className="space-y-2 text-sm">
+                    <p><strong>Suggested amounts:</strong></p>
+                    <p>• R500 / $30 - Monthly support</p>
+                    <p>• R1,200 / $75 - Quarterly support</p>
+                    <p>• R5,000 / $300 - Annual support</p>
+                  </div>
+                </div>
+                
+                <div className="bg-white border-2 border-brave-teal p-6 rounded-lg">
+                  <h4 className="text-xl font-bold mb-4 font-montserrat text-brave-teal">Programme-Specific Support</h4>
+                  <p className="mb-4">
+                    Choose to support specific programmes that resonate with you and see direct impact in those areas.
+                  </p>
+                  <div className="space-y-3">
+                    <div className="border-l-4 border-brave-teal pl-3">
+                      <p className="font-semibold">Radical Meet-Ups</p>
+                      <p className="text-sm">R2,000 / $120 - Sponsors one Friday session</p>
+                    </div>
+                    <div className="border-l-4 border-brave-teal pl-3">
+                      <p className="font-semibold">Daring Disa Conservation</p>
+                      <p className="text-sm">R8,000 / $500 - Sponsors one camp experience</p>
+                    </div>
+                    <div className="border-l-4 border-brave-teal pl-3">
+                      <p className="font-semibold">Care Packages</p>
+                      <p className="text-sm">R300 / $20 - Sponsors one girl's monthly supplies</p>
+                    </div>
+                    <div className="border-l-4 border-brave-teal pl-3">
+                      <p className="font-semibold">Mental Health Support</p>
+                      <p className="text-sm">R1,500 / $90 - Sponsors counselling sessions</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              {/* Payment Methods */}
+              <div className="bg-white border border-gray-200 p-6 rounded-lg mb-12">
+                <h4 className="text-xl font-bold mb-4 font-montserrat text-brave-teal">Different Payment Methods</h4>
+                <p className="mb-6">We accept various payment methods to make donating convenient for supporters worldwide:</p>
+                
+                <div className="grid md:grid-cols-3 gap-6">
+                  <div className="text-center">
+                    <div className="w-12 h-12 bg-brave-teal rounded-full flex items-center justify-center mx-auto mb-3">
+                      <span className="text-white font-bold">💳</span>
+                    </div>
+                    <h5 className="font-semibold mb-2">Credit/Debit Cards</h5>
+                    <p className="text-sm text-gray-600">Visa, Mastercard, American Express</p>
+                  </div>
+                  
+                  <div className="text-center">
+                    <div className="w-12 h-12 bg-brave-teal rounded-full flex items-center justify-center mx-auto mb-3">
+                      <span className="text-white font-bold">🏦</span>
+                    </div>
+                    <h5 className="font-semibold mb-2">Bank Transfer</h5>
+                    <p className="text-sm text-gray-600">Direct deposit to BRAVE account</p>
+                  </div>
+                  
+                  <div className="text-center">
+                    <div className="w-12 h-12 bg-brave-teal rounded-full flex items-center justify-center mx-auto mb-3">
+                      <span className="text-white font-bold">📱</span>
+                    </div>
+                    <h5 className="font-semibold mb-2">Mobile Payments</h5>
+                    <p className="text-sm text-gray-600">PayPal, mobile banking apps</p>
+                  </div>
+                </div>
+                
+                <div className="mt-6 text-center">
+                  <p className="text-sm text-gray-600 mb-4">
+                    All online payments are processed securely. We're currently setting up our online donation system.
+                  </p>
+                  <Button className="bg-brave-teal hover:bg-brave-teal-dark text-white font-bold py-3 px-8 rounded-full">
+                    Donate Now (Coming Soon)
+                  </Button>
+                </div>
+              </div>
+              
+              {/* Annual Reports Section */}
+              <div className="bg-brave-light-gray p-6 rounded-lg">
+                <h4 className="text-xl font-bold mb-4 font-montserrat text-brave-teal">Annual Reports</h4>
+                <p className="mb-4">
+                  Download our annual reports to see detailed information about our impact, financial transparency, and programme outcomes.
+                </p>
+                
+                <div className="flex flex-col md:flex-row md:items-center md:justify-between">
+                  <div className="mb-4 md:mb-0">
+                    <p className="font-semibold">2023 Annual Report</p>
+                    <p className="text-sm text-gray-600">
+                      Comprehensive overview of programmes, impact stories, and financial statements
+                    </p>
+                  </div>
+                  <Button 
+                    variant="outline" 
+                    className="border-brave-teal text-brave-teal hover:bg-brave-teal hover:text-white"
+                  >
+                    Download PDF (Coming Soon)
+                  </Button>
+                </div>
+                
+                <div className="mt-4 pt-4 border-t border-gray-300">
+                  <p className="text-sm text-gray-600">
+                    Previous annual reports available upon request. Contact us at reports@bravefoundation.org
+                  </p>
+                </div>
               </div>
             </div>
             
