@@ -1,6 +1,6 @@
 import { Helmet } from 'react-helmet';
 import auderyPhoto from "@assets/Audery_1754314130005.jpg";
-// Kelly's photo will be referenced directly in the component
+// Using direct asset path for Kelly's photo
 
 const Team = () => {
   return (
