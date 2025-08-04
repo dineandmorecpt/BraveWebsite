@@ -294,6 +294,44 @@ const Team = () => {
           </div>
         </div>
       </div>
+
+      {/* Current Funders Section */}
+      <div className="py-16 bg-gray-50">
+        <div className="container mx-auto px-4">
+          <div className="max-w-6xl mx-auto">
+            <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 font-montserrat text-brave-gray">
+              Current Funders
+            </h2>
+            
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 max-w-5xl mx-auto">
+              {[
+                'Charlize Theron Africa Outreach Project',
+                'Empower',
+                'Even Ground',
+                'Table Mountain Fund',
+                'Uthando SA',
+                'Escape+Explore',
+                'Ubuntu Beanies',
+                'Individual Donors',
+                'Rockefeller Philanthropy Advisors'
+              ].map((funder, index) => (
+                <div key={index} className="bg-white p-6 rounded-lg shadow-md border border-gray-100 text-center hover:shadow-lg transition-shadow">
+                  <h3 className="text-sm md:text-base font-semibold text-brave-gray leading-tight">
+                    {funder}
+                  </h3>
+                </div>
+              ))}
+            </div>
+            
+            <div className="text-center mt-12">
+              <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+                We are grateful for the support of our funders who make our mission possible. 
+                Their commitment to empowering girls and young women helps us create lasting change in our communities.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
     </>
   );
 };
