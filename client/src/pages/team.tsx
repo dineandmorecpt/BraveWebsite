@@ -1,6 +1,7 @@
 import { Helmet } from 'react-helmet';
 import auderyPhoto from "@assets/Audery_1754314130005.jpg";
 import kellyPhoto from "@assets/kelly-petersen.jpg";
+import leeAnnePhoto from "@assets/lee-anne-jenkins.jpg";
 
 const Team = () => {
   return (
@@ -83,7 +84,7 @@ const Team = () => {
               Core Team
             </h2>
             
-            <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
               {/* Audery February */}
               <div className="bg-white p-8 rounded-lg shadow-lg">
                 <div className="text-center mb-6">
@@ -124,6 +125,29 @@ const Team = () => {
                     I am a dedicated, organized, and punctual individual and always willing to learn new skills. 
                     I can work well in a team but also on my own as I like to set goals that I know I will achieve. 
                     I enjoy music and food but most of all spending time with my loved ones.
+                  </p>
+                </div>
+              </div>
+              
+              {/* Lee-Anne Jenkins */}
+              <div className="bg-white p-8 rounded-lg shadow-lg">
+                <div className="text-center mb-6">
+                  <img 
+                    src={leeAnnePhoto} 
+                    alt="Lee-Anne Jenkins, Founding Member, Programmes and Community Engagement Officer" 
+                    className="w-48 h-48 object-cover rounded-full mx-auto mb-4 shadow-lg"
+                  />
+                  <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Lee-Anne Jenkins</h3>
+                  <p className="text-lg font-semibold text-brave-teal">Founding Member, Programmes and Community Engagement Officer</p>
+                </div>
+                
+                <div className="text-left">
+                  <p className="text-gray-700 leading-relaxed">
+                    Lee-Anne is the definition of where you come from does not need to determine where you are going. 
+                    I was born and raised in Manenberg, which is a gang ridden community packed with negativity. 
+                    I am passionate about children and find myself mentoring a group of young girls weekly. I believe 
+                    commitment and participation will open many doors to opportunities of success. Do not let your 
+                    circumstance define your destination because you are the driver of your own journey.
                   </p>
                 </div>
               </div>
