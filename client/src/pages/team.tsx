@@ -87,21 +87,21 @@ const Team = () => {
             </h2>
             
             <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-8 max-w-7xl mx-auto">
-              {/* Audery February */}
+              {/* Audrey February */}
               <div className="bg-white p-8 rounded-lg shadow-lg">
                 <div className="text-center mb-6">
                   <img 
                     src={auderyPhoto} 
-                    alt="Audery February, Fundraiser and Communications Officer" 
+                    alt="Audrey February, Fundraiser and Communications Officer" 
                     className="w-48 h-48 object-cover rounded-full mx-auto mb-4 shadow-lg"
                   />
-                  <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Audery February</h3>
+                  <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Audrey February</h3>
                   <p className="text-lg font-semibold text-brave-teal">Fundraiser and Communications Officer</p>
                 </div>
                 
                 <div className="text-left">
                   <p className="text-gray-700 leading-relaxed">
-                    My name is Audery February. I am a helpful, considerate, warm-hearted and friendly person. 
+                    My name is Audrey February. I am a helpful, considerate, warm-hearted and friendly person. 
                     I believe in the importance of uplifting young people, particularly girls. I am passionate 
                     about community work as well as the tourism industry. I won the Rise Africa award, which 
                     recognizes Africa's rising stars in the travel industry as part of the We Are Africa 
