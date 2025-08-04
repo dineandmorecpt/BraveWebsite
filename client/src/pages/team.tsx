@@ -4,6 +4,8 @@ import kellyPhoto from "@assets/kelly-petersen.jpg";
 import leeAnnePhoto from "@assets/lee-anne-jenkins.jpg";
 import alexisPhoto from "@assets/alexis-brown.jpg";
 import katiaPhoto from "@assets/katia-stipinovich.jpg";
+import dominiquePhoto from "@assets/dominique-fortune.jpg";
+import sunePhoto from "@assets/sune-gordon.jpg";
 
 const Team = () => {
   return (
@@ -243,14 +245,53 @@ const Team = () => {
         </div>
       </div>
 
-      {/* Additional Team Sections - Coming Soon */}
+      {/* Part-Time Staff Section */}
       <div className="py-16 bg-white">
-        <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">More Team Members</h2>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            We're currently updating this section to showcase our full team including additional staff, 
-            volunteers, and senior leaders. Check back soon to meet everyone who makes our work possible.
-          </p>
+        <div className="container mx-auto px-4">
+          <div className="max-w-6xl mx-auto">
+            <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 font-montserrat text-brave-gray">
+              Part-Time Staff
+            </h2>
+            
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
+              {/* Sune Gordon */}
+              <div className="bg-white p-8 rounded-lg shadow-lg border border-gray-100">
+                <div className="text-center mb-6">
+                  <img 
+                    src={sunePhoto} 
+                    alt="Sune Gordon, Senior Leader" 
+                    className="w-48 h-48 object-cover rounded-full mx-auto mb-4 shadow-lg"
+                  />
+                  <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Sune Gordon</h3>
+                  <p className="text-lg font-semibold text-brave-teal">Senior Leader</p>
+                </div>
+              </div>
+              
+              {/* Dominique Fortune */}
+              <div className="bg-white p-8 rounded-lg shadow-lg border border-gray-100">
+                <div className="text-center mb-6">
+                  <img 
+                    src={dominiquePhoto} 
+                    alt="Dominique Fortune, Senior Leader" 
+                    className="w-48 h-48 object-cover rounded-full mx-auto mb-4 shadow-lg"
+                  />
+                  <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Dominique Fortune</h3>
+                  <p className="text-lg font-semibold text-brave-teal">Senior Leader</p>
+                </div>
+              </div>
+              
+              {/* Shaina Kemp */}
+              <div className="bg-white p-8 rounded-lg shadow-lg border border-gray-100">
+                <div className="text-center mb-6">
+                  <div className="w-48 h-48 mx-auto mb-4 bg-brave-teal rounded-full flex items-center justify-center shadow-lg">
+                    <span className="text-white font-bold text-4xl">SK</span>
+                  </div>
+                  <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Shaina Kemp</h3>
+                  <p className="text-lg font-semibold text-brave-teal">Senior Leader</p>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </>
