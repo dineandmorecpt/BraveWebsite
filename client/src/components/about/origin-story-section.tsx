@@ -7,56 +7,40 @@ const OriginStorySection = () => {
         <div className="grid md:grid-cols-2 gap-12">
           {/* Origins Column */}
           <div>
-            <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">How BRAVE Started</h2>
+            <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">Background for BRAVE Girls</h2>
             <p className="text-lg leading-relaxed mb-6">
-              BRAVE Foundation was born from a personal connection to Manenberg and a deep understanding of 
-              the challenges facing young girls in the community. Our founder, after volunteering as a 
-              teacher in the area, witnessed firsthand the tremendous potential in girls who lacked 
-              opportunities and support systems.
+              Brave Rock Girl was founded in 2010 by India Baird, a Human Rights Lawyer and Activist and a group of ten-year-old girls who wanted a safe place at their school. Since then, the organisation has grown from strength to strength, providing after school classes and camps for over 1000 girls in Manenberg from 2010 to present.
             </p>
             <p className="text-lg leading-relaxed mb-6">
-              What began as informal tutoring sessions in 2012 quickly grew as more girls sought 
-              educational support. Recognizing the need for a structured approach, BRAVE was officially 
-              established in 2015 with a clear mission to empower girls through education, mentorship, 
-              and community engagement.
+              BRAVE has achieved remarkable milestones including installing 65 public Safe Space benches around Cape Town and the Western Cape in partnership with the arts and design community, successfully advocating for the construction of a 800-student school, and writing ten children's books about well-known South African women.
             </p>
             <p className="text-lg leading-relaxed">
-              From our humble beginnings supporting 15 girls, we've grown into a comprehensive organization 
-              providing multiple programs to hundreds of girls throughout Manenberg. Our growth reflects 
-              both the community's needs and the positive impact of our approach, which combines academic 
-              support with personal development and community connection.
+              The organisation embarked on eight Road Trips across South Africa, Kenya and the US, to document and report on the conditions of girls around the country. BRAVE girls have published over 50 articles in online and print publications, produced six short films, six digital stories, numerous radio shows, and spoken at many events across South Africa, Kenya and the US.
             </p>
           </div>
           
-          {/* Mission and Vision Column */}
+          {/* Accomplishments and Approach Column */}
           <div>
-            <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">What We Strive For</h2>
+            <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">Our Impact & Approach</h2>
             
             <div className="mb-8 bg-white p-6 rounded-lg shadow-md">
-              <h3 className="text-xl font-bold mb-4 font-montserrat text-brave-teal">Mission</h3>
+              <h3 className="text-xl font-bold mb-4 font-montserrat text-brave-teal">Media & Advocacy</h3>
               <p className="text-lg">
-                To empower girls in Manenberg through quality education, mentorship, and life skills 
-                development, enabling them to overcome barriers, realize their potential, and become 
-                agents of positive change in their communities.
+                BRAVE girls have published over 50 articles in online and print publications, produced six short films, six digital stories, numerous radio shows, and spoken at many events across South Africa, Kenya and the US.
               </p>
             </div>
             
             <div className="mb-8 bg-white p-6 rounded-lg shadow-md">
-              <h3 className="text-xl font-bold mb-4 font-montserrat text-brave-teal">Vision</h3>
+              <h3 className="text-xl font-bold mb-4 font-montserrat text-brave-teal">Community Infrastructure</h3>
               <p className="text-lg">
-                We envision a future where every girl in Manenberg has equal access to education, 
-                opportunities, and resources to pursue her dreams, breaking cycles of inequality 
-                and contributing to a more just society.
+                We have installed 65 public Safe Space benches around Cape Town and the Western Cape in partnership with the arts and design community, and successfully advocated for the construction of a 800-student school.
               </p>
             </div>
             
             <div className="bg-white p-6 rounded-lg shadow-md">
-              <h3 className="text-xl font-bold mb-4 font-montserrat text-brave-teal">Road Trips</h3>
+              <h3 className="text-xl font-bold mb-4 font-montserrat text-brave-teal">Collaborative Leadership</h3>
               <p className="text-lg">
-                Beyond our regular programs, we organize educational road trips that expose girls to 
-                new environments, institutions of higher learning, and career possibilities. These 
-                experiences broaden horizons and inspire ambitions beyond what many have previously 
-                imagined for themselves.
+                Brave Rock Girl creates opportunities for girls and collaborates with organisations and people who can provide the resources, knowledge, experience, and safety that girls need to lead.
               </p>
             </div>
           </div>
