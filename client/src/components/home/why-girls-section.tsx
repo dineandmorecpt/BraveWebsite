@@ -9,17 +9,10 @@ const WhyGirlsSection = () => {
           <div>
             <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">Why Girls?</h2>
             <p className="text-lg leading-relaxed mb-6">
-              Girls in many communities face unique challenges that can limit their educational 
-              opportunities and future prospects. Research shows that when girls receive equal 
-              education, entire communities benefit. Yet worldwide, girls are more likely to be 
-              excluded from education due to gender bias, early marriage, safety concerns, and 
-              economic pressures.
+              Girl-led organisations are best at listening to and advocating on behalf of girls. Girl-focused organizations provide safe spaces where girls can learn to lead without fear. In South Africa, due to cultural norms, pervasive patriarchy, and rampant gender-based violence, there are limited opportunities for girls to learn to lead. Girl-led organizations are rare.
             </p>
             <p className="text-lg leading-relaxed">
-              By specifically supporting girls' education, we're addressing these systemic barriers 
-              and working toward gender equality. Educated girls marry later, have healthier children, 
-              earn more income, and reinvest 90% of it in their families, creating a positive cycle 
-              of change that extends beyond individuals to transform communities.
+              Yet the challenges facing girls and young women are worsening. This is especially true in communities like Manenberg, where HIV is on the rise among 15-25 year-old girls and young women and many girls report having had forced sexual experience before 15.
             </p>
           </div>
           
