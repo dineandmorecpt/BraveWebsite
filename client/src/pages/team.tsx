@@ -1,6 +1,6 @@
 import { Helmet } from 'react-helmet';
 import auderyPhoto from "@assets/Audery_1754314130005.jpg";
-// Using direct asset path for Kelly's photo
+import kellyPhoto from "@assets/kelly-petersen.jpg";
 
 const Team = () => {
   return (
@@ -111,7 +111,7 @@ const Team = () => {
               <div className="bg-white p-8 rounded-lg shadow-lg">
                 <div className="text-center mb-6">
                   <img 
-                    src="/attached_assets/Kelly Petersen_1754314525899.JPG" 
+                    src={kellyPhoto} 
                     alt="Kelly Petersen, Founding Member, Office and Finance Administrator" 
                     className="w-48 h-48 object-cover rounded-full mx-auto mb-4 shadow-lg"
                   />
