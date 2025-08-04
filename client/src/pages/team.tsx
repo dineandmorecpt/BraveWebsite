@@ -332,6 +332,32 @@ const Team = () => {
           </div>
         </div>
       </div>
+
+      {/* Concluded Funders Section */}
+      <div className="py-16 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="max-w-6xl mx-auto">
+            <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 font-montserrat text-brave-gray">
+              Concluded Funders
+            </h2>
+            
+            <div className="flex justify-center">
+              <div className="bg-gray-50 p-6 rounded-lg shadow-md border border-gray-200 text-center max-w-sm">
+                <h3 className="text-base font-semibold text-brave-gray">
+                  Abercrombie & Kent Philanthropy
+                </h3>
+              </div>
+            </div>
+            
+            <div className="text-center mt-8">
+              <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+                We extend our heartfelt gratitude to our past funders whose support helped establish and grow our programs. 
+                Their contributions continue to impact the lives of the girls we serve.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
     </>
   );
 };
