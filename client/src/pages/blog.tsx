@@ -147,8 +147,8 @@ const Blog = () => {
                     alt={post.title}
                     className="w-full h-48 object-cover"
                   />
-                  <div className="absolute top-4 left-4 bg-brave-teal text-white px-3 py-2 rounded-lg text-sm font-semibold">
-                    {post.date.split(' ').slice(0, 2).join('\n').replace(' ', '\\\n\\\n')}
+                  <div className="absolute top-4 left-4 bg-brave-teal text-white px-3 py-2 rounded-lg text-sm font-semibold whitespace-pre-line text-center">
+                    {post.date.split(' ')[0]}{'\n\\\\n'}{post.date.split(' ')[1]}
                   </div>
                 </div>
 
