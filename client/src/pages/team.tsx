@@ -1,4 +1,5 @@
 import { Helmet } from 'react-helmet';
+import auderyPhoto from "@assets/Audery_1754314130005.jpg";
 
 const Team = () => {
   return (
@@ -73,12 +74,48 @@ const Team = () => {
         </div>
       </div>
 
-      {/* Additional Team Sections - Coming Soon */}
+      {/* Core Team Section */}
       <div className="py-16 bg-brave-light-gray">
+        <div className="container mx-auto px-4">
+          <div className="max-w-6xl mx-auto">
+            <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 font-montserrat text-brave-gray">
+              Core Team
+            </h2>
+            
+            <div className="max-w-2xl mx-auto">
+              {/* Audery February */}
+              <div className="bg-white p-8 rounded-lg shadow-lg">
+                <div className="text-center mb-6">
+                  <img 
+                    src={auderyPhoto} 
+                    alt="Audery February, Fundraiser and Communications Officer" 
+                    className="w-48 h-48 object-cover rounded-full mx-auto mb-4 shadow-lg"
+                  />
+                  <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Audery February</h3>
+                  <p className="text-lg font-semibold text-brave-teal">Fundraiser and Communications Officer</p>
+                </div>
+                
+                <div className="text-left">
+                  <p className="text-gray-700 leading-relaxed">
+                    My name is Audery February. I am a helpful, considerate, warm-hearted and friendly person. 
+                    I believe in the importance of uplifting young people, particularly girls. I am passionate 
+                    about community work as well as the tourism industry. I won the Rise Africa award, which 
+                    recognizes Africa's rising stars in the travel industry as part of the We Are Africa 
+                    Innovation Awards 2020.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Additional Team Sections - Coming Soon */}
+      <div className="py-16 bg-white">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">More Team Members</h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            We're currently updating this section to showcase our full team including staff, 
+            We're currently updating this section to showcase our full team including additional staff, 
             volunteers, and senior leaders. Check back soon to meet everyone who makes our work possible.
           </p>
         </div>
