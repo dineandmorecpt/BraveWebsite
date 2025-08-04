@@ -3,6 +3,7 @@ import auderyPhoto from "@assets/Audery_1754314130005.jpg";
 import kellyPhoto from "@assets/kelly-petersen.jpg";
 import leeAnnePhoto from "@assets/lee-anne-jenkins.jpg";
 import alexisPhoto from "@assets/alexis-brown.jpg";
+import katiaPhoto from "@assets/katia-stipinovich.jpg";
 
 const Team = () => {
   return (
@@ -85,7 +86,7 @@ const Team = () => {
               Core Team
             </h2>
             
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-8 max-w-7xl mx-auto">
               {/* Audery February */}
               <div className="bg-white p-8 rounded-lg shadow-lg">
                 <div className="text-center mb-6">
@@ -170,6 +171,28 @@ const Team = () => {
                     I am full of energy and life. A nature lover! I enjoy the ocean and hiking. I believe that if we 
                     give people a safe environment they are able to show up as their authentic self. I believe that 
                     life should be lived and that every moment counts! Believe and trust the process.
+                  </p>
+                </div>
+              </div>
+              
+              {/* Katia Stipinovich */}
+              <div className="bg-white p-8 rounded-lg shadow-lg">
+                <div className="text-center mb-6">
+                  <img 
+                    src={katiaPhoto} 
+                    alt="Katia Stipinovich, Financial Assistant (Consultant)" 
+                    className="w-48 h-48 object-cover rounded-full mx-auto mb-4 shadow-lg"
+                  />
+                  <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Katia Stipinovich</h3>
+                  <p className="text-lg font-semibold text-brave-teal">Financial Assistant (Consultant)</p>
+                </div>
+                
+                <div className="text-left">
+                  <p className="text-gray-700 leading-relaxed">
+                    Katia joined BRAVE at the end of 2019. She holds a CIMA Diploma in Management accounting and a BSC 
+                    in Economics and Mathematics from St. Lawrence University. Prior to working with BRAVE she worked 
+                    as an accountant and bookkeeper in the Property development, asset management and hospitality 
+                    industry for ten years.
                   </p>
                 </div>
               </div>
