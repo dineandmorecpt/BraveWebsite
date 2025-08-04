@@ -1,84 +1,125 @@
-import { Users, Shield, Award, Check } from "lucide-react";
+import { Users, Shield, Award, Check, Heart, Target, Eye } from "lucide-react";
 
 const ValuesMandateSection = () => {
   const values = [
     {
       icon: <Users className="text-white text-2xl" />,
-      title: "Inclusivity",
-      description: "We welcome and respect all girls regardless of background, ability, or circumstance."
+      title: "Girl-led organisation",
+      description: "We believe that girls can lead and therefore we are committed to seeing girls and young women lead Brave Rock Girl"
     },
     {
       icon: <Shield className="text-white text-2xl" />,
       title: "Integrity",
-      description: "We operate with honesty, transparency, and ethical principles in all our work."
+      description: "Acting with honesty and independence of mind in the best interest of the organisation and all its stakeholders"
     },
     {
       icon: <Award className="text-white text-2xl" />,
       title: "Competence",
-      description: "We commit to excellence, continuous learning, and evidence-based practices."
+      description: "Having the knowledge and skills required for governing the organisation effectively"
+    },
+    {
+      icon: <Heart className="text-white text-2xl" />,
+      title: "Bravery",
+      description: "Having the courage to act bravely and face our fears"
+    },
+    {
+      icon: <Target className="text-white text-2xl" />,
+      title: "Inclusivity",
+      description: "There is space for marginalized people in our organisation"
+    },
+    {
+      icon: <Eye className="text-white text-2xl" />,
+      title: "Respect",
+      description: "Acknowledge the intrinsic dignity and worth of each person"
     }
   ];
 
   const mandatePoints = [
-    "Creating safe spaces where girls can learn, grow, and express themselves freely",
-    "Providing academic support that complements school curriculum",
-    "Offering mentorship and role models to inspire future paths",
-    "Developing life skills essential for personal and professional success",
-    "Engaging with families and the wider community to create sustainable change"
+    "Advocating for the rights of girls and young women to inform policy-creation that will enable real change and justice for them",
+    "Educating girls on their own health, expressing themselves through writing and conversation",
+    "Exposing girls to new experiences and people",
+    "Supporting girls by building a sisterhood and supporting their needs"
   ];
 
   return (
-    <div className="py-16 bg-brave-light-gray">
+    <div className="py-16 bg-white">
       <div className="container mx-auto px-4">
-        <div className="grid md:grid-cols-2 gap-12">
-          {/* Values Column */}
-          <div>
-            <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">Values</h2>
+        {/* Vision and Mission Section */}
+        <div className="max-w-4xl mx-auto text-center mb-16">
+          <h2 className="text-3xl md:text-4xl font-bold mb-12 font-montserrat text-brave-gray">Vision & Mission</h2>
+          
+          <div className="grid md:grid-cols-2 gap-8 mb-12">
+            <div className="bg-brave-light-gray p-8 rounded-lg">
+              <h3 className="text-2xl font-bold mb-4 font-montserrat text-brave-teal">Vision</h3>
+              <p className="text-lg leading-relaxed">
+                African girls lead, speak up and create safe spaces
+              </p>
+            </div>
             
-            <div className="grid grid-cols-2 gap-6">
-              {values.slice(0, 2).map((value, index) => (
-                <div key={index} className="bg-white p-6 rounded-lg shadow-md text-center">
-                  <div className="w-16 h-16 mx-auto bg-brave-teal rounded-full flex items-center justify-center mb-4">
-                    {value.icon}
-                  </div>
-                  <h3 className="text-xl font-bold mb-2 font-montserrat">{value.title}</h3>
-                  <p>{value.description}</p>
-                </div>
-              ))}
-              
-              <div className="bg-white p-6 rounded-lg shadow-md text-center col-span-2 max-w-xs mx-auto">
-                <div className="w-16 h-16 mx-auto bg-brave-teal rounded-full flex items-center justify-center mb-4">
-                  {values[2].icon}
-                </div>
-                <h3 className="text-xl font-bold mb-2 font-montserrat">{values[2].title}</h3>
-                <p>{values[2].description}</p>
-              </div>
+            <div className="bg-brave-light-gray p-8 rounded-lg">
+              <h3 className="text-2xl font-bold mb-4 font-montserrat text-brave-teal">Mission</h3>
+              <p className="text-lg leading-relaxed">
+                To inspire and empower girl leaders
+              </p>
             </div>
           </div>
+        </div>
+
+        {/* Mandate Section */}
+        <div className="mb-16">
+          <h2 className="text-3xl font-bold mb-8 text-center font-montserrat text-brave-gray">Mandate</h2>
+          <div className="max-w-4xl mx-auto bg-brave-light-gray p-8 rounded-lg">
+            <p className="text-lg leading-relaxed mb-6">
+              To empower girls and young women to speak up for themselves and others, to lead and create safe spaces in their communities that will allow them to fight intergenerational cycles of violence and poverty. This shall be achieved through, inter alia:
+            </p>
+            
+            <ul className="space-y-4 pl-6">
+              {mandatePoints.map((point, index) => (
+                <li key={index} className="flex">
+                  <Check className="text-brave-teal flex-shrink-0 mt-1 mr-2" />
+                  <span className="text-lg">{point}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        {/* Values Section */}
+        <div>
+          <h2 className="text-3xl font-bold mb-12 text-center font-montserrat text-brave-gray">Values</h2>
           
-          {/* Mandate Column */}
-          <div>
-            <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">Mandate</h2>
-            <div className="bg-white p-8 rounded-lg shadow-md">
-              <p className="text-lg leading-relaxed mb-6">
-                BRAVE Foundation is committed to addressing the specific educational, social, and economic 
-                challenges facing girls in Manenberg. Our mandate extends beyond conventional education to include:
-              </p>
-              
-              <ul className="space-y-4 pl-6 mb-6">
-                {mandatePoints.map((point, index) => (
-                  <li key={index} className="flex">
-                    <Check className="text-brave-teal flex-shrink-0 mt-1 mr-2" />
-                    <span>{point}</span>
-                  </li>
-                ))}
-              </ul>
-              
-              <p className="text-lg leading-relaxed">
-                Through this comprehensive approach, we work to dismantle barriers to education and 
-                opportunity, empowering girls to define their own futures and contribute to positive 
-                transformation in their community.
-              </p>
+          <div className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+            {values.map((value, index) => (
+              <div key={index} className="bg-brave-light-gray p-6 rounded-lg shadow-md text-center">
+                <div className="w-16 h-16 mx-auto bg-brave-teal rounded-full flex items-center justify-center mb-4">
+                  {value.icon}
+                </div>
+                <h3 className="text-xl font-bold mb-3 font-montserrat text-brave-gray">{value.title}</h3>
+                <p className="leading-relaxed">{value.description}</p>
+              </div>
+            ))}
+          </div>
+
+          {/* Additional Values */}
+          <div className="max-w-4xl mx-auto mt-8 space-y-4">
+            <div className="bg-brave-light-gray p-6 rounded-lg">
+              <h4 className="font-bold text-lg mb-2 text-brave-teal">Girls' participation:</h4>
+              <p>We encourage girls and young women to participate fully</p>
+            </div>
+            
+            <div className="bg-brave-light-gray p-6 rounded-lg">
+              <h4 className="font-bold text-lg mb-2 text-brave-teal">Commitment:</h4>
+              <p>Diligence in performing duties and devoting sufficient time and energy to the affairs of the organisation</p>
+            </div>
+            
+            <div className="bg-brave-light-gray p-6 rounded-lg">
+              <h4 className="font-bold text-lg mb-2 text-brave-teal">Objectivity:</h4>
+              <p>Governing without bias, conflict of interest or the undue influence of other parties</p>
+            </div>
+            
+            <div className="bg-brave-light-gray p-6 rounded-lg">
+              <h4 className="font-bold text-lg mb-2 text-brave-teal">Compassion:</h4>
+              <p>Understanding that the mission of Brave Rock Girl is centred around enriching the lives of girls and young women and never acting in a way that dehumanises, endangers, or marginalises any individual or community that we serve</p>
             </div>
           </div>
         </div>
