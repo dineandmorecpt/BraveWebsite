@@ -14,12 +14,72 @@ const Team = () => {
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://brave-foundation.org/team" />
       </Helmet>
-      <div className="min-h-[60vh] py-16 flex items-center justify-center">
+      {/* Hero Section */}
+      <div className="bg-brave-light-gray py-16">
         <div className="container mx-auto px-4 text-center">
-          <h1 className="text-4xl md:text-6xl font-bold text-brave-gray mb-6">Our Team</h1>
-          <p className="text-xl max-w-2xl mx-auto">
-            This page is under construction. Check back soon to meet the dedicated team 
-            behind BRAVE Foundation's work.
+          <h1 className="text-4xl md:text-6xl font-bold text-brave-gray mb-6 font-montserrat">Our Team</h1>
+          <p className="text-xl max-w-3xl mx-auto">
+            Meet the dedicated individuals who make BRAVE's mission possible through leadership, 
+            expertise, and unwavering commitment to empowering girls.
+          </p>
+        </div>
+      </div>
+
+      {/* Management Committee Section */}
+      <div className="py-16 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="max-w-6xl mx-auto">
+            <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 font-montserrat text-brave-gray">
+              Management Committee
+            </h2>
+            
+            <div className="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto">
+              {/* India Baird */}
+              <div className="bg-brave-light-gray p-8 rounded-lg text-center">
+                <div className="w-32 h-32 bg-brave-teal rounded-full flex items-center justify-center mx-auto mb-6">
+                  <span className="text-white text-4xl font-bold">IB</span>
+                </div>
+                <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">India Baird</h3>
+                <p className="text-lg font-semibold mb-4 text-brave-teal">Founder, Human Rights Lawyer and Activist</p>
+                <div className="bg-white p-4 rounded-lg">
+                  <p className="text-gray-600 italic">
+                    Bio information would be provided here. Please share your bio to complete this section.
+                  </p>
+                </div>
+              </div>
+              
+              {/* Lynn Davis */}
+              <div className="bg-brave-light-gray p-8 rounded-lg text-center">
+                <div className="w-32 h-32 bg-brave-teal rounded-full flex items-center justify-center mx-auto mb-6">
+                  <span className="text-white text-4xl font-bold">LD</span>
+                </div>
+                <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Lynn Davis</h3>
+                <p className="text-lg font-semibold mb-4 text-brave-teal">CA(SA) Financial Director</p>
+                <div className="bg-white p-4 rounded-lg">
+                  <p className="text-gray-600 italic">
+                    Bio information would be provided here. Please share your bio to complete this section.
+                  </p>
+                </div>
+              </div>
+            </div>
+            
+            <div className="mt-12 text-center">
+              <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+                Our Management Committee provides strategic oversight and governance to ensure BRAVE 
+                continues to fulfill its mission of empowering girls through education and mentorship.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Additional Team Sections - Coming Soon */}
+      <div className="py-16 bg-brave-light-gray">
+        <div className="container mx-auto px-4 text-center">
+          <h2 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">More Team Members</h2>
+          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+            We're currently updating this section to showcase our full team including staff, 
+            volunteers, and senior leaders. Check back soon to meet everyone who makes our work possible.
           </p>
         </div>
       </div>
