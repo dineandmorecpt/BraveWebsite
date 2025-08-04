@@ -1,5 +1,6 @@
 import { Helmet } from 'react-helmet';
 import auderyPhoto from "@assets/Audery_1754314130005.jpg";
+// Kelly's photo will be referenced directly in the component
 
 const Team = () => {
   return (
@@ -82,7 +83,7 @@ const Team = () => {
               Core Team
             </h2>
             
-            <div className="max-w-2xl mx-auto">
+            <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
               {/* Audery February */}
               <div className="bg-white p-8 rounded-lg shadow-lg">
                 <div className="text-center mb-6">
@@ -102,6 +103,27 @@ const Team = () => {
                     about community work as well as the tourism industry. I won the Rise Africa award, which 
                     recognizes Africa's rising stars in the travel industry as part of the We Are Africa 
                     Innovation Awards 2020.
+                  </p>
+                </div>
+              </div>
+              
+              {/* Kelly Petersen */}
+              <div className="bg-white p-8 rounded-lg shadow-lg">
+                <div className="text-center mb-6">
+                  <img 
+                    src="/attached_assets/Kelly Petersen_1754314525899.JPG" 
+                    alt="Kelly Petersen, Founding Member, Office and Finance Administrator" 
+                    className="w-48 h-48 object-cover rounded-full mx-auto mb-4 shadow-lg"
+                  />
+                  <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Kelly Petersen</h3>
+                  <p className="text-lg font-semibold text-brave-teal">Founding Member, Office and Finance Administrator</p>
+                </div>
+                
+                <div className="text-left">
+                  <p className="text-gray-700 leading-relaxed">
+                    I am a dedicated, organized, and punctual individual and always willing to learn new skills. 
+                    I can work well in a team but also on my own as I like to set goals that I know I will achieve. 
+                    I enjoy music and food but most of all spending time with my loved ones.
                   </p>
                 </div>
               </div>
