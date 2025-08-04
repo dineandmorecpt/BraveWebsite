@@ -259,8 +259,22 @@ const Impact = () => {
         </div>
       </div>
 
-      {/* Call to Action */}
+      {/* Benefits of Brave Section */}
       <div className="py-16 bg-white">
+        <div className="container mx-auto px-4">
+          <h3 className="text-3xl md:text-4xl font-bold mb-12 text-center font-montserrat text-brave-gray">
+            Benefits of BRAVE
+          </h3>
+          <div className="max-w-4xl mx-auto">
+            <p className="text-lg leading-relaxed text-center">
+              BRAVE is dedicated to regular monitoring and evaluation of our programs and includes girls and their families in this process. We evaluate the impact we have on individual girls' lives, including their confidence, academic performance, self-esteem, and relationships with others, as well as the number of girls who we work with who continue their education beyond secondary school.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      {/* Call to Action */}
+      <div className="py-16 bg-brave-light-gray">
         <div className="container mx-auto px-4 text-center">
           <h3 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">
             Be Part of the Change
