@@ -192,7 +192,7 @@ const Team = () => {
                     Katia joined BRAVE at the end of 2019. She holds a CIMA Diploma in Management accounting and a BSC 
                     in Economics and Mathematics from St. Lawrence University. Prior to working with BRAVE she worked 
                     as an accountant and bookkeeper in the Property development, asset management and hospitality 
-                    industry for ten years.
+                    industry for ten years. Outside of work, Katia enjoys exploring the various hiking trails Cape Town has to offer.
                   </p>
                 </div>
               </div>
