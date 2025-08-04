@@ -86,7 +86,7 @@ const Team = () => {
               Core Team
             </h2>
             
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-8 max-w-7xl mx-auto">
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-7 gap-8 max-w-7xl mx-auto">
               {/* Audrey February */}
               <div className="bg-white p-8 rounded-lg shadow-lg">
                 <div className="text-center mb-6">
@@ -214,6 +214,27 @@ const Team = () => {
                     and families through psychosocial services, group facilitation, and outreach work. At BRAVE Rock Girl, 
                     I am committed to creating safe, inclusive spaces where young people feel heard, supported, and inspired 
                     to reach their full potential.
+                  </p>
+                </div>
+              </div>
+              
+              {/* Nadia Van Der Westhuizen */}
+              <div className="bg-white p-8 rounded-lg shadow-lg">
+                <div className="text-center mb-6">
+                  <div className="w-48 h-48 mx-auto mb-4 bg-brave-teal rounded-full flex items-center justify-center shadow-lg">
+                    <span className="text-white font-bold text-4xl">NV</span>
+                  </div>
+                  <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Nadia Van Der Westhuizen</h3>
+                  <p className="text-lg font-semibold text-brave-teal">Youth Fellow</p>
+                </div>
+                
+                <div className="text-left">
+                  <p className="text-gray-700 leading-relaxed">
+                    My name is Nadia Van Der Westhuizen. I am a Mental Health Facilitator at BRAVE Rock Girl. I aim to 
+                    create safe, supportive spaces where girls can find their voice, build inner strength, and make 
+                    empowered choices. Through creative and engaging workshops, I help young people navigate life's 
+                    challenges with confidence and compassion. I am committed to walking alongside the girls as they 
+                    grow into bold, BRAVE leaders of change.
                   </p>
                 </div>
               </div>
