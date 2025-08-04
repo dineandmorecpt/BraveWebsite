@@ -20,41 +20,55 @@ interface Programme {
 const CurrentProgrammesSection = () => {
   const programmes: Programme[] = [
     {
-      title: "After-School Academic Support",
-      description: "Our core program provides daily after-school academic support in mathematics, science, languages, and other key subjects. Experienced tutors work with small groups to provide personalized attention and address individual learning needs.",
-      image: academicSupportImg,
-      altText: "BRAVE programme participants and mentors in matching BRAVE t-shirts showcasing the supportive academic community",
-      ageGroup: "Grades 8-12",
-      featured: true
-    },
-    {
-      title: "Radical Meet Ups",
-      description: "Interactive leadership development sessions where girls share experiences, learn from each other, and develop confidence to speak up and lead. These sessions focus on personal growth, educational planning, and building strong peer support networks.",
+      title: "Radical Meet-Ups",
+      description: "Friday afternoon sessions featuring career talks by guest speakers, educational workshops focused on social issues including SRHR, ending gender-based violence and discrimination, and climate justice. Includes community conversations, monitoring and evaluation, story-telling to deepen self-knowledge, and capacitar work.",
       image: radicalMeetup1,
       altText: "BRAVE participants in an interactive leadership development session",
-      ageGroup: "Ages 13-18",
+      ageGroup: "96 Junior Girls",
       featured: true
     },
     {
-      title: "Career Pathways",
-      description: "Exposing girls to diverse career possibilities through workshops, site visits, and interactions with professionals from various fields.",
+      title: "Microadventures & Activity Clubs",
+      description: "Exposing Junior Girls to new experiences through outdoor adventures, cultural history and art activities, and Healthy Mind, Healthy Body Activity Clubs like dancing. Coding workshops introduce girls to the digital world.",
       image: careerPathwaysImg,
       altText: "BRAVE participants learning to surf as part of career exploration and outdoor adventure activities",
-      ageGroup: "Grades 10-12"
+      ageGroup: "All ages",
+      featured: true
     },
     {
-      title: "Big Sister Mentorship",
-      description: "Pairing girls with successful women mentors who provide guidance, support, and real-world perspectives on overcoming challenges.",
+      title: "Mental Health Support",
+      description: "Offering counselling sessions, therapeutic support groups for girls and caregivers, monthly Wellness Pop-up Sessions at schools for youth to meet and debrief, and providing referrals and reports as needed.",
       image: mentorshipImg,
       altText: "Three BRAVE participants wearing matching BRAVE t-shirts showing sisterhood and peer support",
       ageGroup: "All ages"
     },
     {
-      title: "Creative Expression",
-      description: "Using art, music, writing, and performance to build confidence, process experiences, and develop creative thinking skills.",
+      title: "Social Media Production",
+      description: "Facilitating writing and filming short projects by the girls, some taking place during events and at Radical Meet-Ups, giving girls opportunities to express themselves and have their voices heard.",
       image: creativeExpressionImg,
       altText: "BRAVE participants engaging in group activities and creative expression during a programme session",
       ageGroup: "All ages"
+    },
+    {
+      title: "Junior Girls Council",
+      description: "Leadership training including monthly educational workshops, at least two opportunities per year to attend relevant events outside the community, 2-day leadership training, and opportunities to support Senior Leaders.",
+      image: academicSupportImg,
+      altText: "BRAVE programme participants and mentors in matching BRAVE t-shirts showcasing the supportive academic community",
+      ageGroup: "Council Members"
+    },
+    {
+      title: "Care Packages & Education Support",
+      description: "Providing school supplies and shoes, helping girls return to school after dropping out, regular sanitary towel distribution, toiletries for sleepover activities, compassionate support and grocery packs during family loss, career talks, and assistance with post-matric applications.",
+      image: radicalMeetup2,
+      altText: "BRAVE participants in supportive community environment",
+      ageGroup: "All participants"
+    },
+    {
+      title: "Parent Engagement",
+      description: "Four quarterly parent engagements: large meetings to present activities and allow girls to share their work, M&E sessions with parents, group-specific parent meetings, and wellness mornings for parents.",
+      image: radicalMeetup3,
+      altText: "BRAVE community including parents and families",
+      ageGroup: "Parents & Families"
     }
   ];
 
@@ -122,20 +136,20 @@ const CurrentProgrammesSection = () => {
           ))}
         </div>
         
-        {/* Radical Meet Ups Detailed Section */}
+        {/* Programme Outcomes Section */}
         <div className="mt-16 pt-16">
-          <h3 className="text-2xl font-bold mb-8 text-center font-montserrat text-brave-gray">Radical Meet Ups in Action</h3>
+          <h3 className="text-2xl font-bold mb-8 text-center font-montserrat text-brave-gray">Programme Outcomes</h3>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
             <div className="rounded-lg overflow-hidden shadow-lg">
               <img 
                 src={radicalMeetup1} 
-                alt="BRAVE Radical Meet Up - Small Group Discussion" 
+                alt="BRAVE girls producing social media content" 
                 className="w-full h-48 object-cover"
               />
               <div className="p-4 bg-brave-light-gray">
-                <h4 className="font-semibold mb-2">Interactive Learning</h4>
+                <h4 className="font-semibold mb-2">Voice & Expression</h4>
                 <p className="text-sm">
-                  Small group sessions focused on personal development and educational goals.
+                  Girls produce social media content and have opportunities to express themselves, leading to their voices being heard.
                 </p>
               </div>
             </div>
@@ -143,13 +157,13 @@ const CurrentProgrammesSection = () => {
             <div className="rounded-lg overflow-hidden shadow-lg">
               <img 
                 src={radicalMeetup2} 
-                alt="BRAVE Radical Meet Up - Leadership Presentation" 
+                alt="BRAVE girls developing knowledge and skills" 
                 className="w-full h-48 object-cover"
               />
               <div className="p-4 bg-brave-light-gray">
-                <h4 className="font-semibold mb-2">Leadership Development</h4>
+                <h4 className="font-semibold mb-2">Knowledge & Skills</h4>
                 <p className="text-sm">
-                  Girls learn to present, facilitate discussions, and lead their peers.
+                  Girls gain increased knowledge of SRHR and develop personal skills, practicing self-healing tools and positive health practices.
                 </p>
               </div>
             </div>
@@ -157,13 +171,13 @@ const CurrentProgrammesSection = () => {
             <div className="rounded-lg overflow-hidden shadow-lg">
               <img 
                 src={radicalMeetup3} 
-                alt="BRAVE Radical Meet Up - Speaking Confidence" 
+                alt="BRAVE girls accessing new opportunities" 
                 className="w-full h-48 object-cover"
               />
               <div className="p-4 bg-brave-light-gray">
-                <h4 className="font-semibold mb-2">Public Speaking</h4>
+                <h4 className="font-semibold mb-2">New Opportunities</h4>
                 <p className="text-sm">
-                  Building confidence to speak up and share ideas in group settings.
+                  Access to new experiences, positive role models, safe spaces, and school supplies that support educational success.
                 </p>
               </div>
             </div>
@@ -171,13 +185,13 @@ const CurrentProgrammesSection = () => {
             <div className="rounded-lg overflow-hidden shadow-lg">
               <img 
                 src={radicalMeetup4} 
-                alt="BRAVE Radical Meet Up - Group Celebration" 
+                alt="BRAVE girls in supportive sisterhood" 
                 className="w-full h-48 object-cover"
               />
               <div className="p-4 bg-brave-light-gray">
-                <h4 className="font-semibold mb-2">Community Building</h4>
+                <h4 className="font-semibold mb-2">Sisterhood & Support</h4>
                 <p className="text-sm">
-                  Celebrating achievements and building strong peer support networks.
+                  Building strong sisterhood connections and support networks that provide ongoing encouragement and community.
                 </p>
               </div>
             </div>
@@ -185,9 +199,9 @@ const CurrentProgrammesSection = () => {
           
           <div className="text-center">
             <p className="text-lg max-w-3xl mx-auto text-gray-600">
-              Our Radical Meet Ups bring together girls from different age groups to share experiences, 
-              learn from each other, and develop leadership skills in a supportive environment. These 
-              sessions focus on personal growth, educational planning, and building confidence to speak up and lead.
+              Through these activities, on a short- and medium-term level, girls develop increased resilience, 
+              self-esteem, and agency to advocate for girls' rights. The programme creates lasting impact 
+              through comprehensive support, sisterhood, and opportunities for personal growth and leadership.
             </p>
           </div>
         </div>
