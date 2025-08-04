@@ -2,6 +2,7 @@ import { Helmet } from 'react-helmet';
 import auderyPhoto from "@assets/Audery_1754314130005.jpg";
 import kellyPhoto from "@assets/kelly-petersen.jpg";
 import leeAnnePhoto from "@assets/lee-anne-jenkins.jpg";
+import alexisPhoto from "@assets/alexis-brown.jpg";
 
 const Team = () => {
   return (
@@ -84,7 +85,7 @@ const Team = () => {
               Core Team
             </h2>
             
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
               {/* Audery February */}
               <div className="bg-white p-8 rounded-lg shadow-lg">
                 <div className="text-center mb-6">
@@ -148,6 +149,27 @@ const Team = () => {
                     I am passionate about children and find myself mentoring a group of young girls weekly. I believe 
                     commitment and participation will open many doors to opportunities of success. Do not let your 
                     circumstance define your destination because you are the driver of your own journey.
+                  </p>
+                </div>
+              </div>
+              
+              {/* Alexis Brown */}
+              <div className="bg-white p-8 rounded-lg shadow-lg">
+                <div className="text-center mb-6">
+                  <img 
+                    src={alexisPhoto} 
+                    alt="Alexis Brown, Innovations Officer" 
+                    className="w-48 h-48 object-cover rounded-full mx-auto mb-4 shadow-lg"
+                  />
+                  <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Alexis Brown</h3>
+                  <p className="text-lg font-semibold text-brave-teal">Innovations Officer</p>
+                </div>
+                
+                <div className="text-left">
+                  <p className="text-gray-700 leading-relaxed">
+                    I am full of energy and life. A nature lover! I enjoy the ocean and hiking. I believe that if we 
+                    give people a safe environment they are able to show up as their authentic self. I believe that 
+                    life should be lived and that every moment counts! Believe and trust the process.
                   </p>
                 </div>
               </div>
