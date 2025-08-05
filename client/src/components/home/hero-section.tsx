@@ -1,9 +1,12 @@
 import { Button } from "@/components/ui/button";
-import { Play } from "lucide-react";
+import { Play, X } from "lucide-react";
 import { Link } from "wouter";
+import { useState } from "react";
 import homeBgImage from "@assets/home-hero-bg.jpg";
 
 const HeroSection = () => {
+  const [isVideoModalOpen, setIsVideoModalOpen] = useState(false);
+
   return (
     <div className="relative bg-brave-light-gray">
       {/* Hero background image showing BRAVE participants in authentic group discussion */}
@@ -41,6 +44,7 @@ const HeroSection = () => {
             </div>
             <div className="mt-12">
               <button 
+                onClick={() => setIsVideoModalOpen(true)}
                 className="bg-white bg-opacity-20 hover:bg-opacity-30 rounded-full p-4 transition duration-300 text-white"
                 aria-label="Play video"
               >
@@ -51,6 +55,36 @@ const HeroSection = () => {
           </div>
         </div>
       </div>
+
+      {/* Video Modal */}
+      {isVideoModalOpen && (
+        <div className="fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center p-4 z-50">
+          <div className="bg-white rounded-lg max-w-4xl w-full max-h-[90vh] overflow-hidden">
+            <div className="flex justify-between items-center p-4 border-b border-gray-200">
+              <h3 className="text-xl font-bold font-montserrat text-brave-gray">
+                Watch Our Story
+              </h3>
+              <button
+                onClick={() => setIsVideoModalOpen(false)}
+                className="text-gray-400 hover:text-gray-600 transition-colors"
+              >
+                <X className="h-6 w-6" />
+              </button>
+            </div>
+            
+            <div className="relative w-full h-0 pb-[56.25%]"> {/* 16:9 aspect ratio */}
+              <iframe
+                className="absolute top-0 left-0 w-full h-full"
+                src="https://www.youtube.com/embed/BPxpXvaCf28?autoplay=1"
+                title="BRAVE Foundation Story"
+                frameBorder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              />
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 };
