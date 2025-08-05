@@ -12,7 +12,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
       const mockInstagramPosts = [
         {
           id: "1",
-          media_url: "/attached_assets/Radical Meet Ups_1754040705530.JPG",
+          media_url: "/attached_assets/radical-meetup-1.jpg",
           permalink: "https://www.instagram.com/brave_rockgirl/",
           caption: "Our girls learning new skills at today's Radical Meet-Up! Building leadership and confidence together. 💪 #BRAVEGirls #Leadership #Empowerment",
           media_type: "IMAGE",
@@ -20,7 +20,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
         },
         {
           id: "2", 
-          media_url: "/attached_assets/Microadventure-2_1754045378810.jpg",
+          media_url: "/attached_assets/microadventure-1.jpg",
           permalink: "https://www.instagram.com/brave_rockgirl/",
           caption: "Microadventure day! Our girls are exploring new opportunities and building confidence through outdoor experiences. 🌊 #Microadventures #BRAVEFoundation",
           media_type: "IMAGE",
@@ -28,9 +28,9 @@ export async function registerRoutes(app: Express): Promise<Server> {
         },
         {
           id: "3",
-          media_url: "/attached_assets/Wellness Pop Up_1754058425585.HEIC",
+          media_url: "/attached_assets/dance-club-1.jpg",
           permalink: "https://www.instagram.com/brave_rockgirl/",
-          caption: "Wellness Pop-Up session creating safe spaces for mental health support in our community. Self-care and sisterhood. ❤️ #MentalHealthMatters #BRAVE",
+          caption: "Dance club session! Healthy Mind, Healthy Body activities building confidence and joy through movement. ❤️ #HealthyMindHealthyBody #BRAVE",
           media_type: "IMAGE",
           timestamp: new Date(Date.now() - 6 * 24 * 60 * 60 * 1000).toISOString() // 6 days ago
         }
