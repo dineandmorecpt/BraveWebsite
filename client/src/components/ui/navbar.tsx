@@ -47,7 +47,7 @@ const Navbar = () => {
   };
 
   return (
-    <header className={`sticky top-0 bg-teal-500 z-50 transition-shadow duration-300 ${scrolled ? 'shadow-md' : ''}`}>
+    <header className={`sticky top-0 bg-teal-400 z-50 transition-shadow duration-300 ${scrolled ? 'shadow-md' : ''}`}>
       <div className="container mx-auto px-4 py-3 flex justify-between items-center">
         <div className="flex items-center">
           <Link href="/">
