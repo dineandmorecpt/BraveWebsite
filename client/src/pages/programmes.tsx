@@ -1,6 +1,7 @@
 import ProgrammesHeroSection from "@/components/programmes/programmes-hero-section";
 import TheoryOfChangeSection from "@/components/programmes/theory-of-change-section";
 import CurrentProgrammesSection from "@/components/programmes/current-programmes-section";
+import InstagramFeedSection from "@/components/programmes/instagram-feed-section";
 import { Helmet } from 'react-helmet';
 import portrait1 from "@assets/portrait-1.jpg";
 import portrait2 from "@assets/portrait-2.jpg";
@@ -77,6 +78,9 @@ const Programmes = () => {
             </div>
           </div>
         </div>
+
+        {/* Instagram Feed Section */}
+        <InstagramFeedSection />
       </div>
     </>
   );
