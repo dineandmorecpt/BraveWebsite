@@ -273,6 +273,68 @@ const Impact = () => {
         </div>
       </div>
 
+      {/* Program Evaluation Section */}
+      <div className="py-16 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto text-center">
+            <h3 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">
+              Measuring Our Impact
+            </h3>
+            <div className="text-lg leading-relaxed space-y-6 text-gray-700">
+              <p className="max-w-3xl mx-auto">
+                We are dedicated to regular evaluations of our programs. This includes evaluating the impact we have on individual girls' lives, including their confidence, academic performance, self-esteem and relationships with others.
+              </p>
+              <p className="max-w-3xl mx-auto">
+                We provide opportunities for girls to become educated, healthy, safe and empowered. Through comprehensive assessment and ongoing evaluation, we ensure our programs deliver meaningful, lasting change in the lives of the young women we serve.
+              </p>
+            </div>
+            
+            {/* Impact Areas Grid */}
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mt-12">
+              <div className="bg-brave-light-gray p-6 rounded-lg">
+                <div className="text-brave-teal text-3xl font-bold mb-3">
+                  📈
+                </div>
+                <h4 className="font-semibold text-brave-gray mb-2">Confidence</h4>
+                <p className="text-sm text-gray-600">
+                  Building self-assurance and leadership skills
+                </p>
+              </div>
+              
+              <div className="bg-brave-light-gray p-6 rounded-lg">
+                <div className="text-brave-teal text-3xl font-bold mb-3">
+                  🎓
+                </div>
+                <h4 className="font-semibold text-brave-gray mb-2">Academic Performance</h4>
+                <p className="text-sm text-gray-600">
+                  Improving educational outcomes and achievement
+                </p>
+              </div>
+              
+              <div className="bg-brave-light-gray p-6 rounded-lg">
+                <div className="text-brave-teal text-3xl font-bold mb-3">
+                  💪
+                </div>
+                <h4 className="font-semibold text-brave-gray mb-2">Self-Esteem</h4>
+                <p className="text-sm text-gray-600">
+                  Fostering positive self-image and worth
+                </p>
+              </div>
+              
+              <div className="bg-brave-light-gray p-6 rounded-lg">
+                <div className="text-brave-teal text-3xl font-bold mb-3">
+                  🤝
+                </div>
+                <h4 className="font-semibold text-brave-gray mb-2">Relationships</h4>
+                <p className="text-sm text-gray-600">
+                  Strengthening connections with family and peers
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
       {/* Call to Action */}
       <div className="py-16 bg-brave-light-gray">
         <div className="container mx-auto px-4 text-center">
