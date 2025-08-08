@@ -2,13 +2,20 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Helmet } from 'react-helmet';
+import { useState } from 'react';
+import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
+  const [selectedPost, setSelectedPost] = useState<number | null>(null);
+  const [visiblePosts, setVisiblePosts] = useState(6);
+  const [isDialogOpen, setIsDialogOpen] = useState(false);
+
   const blogPosts = [
     {
       id: 1,
       title: "Activism, Education and Knowledge-Sharing",
       excerpt: "How does participating in the 16 Days of Activism campaign add any value in a time of hopelessness and complacency? By Traci Hurling According to the SAPS Crime",
+      content: "How does participating in the 16 Days of Activism campaign add any value in a time of hopelessness and complacency? By Traci Hurling According to the SAPS Crime Statistics, in South Africa, one in four men admit to committing rape, and one in three women report being sexually assaulted. These statistics are deeply troubling and show the urgent need for advocacy and education around gender-based violence. The 16 Days of Activism campaign provides an important platform to raise awareness, educate communities, and advocate for systemic change. Through knowledge-sharing and community engagement, we can work together to create safer spaces for women and girls. Education is our most powerful tool in combating these issues and creating lasting change in our communities.",
       author: "Traci Hurling",
       date: "2023-12-05",
       category: "Uncategorized",
@@ -19,6 +26,7 @@ export default function Blog() {
       id: 2,
       title: "What does it mean to be a Woman",
       excerpt: "Being woman is a gift that we've been blessed with. Being woman for many is motherhood, marriage and becoming a housewife. Being woman is being a",
+      content: "Being woman is a gift that we've been blessed with. Being woman for many is motherhood, marriage and becoming a housewife. Being woman is being a nurturer, a caregiver, and a source of strength. But being a woman is so much more than these traditional roles. Being a woman means having the power to lead, to inspire, to create change in our communities. It means having dreams and ambitions that extend beyond societal expectations. Being a woman in today's world means fighting for equality, standing up for our rights, and supporting other women in their journeys. We are leaders, innovators, and change-makers. We are strong, resilient, and capable of achieving anything we set our minds to.",
       author: "Shaina Kemp",
       date: "2023-11-29",
       category: "Uncategorized",
@@ -29,6 +37,7 @@ export default function Blog() {
       id: 3,
       title: "Reflection on the Gang Violence",
       excerpt: "The last 5 months our community was badly affected by gang violence. This really numbed me as a community worker. I've been working for the last",
+      content: "The last 5 months our community was badly affected by gang violence. This really numbed me as a community worker. I've been working for the last 10 years in this community, and I have never experienced such fear and helplessness. Children couldn't go to school, families couldn't leave their homes, and the sound of gunshots became a daily reality. As a community worker, I felt overwhelmed and powerless in the face of such violence. But we cannot give up. We must continue to work together as a community to find solutions. We need to create safe spaces for our children, provide alternatives to gang involvement, and address the root causes of this violence - poverty, unemployment, and lack of opportunities. Our young people deserve better, and we must fight for their future.",
       author: "Community Worker",
       date: "2023-11-27",
       category: "Uncategorized",
@@ -39,6 +48,7 @@ export default function Blog() {
       id: 4,
       title: "Heritage and Housing: How Apartheid infrastructure and spatial planning continue to exacerbate the social challenges in Manenberg",
       excerpt: "In celebrating Heritage Month and Heritage Day, it is important to celebrate how much improvement we have made as a nation, but also what and whom",
+      content: "In celebrating Heritage Month and Heritage Day, it is important to celebrate how much improvement we have made as a nation, but also what and whom we have left behind. The legacy of apartheid continues to shape our communities today, particularly in areas like Manenberg where spatial planning was designed to separate and marginalize. The housing crisis, overcrowding, and lack of basic services are direct results of these historical injustices. We cannot move forward without acknowledging and addressing these structural inequalities. Our heritage includes both the beauty of our culture and the pain of our past. True transformation requires us to confront these realities and work towards creating more equitable communities where everyone has access to decent housing, education, and opportunities.",
       author: "Traci Hurling",
       date: "2023-09-27",
       category: "News Articles",
@@ -49,6 +59,7 @@ export default function Blog() {
       id: 5,
       title: "National Women's Day 2023: Celebrating Women in Sports",
       excerpt: "August is Women's Month in South Africa, and it is an opportunity to spotlight all that our women are and have achieved. Besides the month having",
+      content: "August is Women's Month in South Africa, and it is an opportunity to spotlight all that our women are and have achieved. Besides the month having significance, the 9th of August is a public holiday in South Africa known as National Women's Day. This day commemorates the march of 20,000 women who protested against the pass laws in 1956. Today, we celebrate women in all spheres of life, including sports. Women in sports have shown incredible determination, breaking barriers and setting new standards. From our local communities to international stages, South African women athletes continue to inspire young girls to pursue their dreams. Sports provide a platform for empowerment, building confidence, and developing leadership skills that extend far beyond the playing field.",
       author: "Traci Hurling",
       date: "2023-08-09",
       category: "News Articles",
@@ -59,6 +70,7 @@ export default function Blog() {
       id: 6,
       title: "My soul is fighting for Freedom Day",
       excerpt: "My soul is fighting for Freedom Day I don't know why but it's fighting to be honest I'm praying to myself day by day until it's gonna arrive the day",
+      content: "My soul is fighting for Freedom Day. I don't know why but it's fighting, to be honest. I'm praying to myself day by day until it's gonna arrive - the day when we truly experience the freedom our ancestors fought for. Freedom Day reminds us of the sacrifices made and the progress achieved, but it also forces us to question whether we are truly free. Freedom is not just about political liberation; it's about economic freedom, social justice, and equality. As young people, we carry the responsibility to continue the fight for true freedom - freedom from poverty, violence, and inequality. Our souls fight because we know that the journey to complete liberation is not over.",
       author: "Youth Reporter",
       date: "2023-06-01",
       category: "News Articles",
@@ -69,6 +81,7 @@ export default function Blog() {
       id: 7,
       title: "We celebrate Freedom Day, But are we really Free?",
       excerpt: "Freedom Day stems from the first post-apartheid election held on 27th of April 1994 where citizens from all race groups in South Africa over the age of",
+      content: "Freedom Day stems from the first post-apartheid election held on 27th of April 1994 where citizens from all race groups in South Africa over the age of 18 were allowed to vote. This historic day marked the end of apartheid and the beginning of a democratic South Africa. But as we celebrate this important milestone, we must ask ourselves: are we really free? While we have political freedom, many of us still face economic bondage, social inequality, and systemic barriers. True freedom means having access to quality education, healthcare, employment opportunities, and safe communities. For young people in townships like Manenberg, freedom is still a dream deferred. We must continue to work towards a society where everyone can truly experience the freedom our constitution promises.",
       author: "Youth Reporter",
       date: "2023-04-27",
       category: "Uncategorized",
@@ -79,6 +92,7 @@ export default function Blog() {
       id: 8,
       title: "Because I am a Woman",
       excerpt: "Have you ever told someone, \"let me know when you get home\" or \"remember to share your uber ride\"? If you have, then you probably understand",
+      content: "Have you ever told someone, 'let me know when you get home' or 'remember to share your uber ride'? If you have, then you probably understand the daily reality of being a woman in our society. These simple phrases reflect the constant awareness we must have about our safety. Because I am a woman, I must be vigilant about my surroundings, careful about where I go and when. Because I am a woman, I face discrimination in the workplace, unequal pay, and limited opportunities. But because I am a woman, I am also strong, resilient, and capable of creating change. Being a woman means carrying the burden of societal expectations while fighting for our rights and dignity. It means supporting other women and lifting each other up. We refuse to be silenced or marginalized. Our voices matter, our stories matter, and our fight for equality continues.",
       author: "Youth Reporter",
       date: "2022-12-10",
       category: "News Articles",
@@ -89,6 +103,7 @@ export default function Blog() {
       id: 9,
       title: "Donate To Educate",
       excerpt: "Brave Rock Girl's mission is to inspire and empower future girl leaders and over the past couple of years we increased our support for the 90",
+      content: "Brave Rock Girl's mission is to inspire and empower future girl leaders, and over the past couple of years we increased our support for the 90 girls in our programme. Education is the foundation of empowerment, and through your donations, we can continue to provide educational opportunities, mentorship, and life skills training to young women in our communities. Every donation, no matter the size, makes a direct impact on a girl's life. Your support helps us provide school supplies, transportation to educational events, and access to technology and resources that many of our girls wouldn't otherwise have. When you donate to educate, you're not just supporting one girl - you're investing in an entire community. Educated girls become empowered women who create positive change in their families and communities. Together, we can break the cycle of poverty and create a brighter future for all.",
       author: "BRAVE Team",
       date: "2022-12-02",
       category: "News Articles",
@@ -166,7 +181,7 @@ export default function Blog() {
         <section className="py-16">
           <div className="container mx-auto px-4">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {blogPosts.map((post) => (
+              {blogPosts.slice(0, visiblePosts).map((post) => (
                 <Card key={post.id} className="hover:shadow-lg transition-shadow duration-300 border-gray-200">
                   <div className="aspect-video bg-gray-200 rounded-t-lg overflow-hidden">
                     <img 
@@ -200,6 +215,10 @@ export default function Blog() {
                     <Button 
                       variant="link" 
                       className="p-0 h-auto text-teal-600 hover:text-teal-700 font-medium"
+                      onClick={() => {
+                        setSelectedPost(post.id);
+                        setIsDialogOpen(true);
+                      }}
                     >
                       Read More
                     </Button>
@@ -211,17 +230,20 @@ export default function Blog() {
         </section>
 
         {/* Load More Section */}
-        <section className="pb-8">
-          <div className="container mx-auto px-4 text-center">
-            <Button 
-              variant="outline" 
-              size="lg" 
-              className="border-teal-600 text-teal-600 hover:bg-teal-600 hover:text-white px-8"
-            >
-              Load More
-            </Button>
-          </div>
-        </section>
+        {visiblePosts < blogPosts.length && (
+          <section className="pb-8">
+            <div className="container mx-auto px-4 text-center">
+              <Button 
+                variant="outline" 
+                size="lg" 
+                className="border-teal-600 text-teal-600 hover:bg-teal-600 hover:text-white px-8"
+                onClick={() => setVisiblePosts(prev => Math.min(prev + 3, blogPosts.length))}
+              >
+                Load More
+              </Button>
+            </div>
+          </section>
+        )}
 
         {/* Video Stories Section */}
         <section className="py-16 bg-gray-50">
@@ -284,6 +306,39 @@ export default function Blog() {
             </div>
           </div>
         </section>
+
+        {/* Blog Post Dialog */}
+        <Dialog open={isDialogOpen} onOpenChange={setIsDialogOpen}>
+          <DialogContent className="max-w-4xl max-h-[80vh] overflow-y-auto">
+            {selectedPost && (
+              <>
+                <DialogHeader>
+                  <DialogTitle className="text-2xl font-bold mb-4">
+                    {blogPosts.find(post => post.id === selectedPost)?.title}
+                  </DialogTitle>
+                  <div className="flex items-center gap-4 text-sm text-gray-600 mb-4">
+                    <span>By {blogPosts.find(post => post.id === selectedPost)?.author}</span>
+                    <span>•</span>
+                    <span>{new Date(blogPosts.find(post => post.id === selectedPost)?.date || '').toLocaleDateString()}</span>
+                    <Badge variant="outline" className="text-xs text-teal-600 border-teal-200">
+                      {blogPosts.find(post => post.id === selectedPost)?.category}
+                    </Badge>
+                  </div>
+                </DialogHeader>
+                <div className="aspect-video bg-gray-200 rounded-lg overflow-hidden mb-6">
+                  <img 
+                    src={blogPosts.find(post => post.id === selectedPost)?.image} 
+                    alt={blogPosts.find(post => post.id === selectedPost)?.title}
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <DialogDescription className="text-base text-gray-700 leading-relaxed">
+                  {blogPosts.find(post => post.id === selectedPost)?.content}
+                </DialogDescription>
+              </>
+            )}
+          </DialogContent>
+        </Dialog>
       </div>
     </>
   );
