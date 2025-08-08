@@ -9,6 +9,8 @@ export default function Blog() {
   const [selectedPost, setSelectedPost] = useState<number | null>(null);
   const [visiblePosts, setVisiblePosts] = useState(6);
   const [isDialogOpen, setIsDialogOpen] = useState(false);
+  const [selectedVideo, setSelectedVideo] = useState<string | null>(null);
+  const [isVideoDialogOpen, setIsVideoDialogOpen] = useState(false);
 
   const blogPosts = [
     {
@@ -261,7 +263,13 @@ export default function Blog() {
                       className="w-full h-full object-cover"
                     />
                     <div className="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
-                      <div className="w-16 h-16 bg-white bg-opacity-90 rounded-full flex items-center justify-center cursor-pointer hover:bg-opacity-100 transition-all">
+                      <div 
+                        className="w-16 h-16 bg-white bg-opacity-90 rounded-full flex items-center justify-center cursor-pointer hover:bg-opacity-100 transition-all"
+                        onClick={() => {
+                          setSelectedVideo(story.videoId);
+                          setIsVideoDialogOpen(true);
+                        }}
+                      >
                         <div className="w-0 h-0 border-l-[12px] border-l-teal-600 border-t-[8px] border-t-transparent border-b-[8px] border-b-transparent ml-1"></div>
                       </div>
                     </div>
@@ -336,6 +344,26 @@ export default function Blog() {
                   {blogPosts.find(post => post.id === selectedPost)?.content}
                 </DialogDescription>
               </>
+            )}
+          </DialogContent>
+        </Dialog>
+
+        {/* Video Dialog */}
+        <Dialog open={isVideoDialogOpen} onOpenChange={setIsVideoDialogOpen}>
+          <DialogContent className="max-w-4xl p-0">
+            {selectedVideo && (
+              <div className="aspect-video">
+                <iframe
+                  width="100%"
+                  height="100%"
+                  src={`https://www.youtube.com/embed/${selectedVideo}?autoplay=1`}
+                  title="YouTube video player"
+                  frameBorder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowFullScreen
+                  className="rounded-lg"
+                ></iframe>
+              </div>
             )}
           </DialogContent>
         </Dialog>
