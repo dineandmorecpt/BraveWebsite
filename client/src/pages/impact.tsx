@@ -164,24 +164,24 @@ const Impact = () => {
                 <DialogTitle className="text-2xl font-bold mb-4">
                   {stories[selectedStory].name}
                 </DialogTitle>
-                <p className="text-brave-teal font-medium mb-4">
+                <p className="text-brave-teal font-medium mb-6">
                   {stories[selectedStory].title}
                 </p>
               </DialogHeader>
-              <div className="aspect-video bg-gray-200 rounded-lg overflow-hidden mb-6">
-                <img 
-                  src={stories[selectedStory].photo} 
-                  alt={`${stories[selectedStory].name}, ${stories[selectedStory].title}`}
-                  className="w-full h-full object-cover"
-                />
-              </div>
-              <DialogDescription className="text-base text-gray-700 leading-relaxed space-y-4">
+              <div className="text-base text-gray-700 leading-relaxed space-y-4 mb-6">
                 {stories[selectedStory].fullStory.map((paragraph, index) => (
                   <p key={index} className={index === stories[selectedStory].fullStory.length - 1 ? "text-brave-teal font-semibold" : ""}>
                     {paragraph}
                   </p>
                 ))}
-              </DialogDescription>
+              </div>
+              <div className="w-full max-w-md mx-auto bg-gray-200 rounded-lg overflow-hidden">
+                <img 
+                  src={stories[selectedStory].photo} 
+                  alt={`${stories[selectedStory].name}, ${stories[selectedStory].title}`}
+                  className="w-full h-auto object-cover"
+                />
+              </div>
             </>
           )}
         </DialogContent>
