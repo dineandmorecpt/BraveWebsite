@@ -5,7 +5,7 @@ import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } f
 import impactBgImage from "@assets/impact-hero-bg.jpg";
 import amahnPhoto from "@assets/Amahn Heuvel Alumni jpg_1754034990616.jpg";
 import sunePhoto from "@assets/sune-gordon-intern.jpg";
-import dominiquePhoto from "@assets/dominique-fortune.jpg";
+import dominiquePhoto from "@assets/dominique-fortune-new.jpg";
 import leeAnnePhoto from "@assets/lee-anne-jenkins.jpg";
 
 const Impact = () => {
