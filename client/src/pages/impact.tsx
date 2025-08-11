@@ -267,6 +267,16 @@ const Impact = () => {
                 Our BRAVE network members use their influence to impact policies, services, and infrastructure to help girls lead, and to reduce violence against girls and women.
               </p>
             </div>
+
+            {/* BRAVE Networks Subsection */}
+            <div className="mt-12 pt-8 border-t border-gray-200">
+              <h4 className="text-2xl font-bold mb-6 font-montserrat text-brave-gray">
+                BRAVE NETWORKS
+              </h4>
+              <p className="text-lg text-gray-700 max-w-3xl mx-auto">
+                BRAVE provides opportunities for girls and women to connect in person and virtually to build a sisterhood committed to creating girl leaders.
+              </p>
+            </div>
           </div>
         </div>
       </div>
