@@ -249,6 +249,28 @@ const Impact = () => {
         </div>
       </div>
 
+      {/* BRAVE Network Section */}
+      <div className="py-16 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto text-center">
+            <h3 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">
+              JOIN THE BRAVE NETWORK
+            </h3>
+            <div className="text-2xl font-bold text-brave-teal mb-8 font-montserrat">
+              #BeBrave
+            </div>
+            <div className="text-lg leading-relaxed space-y-6 text-gray-700">
+              <p className="max-w-3xl mx-auto">
+                BRAVE connects with women who are leading the way in government, conservation, adventure, sports, health, business, law, art and design, fashion, media and education to meet with girls to share their stories and inspire girls to reach their dreams.
+              </p>
+              <p className="max-w-3xl mx-auto">
+                Our BRAVE network members use their influence to impact policies, services, and infrastructure to help girls lead, and to reduce violence against girls and women.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
       {/* Call to Action */}
       <div className="py-16 bg-brave-light-gray">
         <div className="container mx-auto px-4 text-center">
