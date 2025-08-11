@@ -95,7 +95,7 @@ const Team = () => {
                   <img 
                     src={auderyPhoto} 
                     alt="Audrey February, Fundraiser and Communications Officer" 
-                    className="w-48 h-48 object-cover rounded-full mx-auto mb-4 shadow-lg"
+                    className="w-48 h-48 object-cover object-top rounded-full mx-auto mb-4 shadow-lg"
                   />
                   <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Audrey February</h3>
                   <p className="text-lg font-semibold text-brave-teal">Fundraiser and Communications Officer</p>
@@ -118,7 +118,7 @@ const Team = () => {
                   <img 
                     src={kellyPhoto} 
                     alt="Kelly Petersen, Founding Member, Office and Finance Administrator" 
-                    className="w-48 h-48 object-cover rounded-full mx-auto mb-4 shadow-lg"
+                    className="w-48 h-48 object-cover object-top rounded-full mx-auto mb-4 shadow-lg"
                   />
                   <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Kelly Petersen</h3>
                   <p className="text-lg font-semibold text-brave-teal">Founding Member, Office and Finance Administrator</p>
@@ -139,7 +139,7 @@ const Team = () => {
                   <img 
                     src={leeAnnePhoto} 
                     alt="Lee-Anne Jenkins, Founding Member, Programmes and Community Engagement Officer" 
-                    className="w-48 h-48 object-cover rounded-full mx-auto mb-4 shadow-lg"
+                    className="w-48 h-48 object-cover object-top rounded-full mx-auto mb-4 shadow-lg"
                   />
                   <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Lee-Anne Jenkins</h3>
                   <p className="text-lg font-semibold text-brave-teal">Founding Member, Programmes and Community Engagement Officer</p>
@@ -162,7 +162,7 @@ const Team = () => {
                   <img 
                     src={alexisPhoto} 
                     alt="Alexis Brown, Innovations Officer" 
-                    className="w-48 h-48 object-cover rounded-full mx-auto mb-4 shadow-lg"
+                    className="w-48 h-48 object-cover object-top rounded-full mx-auto mb-4 shadow-lg"
                   />
                   <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Alexis Brown</h3>
                   <p className="text-lg font-semibold text-brave-teal">Innovations Officer</p>
@@ -183,7 +183,7 @@ const Team = () => {
                   <img 
                     src={katiaPhoto} 
                     alt="Katia Stipinovich, Financial Assistant (Consultant)" 
-                    className="w-48 h-48 object-cover rounded-full mx-auto mb-4 shadow-lg"
+                    className="w-48 h-48 object-cover object-top rounded-full mx-auto mb-4 shadow-lg"
                   />
                   <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Katia Stipinovich</h3>
                   <p className="text-lg font-semibold text-brave-teal">Financial Assistant (Consultant)</p>
@@ -260,7 +260,7 @@ const Team = () => {
                   <img 
                     src={sunePhoto} 
                     alt="Sune Gordon, Senior Leader" 
-                    className="w-48 h-48 object-cover rounded-full mx-auto mb-4 shadow-lg"
+                    className="w-48 h-48 object-cover object-top rounded-full mx-auto mb-4 shadow-lg"
                   />
                   <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Sune Gordon</h3>
                   <p className="text-lg font-semibold text-brave-teal">Senior Leader</p>
@@ -274,7 +274,7 @@ const Team = () => {
                     <img 
                       src="/attached_assets/IMG_1483_1754904353420.JPG" 
                       alt="Dominique Fortune, Senior Leader" 
-                      className="w-full h-full object-cover"
+                      className="w-full h-full object-cover object-top"
                     />
                   </div>
                   <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Dominique Fortune</h3>
@@ -289,7 +289,7 @@ const Team = () => {
                     <img 
                       src="/attached_assets/IMG_1419_1754904198972.JPG" 
                       alt="Shaina Kemp" 
-                      className="w-full h-full object-cover"
+                      className="w-full h-full object-cover object-top"
                     />
                   </div>
                   <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Shaina Kemp</h3>
