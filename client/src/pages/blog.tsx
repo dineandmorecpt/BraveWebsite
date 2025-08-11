@@ -11,6 +11,7 @@ export default function Blog() {
   const [isDialogOpen, setIsDialogOpen] = useState(false);
   const [selectedVideo, setSelectedVideo] = useState<string | null>(null);
   const [isVideoDialogOpen, setIsVideoDialogOpen] = useState(false);
+  const [selectedCategory, setSelectedCategory] = useState<string>("All");
 
   const blogPosts = [
     {
@@ -111,8 +112,47 @@ export default function Blog() {
       category: "News Articles",
       image: "/attached_assets/group-portrait.jpg",
       slug: "donate-to-educate"
+    },
+    {
+      id: 10,
+      title: "BRAVE Road Trip 2023: Journey of Discovery",
+      excerpt: "Our annual road trip takes girls beyond their communities to explore new opportunities, cultures, and experiences that broaden their horizons.",
+      content: "The BRAVE Road Trip 2023 was an incredible journey of discovery and empowerment. Taking 20 girls from Manenberg on a week-long adventure across South Africa, we visited universities, met inspiring women leaders, and explored cultural sites that connected our girls to their heritage. From the mountains of the Drakensberg to the beaches of the Eastern Cape, each destination offered new learning opportunities and experiences that many of our girls had never had before. The road trip is more than just travel - it's about expanding minds, building confidence, and showing girls that the world is full of possibilities. Through these experiences, our girls return home with new perspectives, bigger dreams, and the courage to pursue them.",
+      author: "Road Trip Team",
+      date: "2023-07-15",
+      category: "Travel",
+      image: "/attached_assets/microadventure-1.jpg",
+      slug: "brave-road-trip-2023"
+    },
+    {
+      id: 11,
+      title: "Leadership Workshop: Finding Your Voice",
+      excerpt: "Our monthly leadership workshops focus on developing communication skills, confidence, and the tools girls need to become effective leaders.",
+      content: "The 'Finding Your Voice' leadership workshop was one of our most powerful sessions this year. Over 30 girls participated in activities designed to build their confidence in public speaking, assertive communication, and leadership presence. Through role-playing exercises, group discussions, and personal reflection, participants learned to articulate their thoughts clearly and stand up for their beliefs. The workshop also covered topics like conflict resolution, team building, and community organizing. Many participants said this workshop helped them find the courage to speak up in school, at home, and in their communities. These skills are essential for developing the next generation of girl leaders who will create positive change in their communities.",
+      author: "BRAVE Facilitators",
+      date: "2023-06-20",
+      category: "Workshops",
+      image: "/attached_assets/radical-meetup-1.jpg",
+      slug: "leadership-workshop-finding-voice"
+    },
+    {
+      id: 12,
+      title: "Digital Storytelling Workshop Series",
+      excerpt: "Teaching girls to document their own stories through photography, video, and digital media to amplify their voices and experiences.",
+      content: "Our Digital Storytelling Workshop Series has been transformative for participants, teaching them to use technology as a tool for advocacy and self-expression. Over six sessions, girls learned photography basics, video editing, social media strategy, and how to craft compelling narratives. Each participant created their own digital story project, focusing on issues important to them - from education access to community safety. The workshop series culminated in a showcase where girls presented their projects to families and community members. These digital storytelling skills empower our participants to become youth reporters and advocates, sharing their experiences and perspectives with wider audiences through various media platforms.",
+      author: "Media Team",
+      date: "2023-05-10",
+      category: "Workshops", 
+      image: "/attached_assets/portrait-6.jpg",
+      slug: "digital-storytelling-workshops"
     }
   ];
+
+  const categories = ["All", "News Articles", "Travel", "Uncategorized", "Workshops"];
+  
+  const filteredPosts = selectedCategory === "All" 
+    ? blogPosts 
+    : blogPosts.filter(post => post.category === selectedCategory);
 
   const videoStories = [
     {
@@ -179,11 +219,45 @@ export default function Blog() {
           </div>
         </section>
 
+        {/* Latest Posts Section with Category Filter */}
+        <section className="py-12 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="max-w-6xl mx-auto">
+              <h2 className="text-3xl font-bold text-brave-gray mb-8 text-center font-montserrat">
+                Latest Posts
+              </h2>
+              
+              {/* Category Filter */}
+              <div className="flex flex-wrap justify-center gap-2 mb-8">
+                {categories.map((category) => (
+                  <Button
+                    key={category}
+                    variant={selectedCategory === category ? "default" : "outline"}
+                    size="sm"
+                    className={`
+                      ${selectedCategory === category 
+                        ? "bg-brave-teal hover:bg-brave-teal-dark text-white" 
+                        : "border-brave-teal text-brave-teal hover:bg-brave-teal hover:text-white"
+                      }
+                    `}
+                    onClick={() => {
+                      setSelectedCategory(category);
+                      setVisiblePosts(6); // Reset visible posts when changing category
+                    }}
+                  >
+                    {category}
+                  </Button>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* Blog Posts Grid */}
         <section className="py-16">
           <div className="container mx-auto px-4">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {blogPosts.slice(0, visiblePosts).map((post) => (
+              {filteredPosts.slice(0, visiblePosts).map((post) => (
                 <Card key={post.id} className="hover:shadow-lg transition-shadow duration-300 border-gray-200">
                   <div className="aspect-video bg-gray-200 rounded-t-lg overflow-hidden">
                     <img 
@@ -232,14 +306,14 @@ export default function Blog() {
         </section>
 
         {/* Load More Section */}
-        {visiblePosts < blogPosts.length && (
+        {visiblePosts < filteredPosts.length && (
           <section className="pb-8">
             <div className="container mx-auto px-4 text-center">
               <Button 
                 variant="outline" 
                 size="lg" 
                 className="border-teal-600 text-teal-600 hover:bg-teal-600 hover:text-white px-8"
-                onClick={() => setVisiblePosts(prev => Math.min(prev + 3, blogPosts.length))}
+                onClick={() => setVisiblePosts(prev => Math.min(prev + 3, filteredPosts.length))}
               >
                 Load More
               </Button>
