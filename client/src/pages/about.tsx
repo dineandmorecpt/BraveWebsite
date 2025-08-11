@@ -256,8 +256,8 @@ const About = () => {
                 <div className="lg:w-1/3">
                   <div className="bg-white p-6 rounded-lg shadow-lg transform -rotate-1 hover:rotate-0 transition-transform duration-300">
                     <img 
-                      src="/attached_assets/IMG_2433 (1)_1754904706805.JPG" 
-                      alt="BRAVE Kenya Road Trip 2019" 
+                      src="/attached_assets/Awards Day-2_1754914116103.jpg" 
+                      alt="BRAVE Awards Day celebration 2019-2021" 
                       className="w-full h-48 object-cover object-top rounded-lg mb-4"
                     />
                     <div className="text-center">
