@@ -208,11 +208,16 @@ export default function Blog() {
       
       <div className="min-h-screen bg-white">
         {/* Hero Section */}
-        <section className="bg-gradient-to-r from-teal-600 to-teal-800 text-white py-20">
+        <section 
+          className="relative text-white py-20 bg-cover bg-center bg-no-repeat"
+          style={{
+            backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('/attached_assets/IMG_1476_1754904869466.JPG')`
+          }}
+        >
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
               <h1 className="text-4xl md:text-5xl font-bold mb-6">THE BRAVE BLOG</h1>
-              <p className="text-lg text-teal-200 max-w-3xl mx-auto leading-relaxed">
+              <p className="text-lg text-gray-100 max-w-3xl mx-auto leading-relaxed">
                 As youth reporters, the girls document their own stories, and record other girls' stories to advocate for solutions to the challenges they face, including gangsterism, sexual violence, lack of sanitation, poor reproductive health care, HIV-AIDS, and teen pregnancy. BRAVE girls speak out for girls who don't have a voice.
               </p>
             </div>
