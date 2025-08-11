@@ -283,8 +283,12 @@ const Team = () => {
               {/* Shaina Kemp */}
               <div className="bg-white p-8 rounded-lg shadow-lg border border-gray-100">
                 <div className="text-center mb-6">
-                  <div className="w-48 h-48 mx-auto mb-4 bg-brave-teal rounded-full flex items-center justify-center shadow-lg">
-                    <span className="text-white font-bold text-4xl">SK</span>
+                  <div className="w-48 h-48 mx-auto mb-4 rounded-full overflow-hidden shadow-lg">
+                    <img 
+                      src="/attached_assets/IMG_1419_1754904198972.JPG" 
+                      alt="Shaina Kemp" 
+                      className="w-full h-full object-cover"
+                    />
                   </div>
                   <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Shaina Kemp</h3>
                   <p className="text-lg font-semibold text-brave-teal">Senior Leader</p>
