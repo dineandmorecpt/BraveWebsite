@@ -47,7 +47,7 @@ const Navbar = () => {
   };
 
   return (
-    <header className={`sticky top-0 bg-white z-50 transition-shadow duration-300 ${scrolled ? 'shadow-md' : ''}`}>
+    <header className={`sticky top-0 bg-brave-teal z-50 transition-shadow duration-300 ${scrolled ? 'shadow-md' : ''}`}>
       <div className="container mx-auto px-4 py-3 flex justify-between items-center">
         <div className="flex items-center">
           <Link href="/">
@@ -66,7 +66,7 @@ const Navbar = () => {
           <nav className="flex space-x-6">
             {navLinks.map((link) => (
               <Link key={link.path} href={link.path}>
-                <a className={`relative text-gray-800 hover:text-black transition-colors duration-300 font-montserrat font-medium ${isActive(link.path) ? 'active text-black' : ''}`}>
+                <a className={`relative text-white hover:text-gray-200 transition-colors duration-300 font-montserrat font-medium ${isActive(link.path) ? 'active text-white font-semibold' : ''}`}>
                   {link.name}
                 </a>
               </Link>
@@ -80,7 +80,7 @@ const Navbar = () => {
         <div className="md:hidden flex items-center">
           <button 
             onClick={toggleMenu}
-            className="p-2 rounded-md text-gray-800 focus:outline-none"
+            className="p-2 rounded-md text-white focus:outline-none"
             aria-label="Toggle menu"
           >
             {isOpen ? <X size={24} /> : <Menu size={24} />}
@@ -90,13 +90,13 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="md:hidden bg-gray-50 border-t border-gray-200 transition-all duration-300">
+        <div className="md:hidden bg-brave-teal-dark border-t border-white/20 transition-all duration-300">
           <nav className="px-4 py-2 space-y-2">
             {navLinks.map((link) => (
               <Link key={link.path} href={link.path}>
                 <a 
-                  className={`block py-2 px-4 font-montserrat text-gray-800 hover:bg-gray-100 rounded ${
-                    isActive(link.path) ? 'text-black font-semibold' : ''
+                  className={`block py-2 px-4 font-montserrat text-white hover:bg-white/10 rounded ${
+                    isActive(link.path) ? 'text-white font-semibold bg-white/10' : ''
                   }`}
                   onClick={() => setIsOpen(false)}
                 >
