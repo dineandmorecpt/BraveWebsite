@@ -219,107 +219,190 @@ export default function Blog() {
           </div>
         </section>
 
-        {/* Latest Posts Section with Category Filter */}
-        <section className="py-12 bg-gray-50">
+        {/* Main Content with Sidebar Layout */}
+        <section className="py-16">
           <div className="container mx-auto px-4">
-            <div className="max-w-6xl mx-auto">
-              <h2 className="text-3xl font-bold text-brave-gray mb-8 text-center font-montserrat">
-                Latest Posts
-              </h2>
+            <div className="flex flex-col lg:flex-row gap-8 max-w-7xl mx-auto">
               
-              {/* Category Filter */}
-              <div className="flex flex-wrap justify-center gap-2 mb-8">
-                {categories.map((category) => (
-                  <Button
-                    key={category}
-                    variant={selectedCategory === category ? "default" : "outline"}
-                    size="sm"
-                    className={`
-                      ${selectedCategory === category 
-                        ? "bg-brave-teal hover:bg-brave-teal-dark text-white" 
-                        : "border-brave-teal text-brave-teal hover:bg-brave-teal hover:text-white"
-                      }
-                    `}
-                    onClick={() => {
-                      setSelectedCategory(category);
-                      setVisiblePosts(6); // Reset visible posts when changing category
-                    }}
-                  >
-                    {category}
-                  </Button>
-                ))}
+              {/* Left Sidebar */}
+              <div className="lg:w-1/4 w-full">
+                <div className="bg-white border border-gray-200 rounded-lg p-6 sticky top-4">
+                  {/* Category Navigation */}
+                  <nav className="space-y-1">
+                    <button
+                      onClick={() => {
+                        setSelectedCategory("All");
+                        setVisiblePosts(6);
+                      }}
+                      className={`block w-full text-left py-2 px-3 text-sm font-bold uppercase tracking-wide mb-4 transition-colors ${
+                        selectedCategory === "All" 
+                          ? "bg-brave-teal text-white rounded" 
+                          : "text-gray-800 hover:bg-gray-100 rounded"
+                      }`}
+                    >
+                      ALL POSTS
+                    </button>
+                    
+                    <h3 className="text-lg font-bold text-gray-800 mb-4 uppercase tracking-wide">
+                      NEWS ARTICLES
+                    </h3>
+                    <button
+                      onClick={() => {
+                        setSelectedCategory("News Articles");
+                        setVisiblePosts(6);
+                      }}
+                      className={`block w-full text-left py-2 px-3 text-sm rounded transition-colors ${
+                        selectedCategory === "News Articles" 
+                          ? "bg-brave-teal text-white" 
+                          : "text-gray-600 hover:bg-gray-100"
+                      }`}
+                    >
+                      News Articles
+                    </button>
+                    
+                    <h3 className="text-lg font-bold text-gray-800 mb-4 mt-6 uppercase tracking-wide">
+                      TRAVEL
+                    </h3>
+                    <button
+                      onClick={() => {
+                        setSelectedCategory("Travel");
+                        setVisiblePosts(6);
+                      }}
+                      className={`block w-full text-left py-2 px-3 text-sm rounded transition-colors ${
+                        selectedCategory === "Travel" 
+                          ? "bg-brave-teal text-white" 
+                          : "text-gray-600 hover:bg-gray-100"
+                      }`}
+                    >
+                      Travel
+                    </button>
+                    
+                    <h3 className="text-lg font-bold text-gray-800 mb-4 mt-6 uppercase tracking-wide">
+                      UNCATEGORIZED
+                    </h3>
+                    <button
+                      onClick={() => {
+                        setSelectedCategory("Uncategorized");
+                        setVisiblePosts(6);
+                      }}
+                      className={`block w-full text-left py-2 px-3 text-sm rounded transition-colors ${
+                        selectedCategory === "Uncategorized" 
+                          ? "bg-brave-teal text-white" 
+                          : "text-gray-600 hover:bg-gray-100"
+                      }`}
+                    >
+                      Uncategorized
+                    </button>
+                    
+                    <h3 className="text-lg font-bold text-gray-800 mb-4 mt-6 uppercase tracking-wide">
+                      WORKSHOPS
+                    </h3>
+                    <button
+                      onClick={() => {
+                        setSelectedCategory("Workshops");
+                        setVisiblePosts(6);
+                      }}
+                      className={`block w-full text-left py-2 px-3 text-sm rounded transition-colors ${
+                        selectedCategory === "Workshops" 
+                          ? "bg-brave-teal text-white" 
+                          : "text-gray-600 hover:bg-gray-100"
+                      }`}
+                    >
+                      Workshops
+                    </button>
+                  </nav>
+                  
+                  {/* Latest Posts Section */}
+                  <div className="mt-8 pt-6 border-t border-gray-200">
+                    <h3 className="text-lg font-bold text-gray-800 mb-4 uppercase tracking-wide">
+                      LATEST POSTS
+                    </h3>
+                    <div className="space-y-3">
+                      {blogPosts.slice(0, 4).map((post) => (
+                        <div key={post.id} className="flex gap-3">
+                          <img 
+                            src={post.image} 
+                            alt={post.title}
+                            className="w-16 h-12 object-cover rounded flex-shrink-0"
+                          />
+                          <div>
+                            <h4 className="text-sm font-medium text-gray-800 leading-tight line-clamp-2">
+                              {post.title.toLowerCase()}
+                            </h4>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              {/* Main Content Area */}
+              <div className="lg:w-3/4 w-full">
+                <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+                  {filteredPosts.slice(0, visiblePosts).map((post) => (
+                    <Card key={post.id} className="hover:shadow-lg transition-shadow duration-300 border-gray-200">
+                      <div className="aspect-video bg-gray-200 rounded-t-lg overflow-hidden">
+                        <img 
+                          src={post.image} 
+                          alt={post.title}
+                          className="w-full h-full object-cover"
+                        />
+                      </div>
+                      <CardHeader className="pb-3">
+                        <div className="flex items-center justify-between mb-3">
+                          <div className="text-2xl font-bold text-teal-600">
+                            {new Date(post.date).getDate()}
+                            <div className="text-xs font-normal text-gray-500 uppercase tracking-wide">
+                              {new Date(post.date).toLocaleDateString('en-US', { month: 'long' })}
+                            </div>
+                          </div>
+                        </div>
+                        <CardTitle className="text-lg leading-tight hover:text-teal-600 transition-colors cursor-pointer">
+                          {post.title}
+                        </CardTitle>
+                      </CardHeader>
+                      <CardContent className="pt-0 pb-4">
+                        <Badge variant="outline" className="mb-3 text-xs text-teal-600 border-teal-200">
+                          {post.category}
+                        </Badge>
+                        <CardDescription className="text-sm text-gray-600 leading-relaxed">
+                          {post.excerpt}
+                        </CardDescription>
+                      </CardContent>
+                      <CardFooter className="pt-0">
+                        <Button 
+                          variant="link" 
+                          className="p-0 h-auto text-teal-600 hover:text-teal-700 font-medium"
+                          onClick={() => {
+                            setSelectedPost(post.id);
+                            setIsDialogOpen(true);
+                          }}
+                        >
+                          Read More
+                        </Button>
+                      </CardFooter>
+                    </Card>
+                  ))}
+                </div>
+                
+                {/* Load More Section inside main content */}
+                {visiblePosts < filteredPosts.length && (
+                  <div className="mt-8 text-center">
+                    <Button 
+                      variant="outline" 
+                      size="lg" 
+                      className="border-teal-600 text-teal-600 hover:bg-teal-600 hover:text-white px-8"
+                      onClick={() => setVisiblePosts(prev => Math.min(prev + 3, filteredPosts.length))}
+                    >
+                      Load More
+                    </Button>
+                  </div>
+                )}
               </div>
             </div>
           </div>
         </section>
-
-        {/* Blog Posts Grid */}
-        <section className="py-16">
-          <div className="container mx-auto px-4">
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {filteredPosts.slice(0, visiblePosts).map((post) => (
-                <Card key={post.id} className="hover:shadow-lg transition-shadow duration-300 border-gray-200">
-                  <div className="aspect-video bg-gray-200 rounded-t-lg overflow-hidden">
-                    <img 
-                      src={post.image} 
-                      alt={post.title}
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                  <CardHeader className="pb-3">
-                    <div className="flex items-center justify-between mb-3">
-                      <div className="text-2xl font-bold text-teal-600">
-                        {new Date(post.date).getDate()}
-                        <div className="text-xs font-normal text-gray-500 uppercase tracking-wide">
-                          {new Date(post.date).toLocaleDateString('en-US', { month: 'long' })}
-                        </div>
-                      </div>
-                    </div>
-                    <CardTitle className="text-lg leading-tight hover:text-teal-600 transition-colors cursor-pointer">
-                      {post.title}
-                    </CardTitle>
-                  </CardHeader>
-                  <CardContent className="pt-0 pb-4">
-                    <Badge variant="outline" className="mb-3 text-xs text-teal-600 border-teal-200">
-                      {post.category}
-                    </Badge>
-                    <CardDescription className="text-sm text-gray-600 leading-relaxed">
-                      {post.excerpt}
-                    </CardDescription>
-                  </CardContent>
-                  <CardFooter className="pt-0">
-                    <Button 
-                      variant="link" 
-                      className="p-0 h-auto text-teal-600 hover:text-teal-700 font-medium"
-                      onClick={() => {
-                        setSelectedPost(post.id);
-                        setIsDialogOpen(true);
-                      }}
-                    >
-                      Read More
-                    </Button>
-                  </CardFooter>
-                </Card>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Load More Section */}
-        {visiblePosts < filteredPosts.length && (
-          <section className="pb-8">
-            <div className="container mx-auto px-4 text-center">
-              <Button 
-                variant="outline" 
-                size="lg" 
-                className="border-teal-600 text-teal-600 hover:bg-teal-600 hover:text-white px-8"
-                onClick={() => setVisiblePosts(prev => Math.min(prev + 3, filteredPosts.length))}
-              >
-                Load More
-              </Button>
-            </div>
-          </section>
-        )}
 
         {/* Video Stories Section */}
         <section className="py-16 bg-gray-50">
