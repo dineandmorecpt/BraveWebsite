@@ -22,7 +22,7 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="bg-teal-200 text-gray-800 py-12">
+    <footer className="bg-white text-gray-800 py-12 border-t border-gray-200">
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-4 gap-8">
           {/* Logo and description */}
@@ -44,7 +44,7 @@ const Footer = () => {
               {quickLinks.map((link) => (
                 <li key={link.path}>
                   <Link href={link.path}>
-                    <a className="hover:text-gray-200 transition duration-300">{link.name}</a>
+                    <a className="hover:text-brave-teal transition duration-300">{link.name}</a>
                   </Link>
                 </li>
               ))}
@@ -76,7 +76,7 @@ const Footer = () => {
                   href={social.url}
                   target={social.url !== "#" ? "_blank" : undefined}
                   rel={social.url !== "#" ? "noopener noreferrer" : undefined}
-                  className="bg-white text-cyan-700 hover:bg-cyan-50 hover:text-cyan-800 w-10 h-10 rounded-full flex items-center justify-center transition duration-300"
+                  className="bg-brave-teal text-white hover:bg-brave-teal-dark w-10 h-10 rounded-full flex items-center justify-center transition duration-300"
                   aria-label={social.ariaLabel}
                 >
                   {social.icon}
@@ -89,10 +89,10 @@ const Footer = () => {
                 <Input 
                   type="email" 
                   placeholder="Your email" 
-                  className="rounded-r-none focus:ring-cyan-600 text-cyan-900 bg-white"
+                  className="rounded-r-none focus:ring-brave-teal text-gray-900 bg-gray-50 border-gray-300"
                 />
                 <Button 
-                  className="bg-cyan-700 hover:bg-cyan-800 text-white rounded-l-none px-4"
+                  className="bg-brave-teal hover:bg-brave-teal-dark text-white rounded-l-none px-4"
                   aria-label="Subscribe"
                 >
                   <Mail className="h-4 w-4" />
@@ -102,7 +102,7 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="border-t border-cyan-600 mt-12 pt-6 text-center text-sm">
+        <div className="border-t border-gray-300 mt-12 pt-6 text-center text-sm">
           <p>&copy; {new Date().getFullYear()} BRAVE Foundation. All rights reserved.</p>
         </div>
       </div>
