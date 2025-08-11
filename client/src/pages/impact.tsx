@@ -191,6 +191,9 @@ const Impact = () => {
       <div className="py-16 bg-brave-light-gray">
         <div className="container mx-auto px-4">
           <div className="max-w-6xl mx-auto text-center">
+            <h2 className="text-3xl md:text-4xl font-bold mb-8 font-montserrat text-brave-gray">
+              Benefits of BRAVE
+            </h2>
             <h3 className="text-3xl md:text-4xl font-bold mb-4 font-montserrat text-brave-teal-light tracking-wide">
               HOW DOES LIFE CHANGE WHEN YOU BECOME BRAVE?
             </h3>
