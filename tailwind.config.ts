@@ -61,6 +61,15 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        // BRAVE specific colors
+        brave: {
+          teal: "hsl(var(--brave-teal))",
+          "teal-light": "hsl(var(--brave-teal-light))",
+          "teal-dark": "hsl(var(--brave-teal-dark))",
+          gray: "hsl(var(--brave-gray))",
+          "light-gray": "hsl(var(--brave-light-gray))",
+          orange: "hsl(var(--brave-orange))",
+        },
       },
       keyframes: {
         "accordion-down": {

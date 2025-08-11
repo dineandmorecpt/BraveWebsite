@@ -47,7 +47,7 @@ const Navbar = () => {
   };
 
   return (
-    <header className={`sticky top-0 bg-brave-teal z-50 transition-shadow duration-300 ${scrolled ? 'shadow-md' : ''}`}>
+    <header className={`sticky top-0 bg-brave-teal-light z-50 transition-shadow duration-300 ${scrolled ? 'shadow-md' : ''}`}>
       <div className="container mx-auto px-4 py-3 flex justify-between items-center">
         <div className="flex items-center">
           <Link href="/">
@@ -90,7 +90,7 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="md:hidden bg-brave-teal-dark border-t border-white/20 transition-all duration-300">
+        <div className="md:hidden bg-brave-teal border-t border-white/20 transition-all duration-300">
           <nav className="px-4 py-2 space-y-2">
             {navLinks.map((link) => (
               <Link key={link.path} href={link.path}>
