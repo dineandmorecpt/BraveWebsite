@@ -128,7 +128,7 @@ const Impact = () => {
                     <img 
                       src={story.photo} 
                       alt={`${story.name}, ${story.title}`}
-                      className="w-full h-full object-cover"
+                      className="w-full h-full object-cover object-top"
                     />
                   </div>
                   <div className="p-6">
@@ -172,7 +172,7 @@ const Impact = () => {
                 <img 
                   src={stories[selectedStory].photo} 
                   alt={`${stories[selectedStory].name}, ${stories[selectedStory].title}`}
-                  className="w-full h-auto object-cover"
+                  className="w-full h-auto object-cover object-top"
                 />
               </div>
               <DialogDescription className="text-base text-gray-700 leading-relaxed space-y-4">
