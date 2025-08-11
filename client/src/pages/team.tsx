@@ -4,7 +4,7 @@ import kellyPhoto from "@assets/kelly-petersen.jpg";
 import leeAnnePhoto from "@assets/lee-anne-jenkins.jpg";
 import alexisPhoto from "@assets/alexis-brown.jpg";
 import katiaPhoto from "@assets/katia-stipinovich.jpg";
-import dominiquePhoto from "@assets/dominique-fortune.jpg";
+
 import sunePhoto from "@assets/sune-gordon.jpg";
 
 const Team = () => {
@@ -270,11 +270,13 @@ const Team = () => {
               {/* Dominique Fortune */}
               <div className="bg-white p-8 rounded-lg shadow-lg border border-gray-100">
                 <div className="text-center mb-6">
-                  <img 
-                    src={dominiquePhoto} 
-                    alt="Dominique Fortune, Senior Leader" 
-                    className="w-48 h-48 object-cover rounded-full mx-auto mb-4 shadow-lg"
-                  />
+                  <div className="w-48 h-48 mx-auto mb-4 rounded-full overflow-hidden shadow-lg">
+                    <img 
+                      src="/attached_assets/IMG_1483_1754904353420.JPG" 
+                      alt="Dominique Fortune, Senior Leader" 
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
                   <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Dominique Fortune</h3>
                   <p className="text-lg font-semibold text-brave-teal">Senior Leader</p>
                 </div>
