@@ -251,22 +251,62 @@ const About = () => {
                 </div>
               </div>
 
-              {/* Recent Years Summary */}
-              <div className="mt-16 bg-white p-8 rounded-lg shadow-lg">
-                <h3 className="text-2xl font-bold mb-6 text-center font-montserrat text-brave-gray">Continuing Our Journey</h3>
-                <div className="grid md:grid-cols-2 gap-8">
-                  <div>
-                    <h4 className="text-lg font-bold mb-3 text-brave-teal">2019-2021</h4>
-                    <p className="text-gray-700 mb-4">
-                      BRAVE's seventh road trip took place in Kenya, partnering with Samburu Girls Foundation. We transitioned to become truly girl-led, with co-founder India Baird stepping down as director. During COVID, we provided care packages for families and celebrated our 10th anniversary.
-                    </p>
+              {/* 2019-2021 */}
+              <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-12 mt-16">
+                <div className="lg:w-1/3">
+                  <div className="bg-white p-6 rounded-lg shadow-lg transform -rotate-1 hover:rotate-0 transition-transform duration-300">
+                    <img 
+                      src="/attached_assets/IMG_2433 (1)_1754904706805.JPG" 
+                      alt="BRAVE Kenya Road Trip 2019" 
+                      className="w-full h-48 object-cover object-top rounded-lg mb-4"
+                    />
+                    <div className="text-center">
+                      <div className="bg-brave-teal text-white px-4 py-2 rounded-full text-xl font-bold font-montserrat inline-block">
+                        2019-2021
+                      </div>
+                    </div>
                   </div>
-                  <div>
-                    <h4 className="text-lg font-bold mb-3 text-brave-teal">2022-2024</h4>
-                    <p className="text-gray-700 mb-4">
-                      Our Senior Leaders represented BRAVE internationally, from Sierra Leone to Los Angeles. We expanded our scholarship programs and welcomed new interns. India Baird ran 646km to raise funds for BRAVE, showcasing our continued commitment to empowering girls.
-                    </p>
+                </div>
+                <div className="lg:w-2/3">
+                  <p className="text-lg leading-relaxed text-gray-700">
+                    BRAVE's seventh road trip took place in <strong>Kenya</strong>, partnering with Samburu Girls Foundation. We transitioned to become truly <strong>girl-led</strong>, with co-founder India Baird stepping down as director. During COVID, we provided <strong>care packages</strong> for families and celebrated our <strong>10th anniversary</strong> with the film "Staying BRAVE".
+                  </p>
+                </div>
+              </div>
+
+              {/* 2022-2024 */}
+              <div className="flex flex-col lg:flex-row-reverse items-center gap-8 lg:gap-12 mt-16">
+                <div className="lg:w-1/3">
+                  <div className="bg-white p-6 rounded-lg shadow-lg transform rotate-1 hover:rotate-0 transition-transform duration-300">
+                    <img 
+                      src="/attached_assets/IMG_1476_1754904869466.JPG" 
+                      alt="BRAVE Global Representation 2022-2024" 
+                      className="w-full h-48 object-cover object-top rounded-lg mb-4"
+                    />
+                    <div className="text-center">
+                      <div className="bg-brave-teal text-white px-4 py-2 rounded-full text-xl font-bold font-montserrat inline-block">
+                        2022-2024
+                      </div>
+                    </div>
                   </div>
+                </div>
+                <div className="lg:w-2/3 lg:text-right">
+                  <p className="text-lg leading-relaxed text-gray-700">
+                    Our Senior Leaders represented BRAVE internationally, from <strong>Sierra Leone to Los Angeles</strong>. We expanded our scholarship programs and welcomed new interns. India Baird ran <strong>646km</strong> to raise funds for BRAVE, showcasing our continued commitment to empowering girls through education and leadership.
+                  </p>
+                </div>
+              </div>
+
+              {/* Present Day */}
+              <div className="mt-16 bg-white p-8 rounded-lg shadow-lg border-2 border-brave-teal">
+                <div className="text-center">
+                  <div className="bg-gradient-to-r from-brave-teal to-brave-teal-dark text-white px-6 py-3 rounded-full text-2xl font-bold font-montserrat inline-block mb-6">
+                    Today
+                  </div>
+                  <h3 className="text-2xl font-bold mb-4 font-montserrat text-brave-gray">BRAVE Today</h3>
+                  <p className="text-lg leading-relaxed text-gray-700 max-w-4xl mx-auto">
+                    BRAVE continues to empower <strong>96 adolescent girls</strong> from Manenberg through personal and leadership development workshops, environmental education, mental health support, and exposure to new experiences. Our <strong>girl-led organization</strong> creates safe spaces where young women can develop their voices, build confidence, and become leaders in their communities.
+                  </p>
                 </div>
               </div>
             </div>
