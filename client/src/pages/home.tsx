@@ -1,7 +1,7 @@
 import HeroSection from "@/components/home/hero-section";
 import WhoWeServeSection from "@/components/home/who-we-serve-section";
 import WhyGirlsSection from "@/components/home/why-girls-section";
-import ProgramsHighlightSection from "@/components/home/programs-highlight-section";
+
 import AccomplishmentsSection from "@/components/home/accomplishments-section";
 import TestimonialsSection from "@/components/home/testimonials-section";
 import { Helmet } from 'react-helmet';
@@ -24,7 +24,7 @@ const Home = () => {
         <HeroSection />
         <WhoWeServeSection />
         <WhyGirlsSection />
-        <ProgramsHighlightSection />
+
         <AccomplishmentsSection />
         <TestimonialsSection />
 
