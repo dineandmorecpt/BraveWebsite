@@ -11,6 +11,12 @@ const WhoWeServeSection = () => {
           </p>
         </div>
         
+        <div className="max-w-4xl mx-auto bg-brave-light-gray p-8 rounded-lg mt-12">
+          <blockquote className="text-2xl italic text-center text-brave-gray">
+            "Education is the most powerful weapon which you can use to change the world."
+            <footer className="text-right text-brave-teal mt-4 font-semibold">— Nelson Mandela</footer>
+          </blockquote>
+        </div>
 
       </div>
     </div>
