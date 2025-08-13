@@ -1,7 +1,7 @@
 import HeroSection from "@/components/home/hero-section";
 import WhoWeServeSection from "@/components/home/who-we-serve-section";
 import WhyGirlsSection from "@/components/home/why-girls-section";
-import ProgramsHighlightSection from "@/components/home/programs-highlight-section";
+
 import { Helmet } from 'react-helmet';
 
 const Home = () => {
@@ -22,7 +22,7 @@ const Home = () => {
         <HeroSection />
         <WhoWeServeSection />
         <WhyGirlsSection />
-        <ProgramsHighlightSection />
+
 
       </div>
     </>
