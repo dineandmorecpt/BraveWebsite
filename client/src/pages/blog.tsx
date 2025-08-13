@@ -171,7 +171,7 @@ export default function Blog() {
       title: "Amahn Heuvel",
       description: "A story about inspiration, gratitude, and moving on.",
       videoId: "TBGObOWdacw", 
-      image: "/attached_assets/amahn-heuvel.jpg"
+      image: "/attached_assets/Amahn Heuvel Alumni jpg_1754034990616.jpg"
     },
     {
       title: "Odwa Bomela",
@@ -183,7 +183,7 @@ export default function Blog() {
       title: "Lee-Anne Jenkins",
       description: "A story about healing, growth, and self-love.",
       videoId: "j8xpSDQ9d2M",
-      image: "/attached_assets/lee-anne-jenkins.jpg"
+      image: "/attached_assets/Lee-Anne Jenkins Leader_1754315118418.JPG"
     },
     {
       title: "Audery February",
@@ -422,7 +422,7 @@ export default function Blog() {
                     <img 
                       src={story.image} 
                       alt={story.title}
-                      className="w-full h-full object-cover"
+                      className="w-full h-full object-cover object-top"
                     />
                     <div className="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
                       <div 
