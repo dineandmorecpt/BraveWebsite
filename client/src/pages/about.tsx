@@ -112,31 +112,8 @@ const About = () => {
               <h2 className="text-3xl md:text-4xl font-bold mb-16 text-center font-montserrat text-brave-gray">Our BRAVE Journey</h2>
               
               <div className="space-y-16">
-                {/* 2019-2021 */}
-                <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
-                  <div className="lg:w-1/3">
-                    <div className="bg-white p-6 rounded-lg shadow-lg transform -rotate-1 hover:rotate-0 transition-transform duration-300">
-                      <img 
-                        src="/attached_assets/Awards Day-2_1754914116103.jpg" 
-                        alt="BRAVE Awards Day celebration 2019-2021" 
-                        className="w-full h-48 object-cover object-top rounded-lg mb-4"
-                      />
-                      <div className="text-center">
-                        <div className="bg-brave-teal text-white px-4 py-2 rounded-full text-xl font-bold font-montserrat inline-block">
-                          2019-2021
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="lg:w-2/3">
-                    <p className="text-lg leading-relaxed text-gray-700">
-                      BRAVE's seventh road trip took place in <strong>Kenya</strong>, partnering with Samburu Girls Foundation. We transitioned to become truly <strong>girl-led</strong>, with co-founder India Baird stepping down as director. During COVID, we provided <strong>care packages</strong> for families and celebrated our <strong>10th anniversary</strong> with the film "Staying BRAVE".
-                    </p>
-                  </div>
-                </div>
-
                 {/* 2022-2024 */}
-                <div className="flex flex-col lg:flex-row-reverse items-center gap-8 lg:gap-12">
+                <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
                   <div className="lg:w-1/3">
                     <div className="bg-white p-6 rounded-lg shadow-lg transform rotate-1 hover:rotate-0 transition-transform duration-300">
                       <img 
@@ -151,9 +128,32 @@ const About = () => {
                       </div>
                     </div>
                   </div>
-                  <div className="lg:w-2/3 lg:text-right">
+                  <div className="lg:w-2/3">
                     <p className="text-lg leading-relaxed text-gray-700">
                       Our Senior Leaders represented BRAVE internationally, from <strong>Sierra Leone to Los Angeles</strong>. We expanded our scholarship programs and welcomed new interns. India Baird ran <strong>646km</strong> to raise funds for BRAVE, showcasing our continued commitment to empowering girls through education and leadership.
+                    </p>
+                  </div>
+                </div>
+
+                {/* 2019-2021 */}
+                <div className="flex flex-col lg:flex-row-reverse items-center gap-8 lg:gap-12">
+                  <div className="lg:w-1/3">
+                    <div className="bg-white p-6 rounded-lg shadow-lg transform -rotate-1 hover:rotate-0 transition-transform duration-300">
+                      <img 
+                        src="/attached_assets/Awards Day-2_1754914116103.jpg" 
+                        alt="BRAVE Awards Day celebration 2019-2021" 
+                        className="w-full h-48 object-cover object-top rounded-lg mb-4"
+                      />
+                      <div className="text-center">
+                        <div className="bg-brave-teal text-white px-4 py-2 rounded-full text-xl font-bold font-montserrat inline-block">
+                          2019-2021
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="lg:w-2/3 lg:text-right">
+                    <p className="text-lg leading-relaxed text-gray-700">
+                      BRAVE's seventh road trip took place in <strong>Kenya</strong>, partnering with Samburu Girls Foundation. We transitioned to become truly <strong>girl-led</strong>, with co-founder India Baird stepping down as director. During COVID, we provided <strong>care packages</strong> for families and celebrated our <strong>10th anniversary</strong> with the film "Staying BRAVE".
                     </p>
                   </div>
                 </div>
