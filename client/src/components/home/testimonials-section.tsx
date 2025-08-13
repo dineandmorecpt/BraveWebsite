@@ -14,19 +14,19 @@ const TestimonialsSection = () => {
       content: "Being part of BRAVE changed everything for me. Before, I didn't believe I could go to university or have a career. The mentors showed me what's possible and helped me realize my own strength. Now I'm studying education and plan to return to Manenberg as a teacher to help other girls like me.",
       name: "Sarah M.",
       role: "Program Graduate, University Student",
-      image: "https://images.unsplash.com/photo-1581093450021-a7a360e9a6b5?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=200&h=200"
+      image: "/attached_assets/portrait-1.jpg"
     },
     {
       content: "BRAVE gave me the confidence to speak up and believe in my ideas. Through their leadership program, I discovered my voice and learned that my perspective matters. The skills I gained have helped me excel in school and take on leadership roles in my community.",
       name: "Olivia K.",
       role: "Current Program Participant",
-      image: "https://images.unsplash.com/photo-1506863530036-1efeddceb993?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=200&h=200"
+      image: "/attached_assets/portrait-2.jpg"
     },
     {
       content: "As a single mother, I've seen firsthand how BRAVE has transformed my daughter. She's more engaged in school, talks about her future with excitement, and has developed a network of supportive peers. The program has become like family to us, and I'm grateful for the positive influence they've had.",
       name: "Ruth N.",
       role: "Parent of Program Participant",
-      image: "https://images.unsplash.com/photo-1542103749-8ef59b94f47e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=200&h=200"
+      image: "/attached_assets/portrait-3.jpg"
     }
   ];
 
@@ -51,7 +51,7 @@ const TestimonialsSection = () => {
               <img 
                 src={testimonials[activeIndex].image} 
                 alt={`${testimonials[activeIndex].name} testimonial`} 
-                className="w-16 h-16 rounded-full object-cover mr-4"
+                className="w-16 h-16 rounded-full object-cover object-top mr-4"
               />
               <div>
                 <p className="font-bold">{testimonials[activeIndex].name}</p>
