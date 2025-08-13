@@ -135,6 +135,29 @@ const About = () => {
                   </div>
                 </div>
 
+                {/* 2022-2024 */}
+                <div className="flex flex-col lg:flex-row-reverse items-center gap-8 lg:gap-12">
+                  <div className="lg:w-1/3">
+                    <div className="bg-white p-6 rounded-lg shadow-lg transform rotate-1 hover:rotate-0 transition-transform duration-300">
+                      <img 
+                        src="/attached_assets/IMG_1476_1754904869466.JPG" 
+                        alt="BRAVE Global Representation 2022-2024" 
+                        className="w-full h-48 object-cover object-top rounded-lg mb-4"
+                      />
+                      <div className="text-center">
+                        <div className="bg-brave-teal text-white px-4 py-2 rounded-full text-xl font-bold font-montserrat inline-block">
+                          2022-2024
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="lg:w-2/3 lg:text-right">
+                    <p className="text-lg leading-relaxed text-gray-700">
+                      Our Senior Leaders represented BRAVE internationally, from <strong>Sierra Leone to Los Angeles</strong>. We expanded our scholarship programs and welcomed new interns. India Baird ran <strong>646km</strong> to raise funds for BRAVE, showcasing our continued commitment to empowering girls through education and leadership.
+                    </p>
+                  </div>
+                </div>
+
                 {/* 2018 */}
                 <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
                   <div className="lg:w-1/3">
@@ -276,28 +299,7 @@ const About = () => {
 
 
 
-              {/* 2022-2024 */}
-              <div className="flex flex-col lg:flex-row-reverse items-center gap-8 lg:gap-12 mt-16">
-                <div className="lg:w-1/3">
-                  <div className="bg-white p-6 rounded-lg shadow-lg transform rotate-1 hover:rotate-0 transition-transform duration-300">
-                    <img 
-                      src="/attached_assets/IMG_1476_1754904869466.JPG" 
-                      alt="BRAVE Global Representation 2022-2024" 
-                      className="w-full h-48 object-cover object-top rounded-lg mb-4"
-                    />
-                    <div className="text-center">
-                      <div className="bg-brave-teal text-white px-4 py-2 rounded-full text-xl font-bold font-montserrat inline-block">
-                        2022-2024
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div className="lg:w-2/3 lg:text-right">
-                  <p className="text-lg leading-relaxed text-gray-700">
-                    Our Senior Leaders represented BRAVE internationally, from <strong>Sierra Leone to Los Angeles</strong>. We expanded our scholarship programs and welcomed new interns. India Baird ran <strong>646km</strong> to raise funds for BRAVE, showcasing our continued commitment to empowering girls through education and leadership.
-                  </p>
-                </div>
-              </div>
+
 
               {/* Present Day */}
               <div className="mt-16 bg-white p-8 rounded-lg shadow-lg border-2 border-brave-teal">
