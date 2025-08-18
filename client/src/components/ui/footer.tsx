@@ -76,7 +76,7 @@ const Footer = () => {
                   href={social.url}
                   target={social.url !== "#" ? "_blank" : undefined}
                   rel={social.url !== "#" ? "noopener noreferrer" : undefined}
-                  className="bg-white text-brave-teal hover:bg-gray-100 w-10 h-10 rounded-full flex items-center justify-center transition duration-300"
+                  className="bg-white text-brave-teal hover:bg-brave-teal hover:text-white hover:scale-110 w-10 h-10 rounded-full flex items-center justify-center transition-all duration-300 hover:shadow-lg"
                   aria-label={social.ariaLabel}
                 >
                   {social.icon}
