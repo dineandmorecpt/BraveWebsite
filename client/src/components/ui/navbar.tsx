@@ -24,12 +24,14 @@ const Navbar = () => {
   }, []);
 
   const navLinks = [
-    { name: "HOME", path: "/" },
-    { name: "BEING BRAVE", path: "/about" },
-    { name: "ABOUT BRAVE", path: "/programmes" },
-    { name: "BRAVE IMPACT", path: "/impact" },
-    { name: "CREATE GIRL LEADERS", path: "/donate" },
-    { name: "THE BRAVE BLOG", path: "/blog" },
+    { name: "Home", path: "/" },
+    { name: "About", path: "/about" },
+    { name: "Programmes", path: "/programmes" },
+    { name: "Impact", path: "/impact" },
+    { name: "Donate", path: "/donate" },
+    { name: "Events", path: "/events" },
+    { name: "Blog", path: "/blog" },
+    { name: "Team", path: "/team" },
   ];
 
   const isActive = (path: string) => {
