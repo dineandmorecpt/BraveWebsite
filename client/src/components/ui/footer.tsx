@@ -22,9 +22,9 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="text-white py-12" style={{ backgroundColor: 'hsl(174, 55%, 65%)' }}>
+    <footer className="text-white py-8" style={{ backgroundColor: 'hsl(174, 55%, 65%)' }}>
       <div className="container mx-auto px-4">
-        <div className="grid md:grid-cols-4 gap-8">
+        <div className="grid md:grid-cols-4 gap-6">
           {/* Logo and description */}
           <div>
             <Link href="/">
@@ -39,7 +39,7 @@ const Footer = () => {
 
           {/* Quick Links */}
           <div>
-            <h4 className="text-xl font-bold mb-4 font-montserrat">Quick Links</h4>
+            <h4 className="text-lg font-bold mb-3 font-montserrat">Quick Links</h4>
             <ul className="space-y-2">
               {quickLinks.map((link) => (
                 <li key={link.path}>
@@ -62,7 +62,7 @@ const Footer = () => {
 
           {/* Contact Info */}
           <div>
-            <h4 className="text-xl font-bold mb-4 font-montserrat">Contact</h4>
+            <h4 className="text-lg font-bold mb-3 font-montserrat">Contact</h4>
             <ul className="space-y-2">
               <li className="flex items-center">
                 <MapPin className="w-6 h-6" />
@@ -77,7 +77,7 @@ const Footer = () => {
 
           {/* Connect with us */}
           <div>
-            <h4 className="text-xl font-bold mb-4 font-montserrat">Connect With Us</h4>
+            <h4 className="text-lg font-bold mb-3 font-montserrat">Connect With Us</h4>
             <div className="flex space-x-4 mb-6">
               {socialLinks.map((social, index) => (
                 <a
@@ -96,7 +96,7 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="border-t border-white/30 mt-12 pt-6 text-center text-sm">
+        <div className="border-t border-white/30 mt-8 pt-4 text-center text-sm">
           <p>&copy; {new Date().getFullYear()} BRAVE Foundation. All rights reserved.</p>
         </div>
       </div>
