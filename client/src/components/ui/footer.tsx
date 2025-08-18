@@ -83,22 +83,7 @@ const Footer = () => {
                 </a>
               ))}
             </div>
-            <div>
-              <h5 className="font-semibold mb-2">Subscribe to our newsletter</h5>
-              <div className="flex">
-                <Input 
-                  type="email" 
-                  placeholder="Your email" 
-                  className="rounded-r-none focus:ring-white text-gray-900 bg-white border-white"
-                />
-                <Button 
-                  className="bg-white text-brave-teal hover:bg-gray-100 rounded-l-none px-4"
-                  aria-label="Subscribe"
-                >
-                  <Mail className="h-4 w-4" />
-                </Button>
-              </div>
-            </div>
+
           </div>
         </div>
 
