@@ -44,7 +44,7 @@ const Footer = () => {
               {quickLinks.map((link) => (
                 <li key={link.path}>
                   <Link href={link.path}>
-                    <a className="hover:text-gray-200 transition duration-300">{link.name}</a>
+                    <a className="hover:text-gray-200 transition-all duration-300 border-b-2 border-transparent hover:border-white pb-1">{link.name}</a>
                   </Link>
                 </li>
               ))}

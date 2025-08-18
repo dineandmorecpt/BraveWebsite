@@ -68,7 +68,7 @@ const Navbar = () => {
           <nav className="flex space-x-8">
             {navLinks.map((link) => (
               <Link key={link.path} href={link.path}>
-                <a className={`relative text-white hover:text-gray-200 transition-colors duration-300 font-montserrat font-medium text-sm tracking-wide ${isActive(link.path) ? 'active text-white font-semibold border-b-2 border-white' : ''}`}>
+                <a className={`relative text-white hover:text-gray-200 transition-all duration-300 font-montserrat font-medium text-sm tracking-wide ${isActive(link.path) ? 'active text-white font-semibold border-b-2 border-white' : ''} hover:border-b-2 hover:border-white`}>
                   {link.name}
                 </a>
               </Link>
