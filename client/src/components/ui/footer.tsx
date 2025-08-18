@@ -28,9 +28,7 @@ const Footer = () => {
           {/* Logo and description */}
           <div>
             <Link href="/">
-              <a>
-                <img src={braveLogo} alt="BRAVE Foundation Logo" className="h-16 w-auto mb-4" />
-              </a>
+              <img src={braveLogo} alt="BRAVE Foundation Logo" className="h-16 w-auto mb-4 cursor-pointer" />
             </Link>
             <p className="text-sm">
               BRAVE Foundation is committed to empowering girls through education, mentorship, and community engagement.
@@ -44,8 +42,8 @@ const Footer = () => {
               {quickLinks.map((link) => (
                 <li key={link.path}>
                   <Link href={link.path}>
-                    <a 
-                      className="hover:text-gray-200 transition-all duration-300 border-b-2 border-transparent hover:border-white pb-1"
+                    <span 
+                      className="hover:text-gray-200 transition-all duration-300 border-b-2 border-transparent hover:border-white pb-1 cursor-pointer"
                       onClick={link.path === "/" ? () => {
                         if ((window as any).showNavbar) {
                           (window as any).showNavbar();
@@ -53,7 +51,7 @@ const Footer = () => {
                       } : undefined}
                     >
                       {link.name}
-                    </a>
+                    </span>
                   </Link>
                 </li>
               ))}

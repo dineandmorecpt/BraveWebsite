@@ -90,13 +90,11 @@ const Navbar = () => {
       <div className="container mx-auto px-4 py-4 flex justify-between items-center">
         <div className="flex items-center">
           <Link href="/">
-            <a className="flex items-center">
-              <img 
-                src={braveLogo} 
-                alt="BRAVE Foundation Logo" 
-                className="h-16 md:h-20 w-auto"
-              />
-            </a>
+            <img 
+              src={braveLogo} 
+              alt="BRAVE Foundation Logo" 
+              className="h-16 md:h-20 w-auto cursor-pointer"
+            />
           </Link>
         </div>
 
@@ -105,9 +103,9 @@ const Navbar = () => {
           <nav className="flex space-x-8">
             {navLinks.map((link) => (
               <Link key={link.path} href={link.path}>
-                <a className={`relative text-white hover:text-gray-200 transition-all duration-300 font-montserrat font-medium text-sm tracking-wide ${isActive(link.path) ? 'active text-white font-semibold border-b-2 border-white' : ''} hover:border-b-2 hover:border-white`}>
+                <span className={`relative text-white hover:text-gray-200 transition-all duration-300 font-montserrat font-medium text-sm tracking-wide cursor-pointer ${isActive(link.path) ? 'active text-white font-semibold border-b-2 border-white' : ''} hover:border-b-2 hover:border-white`}>
                   {link.name}
-                </a>
+                </span>
               </Link>
             ))}
           </nav>
@@ -131,14 +129,14 @@ const Navbar = () => {
           <nav className="px-4 py-2 space-y-2">
             {navLinks.map((link) => (
               <Link key={link.path} href={link.path}>
-                <a 
-                  className={`block py-2 px-4 font-montserrat text-white hover:bg-white/10 rounded ${
+                <div 
+                  className={`block py-2 px-4 font-montserrat text-white hover:bg-white/10 rounded cursor-pointer ${
                     isActive(link.path) ? 'text-white font-semibold bg-white/10' : ''
                   }`}
                   onClick={() => setIsOpen(false)}
                 >
                   {link.name}
-                </a>
+                </div>
               </Link>
             ))}
           </nav>
