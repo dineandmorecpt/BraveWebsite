@@ -7,19 +7,47 @@ const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [location] = useLocation();
   const [scrolled, setScrolled] = useState(false);
+  const [lastScrollY, setLastScrollY] = useState(0);
+  const [headerVisible, setHeaderVisible] = useState(true);
 
   useEffect(() => {
     const handleScroll = () => {
-      if (window.scrollY > 50) {
+      const currentScrollY = window.scrollY;
+      
+      if (currentScrollY > 50) {
         setScrolled(true);
       } else {
         setScrolled(false);
       }
+
+      // Hide header when scrolling down, show when scrolling up or at top
+      if (currentScrollY < 50) {
+        setHeaderVisible(true);
+      } else if (currentScrollY > lastScrollY && currentScrollY > 100) {
+        setHeaderVisible(false);
+      } else if (currentScrollY < lastScrollY) {
+        setHeaderVisible(true);
+      }
+
+      setLastScrollY(currentScrollY);
     };
 
     window.addEventListener("scroll", handleScroll);
     return () => {
       window.removeEventListener("scroll", handleScroll);
+    };
+  }, [lastScrollY]);
+
+  // Function to show header (for footer home link)
+  const showHeader = () => {
+    setHeaderVisible(true);
+  };
+
+  // Expose showHeader function globally for footer to use
+  useEffect(() => {
+    (window as any).showNavbar = showHeader;
+    return () => {
+      delete (window as any).showNavbar;
     };
   }, []);
 
@@ -45,7 +73,7 @@ const Navbar = () => {
   };
 
   return (
-    <header className={`sticky top-0 z-50 transition-shadow duration-300 ${scrolled ? 'shadow-md' : ''}`} 
+    <header className={`fixed top-0 w-full z-50 transition-all duration-300 ${scrolled ? 'shadow-md' : ''} ${headerVisible ? 'translate-y-0' : '-translate-y-full'}`} 
             style={{ backgroundColor: 'hsl(174, 55%, 65%)' }}>
 
       
