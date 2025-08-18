@@ -245,7 +245,7 @@ const Donate = () => {
             
             <div className="text-center">
               <p className="text-lg font-semibold mb-2">For donation inquiries, please contact:</p>
-              <p className="text-brave-teal">donations@bravefoundation.org</p>
+              <p className="text-brave-teal">info@bravesa.org.za</p>
             </div>
           </div>
         </div>
