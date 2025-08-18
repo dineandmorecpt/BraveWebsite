@@ -95,7 +95,7 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-white/30 mt-8 pt-4 text-center text-sm">
-          <p>&copy; {new Date().getFullYear()} BRAVE Foundation. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Brave Rock Girl. All rights reserved. Site by Incentivise Pty ltd.</p>
         </div>
       </div>
     </footer>
