@@ -13,6 +13,9 @@ const Navbar = () => {
   useEffect(() => {
     const handleScroll = () => {
       const currentScrollY = window.scrollY;
+      const windowHeight = window.innerHeight;
+      const documentHeight = document.documentElement.scrollHeight;
+      const scrollBottom = currentScrollY + windowHeight;
       
       if (currentScrollY > 50) {
         setScrolled(true);
@@ -20,12 +23,18 @@ const Navbar = () => {
         setScrolled(false);
       }
 
+      // Check if user is at or near the bottom of the page
+      const isAtBottom = scrollBottom >= documentHeight - 50;
+
       // Hide header when scrolling down, show when scrolling up or at top
+      // But keep it hidden if user is at the bottom
       if (currentScrollY < 50) {
         setHeaderVisible(true);
+      } else if (isAtBottom) {
+        setHeaderVisible(false);
       } else if (currentScrollY > lastScrollY && currentScrollY > 100) {
         setHeaderVisible(false);
-      } else if (currentScrollY < lastScrollY) {
+      } else if (currentScrollY < lastScrollY && !isAtBottom) {
         setHeaderVisible(true);
       }
 
