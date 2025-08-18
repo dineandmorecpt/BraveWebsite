@@ -198,7 +198,7 @@ const Donate = () => {
                 
                 <div className="mt-4 pt-4 border-t border-gray-300">
                   <p className="text-sm text-gray-600">
-                    Previous annual reports available upon request. Contact us at reports@bravefoundation.org
+                    Previous annual reports available upon request. Contact us at info@bravesa.org.za
                   </p>
                 </div>
               </div>
