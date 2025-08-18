@@ -22,7 +22,7 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="bg-brave-teal-light text-white py-12">
+    <footer className="text-gray-800 py-12" style={{ backgroundColor: 'hsl(174, 45%, 75%)' }}>
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-4 gap-8">
           {/* Logo and description */}
@@ -44,7 +44,7 @@ const Footer = () => {
               {quickLinks.map((link) => (
                 <li key={link.path}>
                   <Link href={link.path}>
-                    <a className="hover:text-gray-200 transition duration-300">{link.name}</a>
+                    <a className="hover:text-gray-600 transition duration-300">{link.name}</a>
                   </Link>
                 </li>
               ))}
@@ -76,7 +76,7 @@ const Footer = () => {
                   href={social.url}
                   target={social.url !== "#" ? "_blank" : undefined}
                   rel={social.url !== "#" ? "noopener noreferrer" : undefined}
-                  className="bg-white text-brave-teal hover:bg-gray-100 w-10 h-10 rounded-full flex items-center justify-center transition duration-300"
+                  className="bg-gray-700 text-white hover:bg-gray-600 w-10 h-10 rounded-full flex items-center justify-center transition duration-300"
                   aria-label={social.ariaLabel}
                 >
                   {social.icon}
@@ -92,7 +92,7 @@ const Footer = () => {
                   className="rounded-r-none focus:ring-white text-gray-900 bg-white border-white"
                 />
                 <Button 
-                  className="bg-white text-brave-teal hover:bg-gray-100 rounded-l-none px-4"
+                  className="bg-gray-700 text-white hover:bg-gray-600 rounded-l-none px-4"
                   aria-label="Subscribe"
                 >
                   <Mail className="h-4 w-4" />
@@ -102,7 +102,7 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="border-t border-white/20 mt-12 pt-6 text-center text-sm">
+        <div className="border-t border-gray-600/30 mt-12 pt-6 text-center text-sm">
           <p>&copy; {new Date().getFullYear()} BRAVE Foundation. All rights reserved.</p>
         </div>
       </div>
