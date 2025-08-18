@@ -48,15 +48,15 @@ const Navbar = () => {
     <header className={`sticky top-0 z-50 transition-shadow duration-300 ${scrolled ? 'shadow-md' : ''}`} 
             style={{ backgroundColor: 'hsl(174, 45%, 75%)' }}>
       {/* Top bar with social icons and contact */}
-      <div className="bg-gray-100 py-2">
+      <div className="py-2" style={{ backgroundColor: 'hsl(174, 50%, 70%)' }}>
         <div className="container mx-auto px-4 flex justify-end items-center space-x-4">
           <div className="flex items-center space-x-4 text-sm">
-            <span className="text-gray-600">CONTACT US</span>
-            <span className="text-gray-600">JOIN US</span>
+            <span className="text-white">CONTACT US</span>
+            <span className="text-white">JOIN US</span>
             <div className="flex space-x-2">
-              <span className="text-gray-600">📧</span>
-              <span className="text-gray-600">🐦</span>
-              <span className="text-gray-600">📘</span>
+              <span className="text-white">📧</span>
+              <span className="text-white">🐦</span>
+              <span className="text-white">📘</span>
             </div>
           </div>
         </div>
@@ -81,7 +81,7 @@ const Navbar = () => {
           <nav className="flex space-x-8">
             {navLinks.map((link) => (
               <Link key={link.path} href={link.path}>
-                <a className={`relative text-gray-700 hover:text-gray-900 transition-colors duration-300 font-montserrat font-medium text-sm tracking-wide ${isActive(link.path) ? 'active text-gray-900 font-semibold border-b-2 border-gray-900' : ''}`}>
+                <a className={`relative text-white hover:text-gray-200 transition-colors duration-300 font-montserrat font-medium text-sm tracking-wide ${isActive(link.path) ? 'active text-white font-semibold border-b-2 border-white' : ''}`}>
                   {link.name}
                 </a>
               </Link>
@@ -93,7 +93,7 @@ const Navbar = () => {
         <div className="lg:hidden flex items-center">
           <button 
             onClick={toggleMenu}
-            className="p-2 rounded-md text-gray-700 focus:outline-none"
+            className="p-2 rounded-md text-white focus:outline-none"
             aria-label="Toggle menu"
           >
             {isOpen ? <X size={24} /> : <Menu size={24} />}
@@ -108,8 +108,8 @@ const Navbar = () => {
             {navLinks.map((link) => (
               <Link key={link.path} href={link.path}>
                 <a 
-                  className={`block py-2 px-4 font-montserrat text-gray-700 hover:bg-white/10 rounded ${
-                    isActive(link.path) ? 'text-gray-900 font-semibold bg-white/10' : ''
+                  className={`block py-2 px-4 font-montserrat text-white hover:bg-white/10 rounded ${
+                    isActive(link.path) ? 'text-white font-semibold bg-white/10' : ''
                   }`}
                   onClick={() => setIsOpen(false)}
                 >
