@@ -47,20 +47,7 @@ const Navbar = () => {
   return (
     <header className={`sticky top-0 z-50 transition-shadow duration-300 ${scrolled ? 'shadow-md' : ''}`} 
             style={{ backgroundColor: 'hsl(174, 55%, 65%)' }}>
-      {/* Top bar with social icons and contact */}
-      <div className="py-2" style={{ backgroundColor: 'hsl(174, 55%, 65%)' }}>
-        <div className="container mx-auto px-4 flex justify-end items-center space-x-4">
-          <div className="flex items-center space-x-4 text-sm">
-            <span className="text-white">CONTACT US</span>
-            <span className="text-white">JOIN US</span>
-            <div className="flex space-x-2">
-              <span className="text-white">📧</span>
-              <span className="text-white">🐦</span>
-              <span className="text-white">📘</span>
-            </div>
-          </div>
-        </div>
-      </div>
+
       
       {/* Main navigation */}
       <div className="container mx-auto px-4 py-4 flex justify-between items-center">
