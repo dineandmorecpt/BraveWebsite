@@ -57,7 +57,7 @@ const Footer = () => {
             <ul className="space-y-2">
               <li className="flex items-center">
                 <MapPin className="w-6 h-6" />
-                <span className="ml-2">18B, Waverly Business Park Wyecroft Road, Mowbray</span>
+                <span className="ml-2">18B, Waverly Business Park Wyecroft Road, Observatory</span>
               </li>
               <li className="flex items-center">
                 <Mail className="w-6 h-6" />
