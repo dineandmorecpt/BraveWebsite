@@ -70,6 +70,18 @@ export default {
           "light-gray": "hsl(var(--brave-light-gray))",
           orange: "hsl(var(--brave-orange))",
         },
+        // South African inspired colors
+        sa: {
+          gold: "hsl(var(--sa-gold))",
+          green: "hsl(var(--sa-green))",
+          blue: "hsl(var(--sa-blue))",
+          red: "hsl(var(--sa-red))",
+          earth: "hsl(var(--sa-earth))",
+          sunset: "hsl(var(--sa-sunset))",
+        },
+        ubuntu: {
+          purple: "hsl(var(--ubuntu-purple))",
+        },
       },
       keyframes: {
         "accordion-down": {

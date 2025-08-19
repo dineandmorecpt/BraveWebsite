@@ -7,20 +7,25 @@ const WhyGirlsSection = () => {
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-2 gap-12">
           <div>
-            <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">Why Girls?</h2>
+            <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">
+              Why <span className="text-ubuntu-purple">Ama</span><span className="text-sa-gold">Ntombazana</span>?
+              <span className="block text-lg text-sa-blue font-medium mt-2">(Why Girls? - in isiXhosa)</span>
+            </h2>
             <p className="text-lg leading-relaxed mb-6">
               Girl-led organisations are best at listening to and advocating on behalf of girls. Girl-focused organizations provide safe spaces where girls can learn to lead without fear. In South Africa, due to cultural norms, pervasive patriarchy, and rampant gender-based violence, there are limited opportunities for girls to learn to lead. Girl-led organizations are rare.
             </p>
             <p className="text-lg leading-relaxed">
-              Yet the challenges facing girls and young women are worsening. This is especially true in communities like Manenberg, where HIV is on the rise among 15-25 year-old girls and young women and many girls report having had forced sexual experience before 15.
+              Yet the challenges facing girls and young women are worsening. This is especially true in communities like Manenberg in the Western Cape, where HIV is on the rise among 15-25 year-old girls and young women and many girls report having had forced sexual experience before 15.
             </p>
           </div>
           
           <div>
-            <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">Why Manenberg Girls?</h2>
+            <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">
+              Why <span className="text-sa-green">Manenberg</span> Girls?
+            </h2>
             <p className="text-lg leading-relaxed mb-6">
-              Manenberg, a township in Cape Town, faces significant socioeconomic challenges including 
-              high unemployment, gang activity, and limited resources. Girls in this community often 
+              Manenberg, a vibrant township in the Mother City (Cape Town), faces significant socioeconomic challenges including 
+              high unemployment, gang activity, and limited resources. Young women in this community often 
               encounter additional obstacles to education, including safety concerns, limited role models, 
               and expectations to prioritize household responsibilities over schooling.
             </p>
@@ -39,8 +44,8 @@ const WhyGirlsSection = () => {
         
         <div className="text-center mt-16">
           <Link href="/about">
-            <Button className="btn-brave inline-block bg-brave-teal hover:bg-brave-teal-dark text-white font-bold py-3 px-8 rounded-full">
-              Learn more about us
+            <Button className="btn-brave inline-block mzansi-gradient hover:opacity-90 text-white font-bold py-3 px-8 rounded-full border-2 border-sa-gold transition-all">
+              Discover Our Ubuntu Story
             </Button>
           </Link>
         </div>
