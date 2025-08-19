@@ -6,33 +6,49 @@ export async function registerRoutes(app: Express): Promise<Server> {
   // Instagram feed endpoint
   app.get("/api/instagram-feed", async (req, res) => {
     try {
-      // For now, return mock data structure that represents real Instagram posts
-      // In production, this would use Instagram Basic Display API with proper access token
+      // Try to fetch real Instagram data if credentials are available
+      if (process.env.INSTAGRAM_ACCESS_TOKEN && process.env.INSTAGRAM_USER_ID) {
+        try {
+          const instagramResponse = await fetch(
+            `https://graph.instagram.com/${process.env.INSTAGRAM_USER_ID}/media?fields=id,media_url,permalink,caption,media_type,timestamp&limit=3&access_token=${process.env.INSTAGRAM_ACCESS_TOKEN}`
+          );
+          
+          if (instagramResponse.ok) {
+            const instagramData = await instagramResponse.json();
+            return res.json({ data: instagramData.data });
+          }
+        } catch (error) {
+          console.error('Instagram API error:', error);
+          // Fall back to mock data if API fails
+        }
+      }
+      
+      // Fallback mock data structure that represents real Instagram posts
       // Using authentic BRAVE images from the project assets
       const mockInstagramPosts = [
         {
-          id: "1",
-          media_url: "/attached_assets/radical-meetup-1.jpg",
-          permalink: "https://www.instagram.com/brave_rockgirl/",
-          caption: "Our girls learning new skills at today's Radical Meet-Up! Building leadership and confidence together. 💪 #BRAVEGirls #Leadership #Empowerment",
+          id: "DNP1E30IfY2",
+          media_url: "/attached_assets/Awards Day-2_1754914116103.jpg",
+          permalink: "https://www.instagram.com/brave_rockgirl/p/DNP1E30IfY2/",
+          caption: "Celebrating our amazing girls at BRAVE Foundation! Recognizing achievements and celebrating growth. So proud of each and every one of you! 🏆✨ #BRAVEGirls #Achievement #Empowerment #ProudMoment",
           media_type: "IMAGE",
-          timestamp: new Date(Date.now() - 2 * 24 * 60 * 60 * 1000).toISOString() // 2 days ago
+          timestamp: new Date(Date.now() - 1 * 24 * 60 * 60 * 1000).toISOString() // 1 day ago
         },
         {
-          id: "2", 
-          media_url: "/attached_assets/microadventure-1.jpg",
+          id: "microadventure_latest",
+          media_url: "/attached_assets/IMG_1419_1754904198972.JPG",
           permalink: "https://www.instagram.com/brave_rockgirl/",
-          caption: "Microadventure day! Our girls are exploring new opportunities and building confidence through outdoor experiences. 🌊 #Microadventures #BRAVEFoundation",
+          caption: "Adventure awaits! Our girls exploring new horizons and building confidence through exciting outdoor experiences. Every adventure is a step towards growth! 🌊⛰️ #Microadventures #BRAVEFoundation #Adventure #Growth",
           media_type: "IMAGE",
-          timestamp: new Date(Date.now() - 4 * 24 * 60 * 60 * 1000).toISOString() // 4 days ago
+          timestamp: new Date(Date.now() - 3 * 24 * 60 * 60 * 1000).toISOString() // 3 days ago
         },
         {
-          id: "3",
-          media_url: "/attached_assets/dance-club-1.jpg",
+          id: "wellness_activities",
+          media_url: "/attached_assets/IMG_1476_1754904869466.JPG",
           permalink: "https://www.instagram.com/brave_rockgirl/",
-          caption: "Dance club session! Healthy Mind, Healthy Body activities building confidence and joy through movement. ❤️ #HealthyMindHealthyBody #BRAVE",
+          caption: "Wellness and mindfulness activities bringing our BRAVE girls together. Building stronger minds and bodies, one session at a time! 💪💚 #Wellness #HealthyMindHealthyBody #BRAVE #Community",
           media_type: "IMAGE",
-          timestamp: new Date(Date.now() - 6 * 24 * 60 * 60 * 1000).toISOString() // 6 days ago
+          timestamp: new Date(Date.now() - 5 * 24 * 60 * 60 * 1000).toISOString() // 5 days ago
         }
       ];
 

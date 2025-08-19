@@ -1,6 +1,7 @@
 
-import { Instagram, ExternalLink } from 'lucide-react';
+import { Instagram, ExternalLink, Clock, Heart } from 'lucide-react';
 import { useQuery } from '@tanstack/react-query';
+import LazyImage from '@/components/ui/lazy-image';
 
 interface InstagramPost {
   id: string;
@@ -69,10 +70,11 @@ const InstagramFeedSection = () => {
             {posts.slice(0, 3).map((post: InstagramPost) => (
               <div key={post.id} className="bg-white rounded-lg shadow-lg overflow-hidden group hover:shadow-xl transition-shadow duration-300">
                 <div className="relative">
-                  <img 
+                  <LazyImage
                     src={post.media_url}
                     alt={post.caption || "BRAVE Instagram post"}
                     className="w-full h-64 object-cover"
+                    placeholderClassName="bg-gradient-to-r from-brave-teal to-brave-teal-dark animate-pulse"
                   />
                   <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all duration-300 flex items-center justify-center">
                     <a
@@ -84,22 +86,29 @@ const InstagramFeedSection = () => {
                       <ExternalLink className="h-5 w-5 text-brave-teal" />
                     </a>
                   </div>
+                  {/* Instagram-style overlay with engagement hint */}
+                  <div className="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    <div className="bg-black bg-opacity-50 rounded-full p-2">
+                      <Heart className="h-4 w-4 text-white" />
+                    </div>
+                  </div>
                 </div>
                 <div className="p-4">
-                  <p className="text-sm text-gray-700 overflow-hidden" style={{ display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical' }}>
+                  <p className="text-sm text-gray-700 leading-relaxed overflow-hidden" style={{ display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical' }}>
                     {post.caption || "Check out our latest Instagram post!"}
                   </p>
-                  <div className="mt-3 flex items-center justify-between">
-                    <span className="text-xs text-gray-500">
+                  <div className="mt-4 flex items-center justify-between">
+                    <div className="flex items-center gap-1 text-xs text-gray-500">
+                      <Clock className="h-3 w-3" />
                       {new Date(post.timestamp).toLocaleDateString()}
-                    </span>
+                    </div>
                     <a
                       href={post.permalink}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-brave-teal hover:text-brave-teal-dark text-sm font-medium flex items-center gap-1"
+                      className="text-brave-teal hover:text-brave-teal-dark text-sm font-medium flex items-center gap-1 transition-colors"
                     >
-                      View on Instagram
+                      View Post
                       <ExternalLink className="h-3 w-3" />
                     </a>
                   </div>
