@@ -24,11 +24,10 @@ Preferred communication style: Simple, everyday language.
 - **Development**: Hot module replacement and error overlay for enhanced developer experience
 
 ## Design System
-- **Component Library**: Comprehensive UI component system with South African cultural elements
+- **Component Library**: Comprehensive UI component system with clean, professional styling
 - **Typography**: Montserrat for headings and Open Sans for body text
-- **Color Scheme**: BRAVE brand colors enhanced with South African flag-inspired palette (gold, green, blue, red) and Ubuntu purple
-- **Cultural Elements**: Ubuntu patterns, rainbow nation borders, African-inspired gradients and terminology
-- **Localization**: South African terminology (Mzansi, Ubuntu, Abantu, Amantombazana), local references (Mother City, Western Cape)
+- **Color Scheme**: Original BRAVE brand colors (teal primary, gray, orange accent)
+- **Design Philosophy**: Clean, accessible design focused on mission and impact
 - **Responsive Design**: Mobile-first approach with Tailwind breakpoints
 - **Accessibility**: Focus on WCAG compliance through Radix UI primitives
 

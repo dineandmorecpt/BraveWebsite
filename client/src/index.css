@@ -25,23 +25,13 @@
   --ring: 174 81% 39%;
   --radius: 0.5rem;
 
-  /* BRAVE specific colors - South African localized palette */
+  /* Original BRAVE specific colors */
   --brave-teal: 174 81% 39%;
   --brave-teal-light: 174 60% 65%;
   --brave-teal-dark: 174 70% 30%;
-  --brave-header-teal: 174 45% 75%;  /* Lighter teal for header like authentic site */
   --brave-gray: 0 0% 20%;
   --brave-light-gray: 0 0% 96%;
   --brave-orange: 24 100% 70%;
-  
-  /* South African inspired accent colors */
-  --sa-gold: 45 100% 55%;     /* Gold from SA flag */
-  --sa-green: 120 60% 25%;    /* Deep green from SA flag */
-  --sa-blue: 220 100% 35%;    /* Blue from SA flag */
-  --sa-red: 0 85% 45%;        /* Red from SA flag */
-  --sa-earth: 30 35% 65%;     /* African earth tones */
-  --sa-sunset: 15 90% 60%;    /* African sunset orange */
-  --ubuntu-purple: 260 60% 45%; /* Ubuntu/community purple */
 }
 
 .dark {
@@ -80,71 +70,7 @@
     @apply font-montserrat font-bold;
   }
 
-  /* South African inspired patterns and elements */
-  .ubuntu-pattern {
-    background-image: 
-      radial-gradient(circle at 25% 25%, hsl(var(--sa-gold)) 0%, transparent 50%),
-      radial-gradient(circle at 75% 75%, hsl(var(--ubuntu-purple)) 0%, transparent 50%);
-    background-size: 100px 100px;
-  }
 
-  .african-border {
-    border-image: linear-gradient(45deg, 
-      hsl(var(--sa-gold)) 0%, 
-      hsl(var(--sa-green)) 25%, 
-      hsl(var(--brave-teal)) 50%, 
-      hsl(var(--sa-blue)) 75%, 
-      hsl(var(--sa-red)) 100%
-    ) 1;
-  }
-
-  .mzansi-gradient {
-    background: linear-gradient(135deg, 
-      hsl(var(--brave-teal)) 0%, 
-      hsl(var(--sa-green)) 35%, 
-      hsl(var(--sa-gold)) 70%, 
-      hsl(var(--sa-sunset)) 100%
-    );
-  }
-
-  /* Additional South African inspired elements */
-  .madiba-quote {
-    position: relative;
-    padding: 2rem;
-    background: linear-gradient(45deg, 
-      hsl(var(--sa-blue)) 0%, 
-      hsl(var(--ubuntu-purple)) 100%);
-    border-left: 5px solid hsl(var(--sa-gold));
-  }
-
-  .rainbow-nation-border {
-    border-width: 4px;
-    border-style: solid;
-    border-image: linear-gradient(90deg, 
-      hsl(var(--sa-red)) 0%,
-      hsl(var(--sa-blue)) 20%,
-      hsl(var(--sa-green)) 40%,
-      hsl(var(--sa-gold)) 60%,
-      hsl(var(--brave-teal)) 80%,
-      hsl(var(--ubuntu-purple)) 100%
-    ) 1;
-  }
-
-  .soweto-pattern {
-    background-image: 
-      repeating-linear-gradient(45deg, 
-        hsl(var(--sa-gold)) 0px, 
-        hsl(var(--sa-gold)) 10px, 
-        transparent 10px, 
-        transparent 20px),
-      repeating-linear-gradient(-45deg, 
-        hsl(var(--sa-green)) 0px, 
-        hsl(var(--sa-green)) 10px, 
-        transparent 10px, 
-        transparent 20px);
-    background-size: 20px 20px;
-    opacity: 0.1;
-  }
 
   /* Nav link styles */
   .nav-link {

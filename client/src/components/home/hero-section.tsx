@@ -29,28 +29,25 @@ const HeroSection = () => {
         <div className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
           <div className="container mx-auto px-4 text-center">
             <h1 className="text-4xl md:text-6xl font-bold text-white font-montserrat mb-6">
-              <span className="text-sa-gold">Ubuntu</span> Through Education
+              Empowering Girls Through Education
             </h1>
-            <p className="text-xl md:text-2xl text-white mb-4 max-w-3xl mx-auto">
-              Empowering young women in the Mother City to lead with courage
-            </p>
-            <p className="text-lg text-sa-gold mb-8 font-medium">
-              "Umuntu ngumuntu ngabantu" - I am because we are
+            <p className="text-xl md:text-2xl text-white mb-8 max-w-3xl mx-auto">
+              BRAVE Rock Girl empowers young women to lead, advocate, and create positive change in their communities
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link href="#who-we-serve">
                 <Button 
-                  className="btn-brave mzansi-gradient hover:opacity-90 text-white font-bold py-3 px-8 rounded-full border-2 border-sa-gold transition-all"
+                  className="bg-brave-teal hover:bg-brave-teal-dark text-white font-bold py-3 px-8 rounded transition-all"
                 >
-                  Discover Our Ubuntu
+                  Learn More
                 </Button>
               </Link>
               <Link href="/donate">
                 <Button 
                   variant="outline" 
-                  className="btn-brave bg-white text-sa-green hover:bg-sa-gold hover:text-white font-bold py-3 px-8 rounded-full border-2 border-sa-gold transition-all"
+                  className="bg-transparent border-2 border-white text-white hover:bg-white hover:text-brave-teal font-bold py-3 px-8 rounded transition-all"
                 >
-                  Join the Movement
+                  Get Involved
                 </Button>
               </Link>
             </div>

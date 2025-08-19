@@ -8,44 +8,36 @@ const WhyGirlsSection = () => {
         <div className="grid md:grid-cols-2 gap-12">
           <div>
             <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">
-              Why <span className="text-ubuntu-purple">Ama</span><span className="text-sa-gold">Ntombazana</span>?
-              <span className="block text-lg text-sa-blue font-medium mt-2">(Why Girls? - in isiXhosa)</span>
+              Why Focus on Girls?
             </h2>
             <p className="text-lg leading-relaxed mb-6">
-              Girl-led organisations are best at listening to and advocating on behalf of girls. Girl-focused organizations provide safe spaces where girls can learn to lead without fear. In South Africa, due to cultural norms, pervasive patriarchy, and rampant gender-based violence, there are limited opportunities for girls to learn to lead. Girl-led organizations are rare.
+              Girls and young women face unique challenges that require targeted support and advocacy. Research shows that investing in girls' education and leadership development creates ripple effects that benefit entire communities.
             </p>
             <p className="text-lg leading-relaxed">
-              Yet the challenges facing girls and young women are worsening. This is especially true in communities like Manenberg in the Western Cape, where HIV is on the rise among 15-25 year-old girls and young women and many girls report having had forced sexual experience before 15.
+              When girls are empowered with education, leadership skills, and safe spaces to grow, they become powerful agents of change who lift up others around them.
             </p>
           </div>
           
           <div>
             <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">
-              Why <span className="text-sa-green">Manenberg</span> Girls?
+              Our Approach
             </h2>
             <p className="text-lg leading-relaxed mb-6">
-              Manenberg, a vibrant township in the Mother City (Cape Town), faces significant socioeconomic challenges including 
-              high unemployment, gang activity, and limited resources. Young women in this community often 
-              encounter additional obstacles to education, including safety concerns, limited role models, 
-              and expectations to prioritize household responsibilities over schooling.
+              BRAVE Rock Girl takes a holistic approach to youth development, combining education, mentorship, and advocacy training to create confident, capable leaders.
             </p>
             <p className="text-lg leading-relaxed mb-6">
-              Our programs target Manenberg specifically because we believe in the untapped potential 
-              of its young women. By providing safe learning environments, mentorship from successful 
-              women, and educational support, we're helping girls develop the confidence and skills to 
-              break cycles of poverty and create new possibilities for themselves and their community.
+              Our programs are designed to meet young women where they are, providing culturally relevant support that addresses their specific needs and challenges.
             </p>
             <p className="text-lg leading-relaxed">
-              Our deep connection with the Manenberg community allows us to create culturally relevant, 
-              responsive programs that address the specific needs of the girls we serve.
+              Through community partnerships and evidence-based practices, we create sustainable pathways to success for the young women we serve.
             </p>
           </div>
         </div>
         
         <div className="text-center mt-16">
           <Link href="/about">
-            <Button className="btn-brave inline-block mzansi-gradient hover:opacity-90 text-white font-bold py-3 px-8 rounded-full border-2 border-sa-gold transition-all">
-              Discover Our Ubuntu Story
+            <Button className="bg-brave-teal hover:bg-brave-teal-dark text-white font-bold py-3 px-8 rounded transition-all">
+              Learn About Our Work
             </Button>
           </Link>
         </div>

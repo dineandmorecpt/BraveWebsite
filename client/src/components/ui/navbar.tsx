@@ -82,8 +82,7 @@ const Navbar = () => {
   };
 
   return (
-    <header className={`fixed top-0 w-full z-50 transition-all duration-300 ${scrolled ? 'shadow-md' : ''} ${headerVisible ? 'translate-y-0' : '-translate-y-full'}`} 
-            style={{ backgroundColor: 'hsl(174, 55%, 65%)' }}>
+    <header className={`fixed top-0 w-full z-50 transition-all duration-300 bg-brave-teal ${scrolled ? 'shadow-md' : ''} ${headerVisible ? 'translate-y-0' : '-translate-y-full'}`}>
 
       
       {/* Main navigation */}
