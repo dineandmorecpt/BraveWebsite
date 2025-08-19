@@ -82,8 +82,7 @@ const Navbar = () => {
   };
 
   return (
-    <header className={`fixed top-0 w-full z-50 transition-all duration-300 ${scrolled ? 'shadow-md' : ''} ${headerVisible ? 'translate-y-0' : '-translate-y-full'}`} 
-            style={{ backgroundColor: 'hsl(174, 55%, 65%)' }}>
+    <header className={`fixed top-0 w-full z-50 transition-all duration-300 ${scrolled ? 'shadow-md rainbow-nation-border' : ''} ${headerVisible ? 'translate-y-0' : '-translate-y-full'} mzansi-gradient`}>
 
       
       {/* Main navigation */}
@@ -101,9 +100,12 @@ const Navbar = () => {
         {/* Desktop Navigation */}
         <div className="hidden lg:flex items-center">
           <nav className="flex space-x-8">
-            {navLinks.map((link) => (
+            {navLinks.map((link, index) => (
               <Link key={link.path} href={link.path}>
-                <span className={`relative text-white hover:text-gray-200 transition-all duration-300 font-montserrat font-medium text-sm tracking-wide cursor-pointer ${isActive(link.path) ? 'active text-white font-semibold border-b-2 border-white' : ''} hover:border-b-2 hover:border-white`}>
+                <span 
+                  className={`relative text-white hover:text-sa-gold transition-all duration-300 font-montserrat font-medium text-sm tracking-wide cursor-pointer african-float ${isActive(link.path) ? 'active text-sa-gold font-semibold border-b-2 border-sa-gold' : ''} hover:border-b-2 hover:border-sa-gold`}
+                  style={{ animationDelay: `${index * 0.1}s` }}
+                >
                   {link.name}
                 </span>
               </Link>

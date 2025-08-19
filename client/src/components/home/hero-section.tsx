@@ -2,6 +2,8 @@ import { Button } from "@/components/ui/button";
 import { Play, X } from "lucide-react";
 import { Link } from "wouter";
 import { useState, useEffect } from "react";
+import AfricanScrollAnimation from "@/components/ui/african-scroll-animation";
+import UbuntuCircleAnimation from "@/components/ui/ubuntu-circle-animation";
 import homeBgImage from "@assets/home-hero-bg.jpg";
 
 const HeroSection = () => {
@@ -27,33 +29,51 @@ const HeroSection = () => {
         }}
       >
         <div className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
-          <div className="container mx-auto px-4 text-center">
-            <h1 className="text-4xl md:text-6xl font-bold text-white font-montserrat mb-6">
-              <span className="text-sa-gold">Ubuntu</span> Through Education
-            </h1>
-            <p className="text-xl md:text-2xl text-white mb-4 max-w-3xl mx-auto">
-              Empowering young women in the Mother City to lead with courage
-            </p>
-            <p className="text-lg text-sa-gold mb-8 font-medium">
-              "Umuntu ngumuntu ngabantu" - I am because we are
-            </p>
-            <div className="flex flex-wrap justify-center gap-4">
-              <Link href="#who-we-serve">
-                <Button 
-                  className="btn-brave mzansi-gradient hover:opacity-90 text-white font-bold py-3 px-8 rounded-full border-2 border-sa-gold transition-all"
-                >
-                  Discover Our Ubuntu
-                </Button>
-              </Link>
-              <Link href="/donate">
-                <Button 
-                  variant="outline" 
-                  className="btn-brave bg-white text-sa-green hover:bg-sa-gold hover:text-white font-bold py-3 px-8 rounded-full border-2 border-sa-gold transition-all"
-                >
-                  Join the Movement
-                </Button>
-              </Link>
+          <div className="container mx-auto px-4 text-center relative">
+            {/* Ubuntu Circle Animation - positioned as background element */}
+            <div className="absolute top-4 right-4 md:top-8 md:right-8">
+              <UbuntuCircleAnimation size="large" className="opacity-30" />
             </div>
+            <div className="absolute bottom-4 left-4 md:bottom-8 md:left-8">
+              <UbuntuCircleAnimation size="medium" className="opacity-40" />
+            </div>
+            
+            <AfricanScrollAnimation animation="ubuntu-reveal" delay={300}>
+              <h1 className="text-4xl md:text-6xl font-bold text-white font-montserrat mb-6 african-float">
+                <span className="text-sa-gold mzansi-wave">Ubuntu</span> Through Education
+              </h1>
+            </AfricanScrollAnimation>
+            
+            <AfricanScrollAnimation animation="fadeInUp" delay={600}>
+              <p className="text-xl md:text-2xl text-white mb-4 max-w-3xl mx-auto">
+                Empowering young women in the Mother City to lead with courage
+              </p>
+            </AfricanScrollAnimation>
+            
+            <AfricanScrollAnimation animation="slideInLeft" delay={900}>
+              <p className="text-lg text-sa-gold mb-8 font-medium african-float">
+                "Umuntu ngumuntu ngabantu" - I am because we are
+              </p>
+            </AfricanScrollAnimation>
+            <AfricanScrollAnimation animation="scaleIn" delay={1200}>
+              <div className="flex flex-wrap justify-center gap-4">
+                <Link href="#who-we-serve">
+                  <Button 
+                    className="btn-brave mzansi-gradient hover:opacity-90 text-white font-bold py-3 px-8 rounded-full border-2 border-sa-gold transition-all mzansi-wave"
+                  >
+                    Discover Our Ubuntu
+                  </Button>
+                </Link>
+                <Link href="/donate">
+                  <Button 
+                    variant="outline" 
+                    className="btn-brave bg-white text-sa-green hover:bg-sa-gold hover:text-white font-bold py-3 px-8 rounded-full border-2 border-sa-gold transition-all african-float"
+                  >
+                    Join the Movement
+                  </Button>
+                </Link>
+              </div>
+            </AfricanScrollAnimation>
             <div className="mt-12">
               <button 
                 onClick={() => setIsVideoModalOpen(true)}
