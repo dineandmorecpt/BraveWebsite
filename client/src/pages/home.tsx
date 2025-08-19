@@ -4,9 +4,18 @@ import WhyGirlsSection from "@/components/home/why-girls-section";
 import ProgramsHighlightSection from "@/components/home/programs-highlight-section";
 import AccomplishmentsSection from "@/components/home/accomplishments-section";
 import TestimonialsSection from "@/components/home/testimonials-section";
+import ImagePreloader from "@/components/ui/image-preloader";
+import DeferredRender from "@/components/ui/deferred-render";
 import { Helmet } from 'react-helmet';
 
 const Home = () => {
+  // Preload images that will be used in below-the-fold sections
+  const imagesToPreload = [
+    '/attached_assets/portrait-1.jpg',
+    '/attached_assets/portrait-2.jpg',
+    '/attached_assets/portrait-3.jpg'
+  ];
+
   return (
     <>
       <Helmet>
@@ -20,15 +29,22 @@ const Home = () => {
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://brave-foundation.org" />
       </Helmet>
+      <ImagePreloader images={imagesToPreload} />
       <div>
         <HeroSection />
         <WhoWeServeSection />
-        <WhyGirlsSection />
-        <ProgramsHighlightSection />
-        <AccomplishmentsSection />
-        <TestimonialsSection />
-
-
+        <DeferredRender delay={200}>
+          <WhyGirlsSection />
+        </DeferredRender>
+        <DeferredRender delay={300}>
+          <ProgramsHighlightSection />
+        </DeferredRender>
+        <DeferredRender delay={400}>
+          <AccomplishmentsSection />
+        </DeferredRender>
+        <DeferredRender delay={500}>
+          <TestimonialsSection />
+        </DeferredRender>
       </div>
     </>
   );

@@ -1,20 +1,29 @@
 import { Button } from "@/components/ui/button";
 import { Play, X } from "lucide-react";
 import { Link } from "wouter";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import homeBgImage from "@assets/home-hero-bg.jpg";
 
 const HeroSection = () => {
   const [isVideoModalOpen, setIsVideoModalOpen] = useState(false);
+  const [imageLoaded, setImageLoaded] = useState(false);
+
+  useEffect(() => {
+    const img = new Image();
+    img.onload = () => setImageLoaded(true);
+    img.src = homeBgImage;
+  }, []);
 
   return (
     <div className="relative bg-brave-light-gray">
       {/* Hero background image showing BRAVE participants in authentic group discussion */}
       <div 
-        className="h-[60vh] md:h-[70vh] bg-cover bg-center"
+        className={`h-[60vh] md:h-[70vh] bg-cover bg-center transition-all duration-500 ${
+          imageLoaded ? 'bg-gray-200' : 'bg-gradient-to-r from-brave-teal to-brave-teal-dark'
+        }`}
         style={{ 
-          backgroundImage: `url('${homeBgImage}')`, 
-          backgroundPosition: "center" 
+          backgroundImage: imageLoaded ? `url('${homeBgImage}')` : 'none', 
+          backgroundPosition: "center"
         }}
       >
         <div className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">

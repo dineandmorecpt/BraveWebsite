@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { QuoteIcon } from "lucide-react";
+import LazyImage from "@/components/ui/lazy-image";
 
 interface Testimonial {
   content: string;
@@ -48,10 +49,11 @@ const TestimonialsSection = () => {
               {testimonials[activeIndex].content}
             </p>
             <div className="flex items-center">
-              <img 
+              <LazyImage 
                 src={testimonials[activeIndex].image} 
                 alt={`${testimonials[activeIndex].name} testimonial`} 
                 className="w-16 h-16 rounded-full object-cover object-top mr-4"
+                placeholderClassName="w-16 h-16 rounded-full bg-gray-200 animate-pulse mr-4"
               />
               <div>
                 <p className="font-bold">{testimonials[activeIndex].name}</p>
