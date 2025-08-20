@@ -125,23 +125,23 @@ const Impact = () => {
               {Object.entries(stories).map(([key, story]) => (
                 <div key={key} className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 hover:-rotate-1">
                   {/* Retro photo album style container */}
-                  <div className="p-4 bg-gradient-to-br from-amber-50 to-yellow-50">
+                  <div className="retro-photo-album">
                     <div className="relative">
                       {/* Photo corners - vintage album style */}
-                      <div className="absolute -top-1 -left-1 w-4 h-4 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
-                      <div className="absolute -top-1 -right-1 w-4 h-4 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
-                      <div className="absolute -bottom-1 -left-1 w-4 h-4 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
-                      <div className="absolute -bottom-1 -right-1 w-4 h-4 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                      <div className="retro-photo-corners -top-1 -left-1"></div>
+                      <div className="retro-photo-corners -top-1 -right-1"></div>
+                      <div className="retro-photo-corners -bottom-1 -left-1"></div>
+                      <div className="retro-photo-corners -bottom-1 -right-1"></div>
                       
                       {/* Main photo with retro border */}
-                      <div className="aspect-square bg-gray-200 border-4 border-white shadow-inner relative overflow-hidden">
+                      <div className="aspect-square bg-gray-200 retro-photo-frame">
                         <img 
                           src={story.photo} 
                           alt={`${story.name}, ${story.title}`}
-                          className="w-full h-full object-cover object-top filter sepia-[0.1] contrast-110 brightness-95"
+                          className="w-full h-full object-cover object-top retro-photo-filter"
                         />
                         {/* Vintage overlay effect */}
-                        <div className="absolute inset-0 bg-gradient-to-br from-amber-200/10 to-yellow-400/5 mix-blend-multiply"></div>
+                        <div className="retro-photo-overlay"></div>
                       </div>
                     </div>
                   </div>

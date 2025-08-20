@@ -43,21 +43,21 @@ const Programmes = () => {
             <div className="grid md:grid-cols-3 gap-8">
               <div className="text-center">
                 {/* Retro photo album style */}
-                <div className="p-3 bg-gradient-to-br from-amber-50 to-yellow-50 rounded-lg mb-4 transform hover:rotate-1 transition-transform duration-300">
+                <div className="retro-photo-album mb-4">
                   <div className="relative">
                     {/* Photo corners */}
-                    <div className="absolute -top-1 -left-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
-                    <div className="absolute -top-1 -right-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
-                    <div className="absolute -bottom-1 -left-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
-                    <div className="absolute -bottom-1 -right-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                    <div className="retro-photo-corners -top-1 -left-1"></div>
+                    <div className="retro-photo-corners -top-1 -right-1"></div>
+                    <div className="retro-photo-corners -bottom-1 -left-1"></div>
+                    <div className="retro-photo-corners -bottom-1 -right-1"></div>
                     
-                    <div className="border-4 border-white shadow-inner relative overflow-hidden rounded">
+                    <div className="retro-photo-frame rounded">
                       <img 
                         src={portrait1} 
                         alt="BRAVE participant radiating confidence and joy" 
-                        className="w-full h-72 object-cover filter sepia-[0.05] contrast-105 brightness-95"
+                        className="w-full h-72 object-cover retro-photo-filter"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-br from-amber-200/5 to-yellow-400/3 mix-blend-multiply"></div>
+                      <div className="retro-photo-overlay"></div>
                     </div>
                   </div>
                 </div>
@@ -69,21 +69,21 @@ const Programmes = () => {
               
               <div className="text-center">
                 {/* Retro photo album style */}
-                <div className="p-3 bg-gradient-to-br from-amber-50 to-yellow-50 rounded-lg mb-4 transform hover:-rotate-1 transition-transform duration-300">
+                <div className="retro-photo-album mb-4">
                   <div className="relative">
                     {/* Photo corners */}
-                    <div className="absolute -top-1 -left-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
-                    <div className="absolute -top-1 -right-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
-                    <div className="absolute -bottom-1 -left-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
-                    <div className="absolute -bottom-1 -right-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                    <div className="retro-photo-corners -top-1 -left-1"></div>
+                    <div className="retro-photo-corners -top-1 -right-1"></div>
+                    <div className="retro-photo-corners -bottom-1 -left-1"></div>
+                    <div className="retro-photo-corners -bottom-1 -right-1"></div>
                     
-                    <div className="border-4 border-white shadow-inner relative overflow-hidden rounded">
+                    <div className="retro-photo-frame rounded">
                       <img 
                         src={portrait2} 
                         alt="BRAVE participant engaged in learning discussion" 
-                        className="w-full h-72 object-cover filter sepia-[0.05] contrast-105 brightness-95"
+                        className="w-full h-72 object-cover retro-photo-filter"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-br from-amber-200/5 to-yellow-400/3 mix-blend-multiply"></div>
+                      <div className="retro-photo-overlay"></div>
                     </div>
                   </div>
                 </div>
@@ -95,21 +95,21 @@ const Programmes = () => {
               
               <div className="text-center">
                 {/* Retro photo album style */}
-                <div className="p-3 bg-gradient-to-br from-amber-50 to-yellow-50 rounded-lg mb-4 transform hover:rotate-2 transition-transform duration-300">
+                <div className="retro-photo-album mb-4" style={{ transform: 'rotate(0.5deg)' }}>
                   <div className="relative">
                     {/* Photo corners */}
-                    <div className="absolute -top-1 -left-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
-                    <div className="absolute -top-1 -right-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
-                    <div className="absolute -bottom-1 -left-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
-                    <div className="absolute -bottom-1 -right-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                    <div className="retro-photo-corners -top-1 -left-1"></div>
+                    <div className="retro-photo-corners -top-1 -right-1"></div>
+                    <div className="retro-photo-corners -bottom-1 -left-1"></div>
+                    <div className="retro-photo-corners -bottom-1 -right-1"></div>
                     
-                    <div className="border-4 border-white shadow-inner relative overflow-hidden rounded">
+                    <div className="retro-photo-frame rounded">
                       <img 
                         src={portrait7} 
                         alt="BRAVE participants supporting each other" 
-                        className="w-full h-72 object-cover filter sepia-[0.05] contrast-105 brightness-95"
+                        className="w-full h-72 object-cover retro-photo-filter"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-br from-amber-200/5 to-yellow-400/3 mix-blend-multiply"></div>
+                      <div className="retro-photo-overlay"></div>
                     </div>
                   </div>
                 </div>

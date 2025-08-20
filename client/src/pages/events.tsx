@@ -67,20 +67,20 @@ const Events = () => {
             <div className="grid md:grid-cols-3 gap-8 mb-8">
               <div className="rounded-lg overflow-hidden shadow-lg">
                 {/* Retro photo album style */}
-                <div className="p-3 bg-gradient-to-br from-amber-50 to-yellow-50">
+                <div className="retro-photo-album">
                   <div className="relative">
-                    <div className="absolute -top-1 -left-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
-                    <div className="absolute -top-1 -right-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
-                    <div className="absolute -bottom-1 -left-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
-                    <div className="absolute -bottom-1 -right-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                    <div className="retro-photo-corners -top-1 -left-1"></div>
+                    <div className="retro-photo-corners -top-1 -right-1"></div>
+                    <div className="retro-photo-corners -bottom-1 -left-1"></div>
+                    <div className="retro-photo-corners -bottom-1 -right-1"></div>
                     
-                    <div className="border-4 border-white shadow-inner relative overflow-hidden">
+                    <div className="retro-photo-frame">
                       <img 
                         src={danceClub1} 
                         alt="BRAVE Dance Club - Group Performance" 
-                        className="w-full h-64 object-cover filter sepia-[0.05] contrast-105 brightness-95"
+                        className="w-full h-64 object-cover retro-photo-filter"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-br from-amber-200/5 to-yellow-400/3 mix-blend-multiply"></div>
+                      <div className="retro-photo-overlay"></div>
                     </div>
                   </div>
                 </div>
@@ -94,20 +94,20 @@ const Events = () => {
               
               <div className="rounded-lg overflow-hidden shadow-lg">
                 {/* Retro photo album style */}
-                <div className="p-3 bg-gradient-to-br from-amber-50 to-yellow-50">
+                <div className="retro-photo-album">
                   <div className="relative">
-                    <div className="absolute -top-1 -left-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
-                    <div className="absolute -top-1 -right-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
-                    <div className="absolute -bottom-1 -left-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
-                    <div className="absolute -bottom-1 -right-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                    <div className="retro-photo-corners -top-1 -left-1"></div>
+                    <div className="retro-photo-corners -top-1 -right-1"></div>
+                    <div className="retro-photo-corners -bottom-1 -left-1"></div>
+                    <div className="retro-photo-corners -bottom-1 -right-1"></div>
                     
-                    <div className="border-4 border-white shadow-inner relative overflow-hidden">
+                    <div className="retro-photo-frame">
                       <img 
                         src={danceClub2} 
                         alt="BRAVE Dance Club - Floor Work" 
-                        className="w-full h-64 object-cover filter sepia-[0.05] contrast-105 brightness-95"
+                        className="w-full h-64 object-cover retro-photo-filter"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-br from-amber-200/5 to-yellow-400/3 mix-blend-multiply"></div>
+                      <div className="retro-photo-overlay"></div>
                     </div>
                   </div>
                 </div>
@@ -121,20 +121,20 @@ const Events = () => {
               
               <div className="rounded-lg overflow-hidden shadow-lg">
                 {/* Retro photo album style */}
-                <div className="p-3 bg-gradient-to-br from-amber-50 to-yellow-50">
+                <div className="retro-photo-album" style={{ transform: 'rotate(-0.5deg)' }}>
                   <div className="relative">
-                    <div className="absolute -top-1 -left-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
-                    <div className="absolute -top-1 -right-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
-                    <div className="absolute -bottom-1 -left-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
-                    <div className="absolute -bottom-1 -right-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                    <div className="retro-photo-corners -top-1 -left-1"></div>
+                    <div className="retro-photo-corners -top-1 -right-1"></div>
+                    <div className="retro-photo-corners -bottom-1 -left-1"></div>
+                    <div className="retro-photo-corners -bottom-1 -right-1"></div>
                     
-                    <div className="border-4 border-white shadow-inner relative overflow-hidden">
+                    <div className="retro-photo-frame">
                       <img 
                         src={danceClub3} 
                         alt="BRAVE Dance Club - Solo Performance" 
-                        className="w-full h-64 object-cover filter sepia-[0.05] contrast-105 brightness-95"
+                        className="w-full h-64 object-cover retro-photo-filter"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-br from-amber-200/5 to-yellow-400/3 mix-blend-multiply"></div>
+                      <div className="retro-photo-overlay"></div>
                     </div>
                   </div>
                 </div>
