@@ -42,22 +42,25 @@ const Programmes = () => {
             
             <div className="grid md:grid-cols-3 gap-8">
               <div className="text-center">
-                {/* Retro photo album style */}
-                <div className="retro-photo-album mb-4">
+                {/* Authentic vintage photo album style */}
+                <div className="retro-photo-album mb-6">
                   <div className="relative">
-                    {/* Photo corners */}
-                    <div className="retro-photo-corners -top-1 -left-1"></div>
-                    <div className="retro-photo-corners -top-1 -right-1"></div>
-                    <div className="retro-photo-corners -bottom-1 -left-1"></div>
-                    <div className="retro-photo-corners -bottom-1 -right-1"></div>
+                    {/* Vintage photo corners (tape style) */}
+                    <div className="retro-photo-corners -top-2 -left-2"></div>
+                    <div className="retro-photo-corners -top-2 -right-2"></div>
+                    <div className="retro-photo-corners -bottom-2 -left-2"></div>
+                    <div className="retro-photo-corners -bottom-2 -right-2"></div>
                     
-                    <div className="retro-photo-frame rounded">
+                    <div className="retro-photo-frame">
                       <img 
                         src={portrait1} 
                         alt="BRAVE participant radiating confidence and joy" 
                         className="w-full h-72 object-cover retro-photo-filter"
                       />
                       <div className="retro-photo-overlay"></div>
+                      <div className="photo-caption">
+                        "Building confidence, one smile at a time" - 2024
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -68,22 +71,25 @@ const Programmes = () => {
               </div>
               
               <div className="text-center">
-                {/* Retro photo album style */}
-                <div className="retro-photo-album mb-4">
+                {/* Authentic vintage photo album style */}
+                <div className="retro-photo-album mb-6">
                   <div className="relative">
-                    {/* Photo corners */}
-                    <div className="retro-photo-corners -top-1 -left-1"></div>
-                    <div className="retro-photo-corners -top-1 -right-1"></div>
-                    <div className="retro-photo-corners -bottom-1 -left-1"></div>
-                    <div className="retro-photo-corners -bottom-1 -right-1"></div>
+                    {/* Vintage photo corners (tape style) */}
+                    <div className="retro-photo-corners -top-2 -left-2"></div>
+                    <div className="retro-photo-corners -top-2 -right-2"></div>
+                    <div className="retro-photo-corners -bottom-2 -left-2"></div>
+                    <div className="retro-photo-corners -bottom-2 -right-2"></div>
                     
-                    <div className="retro-photo-frame rounded">
+                    <div className="retro-photo-frame">
                       <img 
                         src={portrait2} 
                         alt="BRAVE participant engaged in learning discussion" 
                         className="w-full h-72 object-cover retro-photo-filter"
                       />
                       <div className="retro-photo-overlay"></div>
+                      <div className="photo-caption">
+                        "Learning together in our safe space" - Manenberg 2024
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -94,22 +100,25 @@ const Programmes = () => {
               </div>
               
               <div className="text-center">
-                {/* Retro photo album style */}
-                <div className="retro-photo-album mb-4" style={{ transform: 'rotate(0.5deg)' }}>
+                {/* Authentic vintage photo album style */}
+                <div className="retro-photo-album mb-6" style={{ transform: 'rotate(0.5deg)' }}>
                   <div className="relative">
-                    {/* Photo corners */}
-                    <div className="retro-photo-corners -top-1 -left-1"></div>
-                    <div className="retro-photo-corners -top-1 -right-1"></div>
-                    <div className="retro-photo-corners -bottom-1 -left-1"></div>
-                    <div className="retro-photo-corners -bottom-1 -right-1"></div>
+                    {/* Vintage photo corners (tape style) */}
+                    <div className="retro-photo-corners -top-2 -left-2"></div>
+                    <div className="retro-photo-corners -top-2 -right-2"></div>
+                    <div className="retro-photo-corners -bottom-2 -left-2"></div>
+                    <div className="retro-photo-corners -bottom-2 -right-2"></div>
                     
-                    <div className="retro-photo-frame rounded">
+                    <div className="retro-photo-frame">
                       <img 
                         src={portrait7} 
                         alt="BRAVE participants supporting each other" 
                         className="w-full h-72 object-cover retro-photo-filter"
                       />
                       <div className="retro-photo-overlay"></div>
+                      <div className="photo-caption">
+                        "Sisterhood & support every step" - Cape Town 2024
+                      </div>
                     </div>
                   </div>
                 </div>

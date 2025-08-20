@@ -66,13 +66,13 @@ const Events = () => {
             <h3 className="text-2xl font-bold mb-8 text-center font-montserrat text-brave-gray">Dance Club</h3>
             <div className="grid md:grid-cols-3 gap-8 mb-8">
               <div className="rounded-lg overflow-hidden shadow-lg">
-                {/* Retro photo album style */}
+                {/* Authentic vintage photo album style */}
                 <div className="retro-photo-album">
                   <div className="relative">
-                    <div className="retro-photo-corners -top-1 -left-1"></div>
-                    <div className="retro-photo-corners -top-1 -right-1"></div>
-                    <div className="retro-photo-corners -bottom-1 -left-1"></div>
-                    <div className="retro-photo-corners -bottom-1 -right-1"></div>
+                    <div className="retro-photo-corners -top-2 -left-2"></div>
+                    <div className="retro-photo-corners -top-2 -right-2"></div>
+                    <div className="retro-photo-corners -bottom-2 -left-2"></div>
+                    <div className="retro-photo-corners -bottom-2 -right-2"></div>
                     
                     <div className="retro-photo-frame">
                       <img 
@@ -81,6 +81,9 @@ const Events = () => {
                         className="w-full h-64 object-cover retro-photo-filter"
                       />
                       <div className="retro-photo-overlay"></div>
+                      <div className="photo-caption">
+                        "Dancing our hearts out" - Studio session 2024
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -93,13 +96,13 @@ const Events = () => {
               </div>
               
               <div className="rounded-lg overflow-hidden shadow-lg">
-                {/* Retro photo album style */}
+                {/* Authentic vintage photo album style */}
                 <div className="retro-photo-album">
                   <div className="relative">
-                    <div className="retro-photo-corners -top-1 -left-1"></div>
-                    <div className="retro-photo-corners -top-1 -right-1"></div>
-                    <div className="retro-photo-corners -bottom-1 -left-1"></div>
-                    <div className="retro-photo-corners -bottom-1 -right-1"></div>
+                    <div className="retro-photo-corners -top-2 -left-2"></div>
+                    <div className="retro-photo-corners -top-2 -right-2"></div>
+                    <div className="retro-photo-corners -bottom-2 -left-2"></div>
+                    <div className="retro-photo-corners -bottom-2 -right-2"></div>
                     
                     <div className="retro-photo-frame">
                       <img 
@@ -108,6 +111,9 @@ const Events = () => {
                         className="w-full h-64 object-cover retro-photo-filter"
                       />
                       <div className="retro-photo-overlay"></div>
+                      <div className="photo-caption">
+                        "Creative movement & expression" - Workshop 2024
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -120,13 +126,13 @@ const Events = () => {
               </div>
               
               <div className="rounded-lg overflow-hidden shadow-lg">
-                {/* Retro photo album style */}
+                {/* Authentic vintage photo album style */}
                 <div className="retro-photo-album" style={{ transform: 'rotate(-0.5deg)' }}>
                   <div className="relative">
-                    <div className="retro-photo-corners -top-1 -left-1"></div>
-                    <div className="retro-photo-corners -top-1 -right-1"></div>
-                    <div className="retro-photo-corners -bottom-1 -left-1"></div>
-                    <div className="retro-photo-corners -bottom-1 -right-1"></div>
+                    <div className="retro-photo-corners -top-2 -left-2"></div>
+                    <div className="retro-photo-corners -top-2 -right-2"></div>
+                    <div className="retro-photo-corners -bottom-2 -left-2"></div>
+                    <div className="retro-photo-corners -bottom-2 -right-2"></div>
                     
                     <div className="retro-photo-frame">
                       <img 
@@ -135,6 +141,9 @@ const Events = () => {
                         className="w-full h-64 object-cover retro-photo-filter"
                       />
                       <div className="retro-photo-overlay"></div>
+                      <div className="photo-caption">
+                        "Finding my voice through dance" - Performance day 2024
+                      </div>
                     </div>
                   </div>
                 </div>
