@@ -94,13 +94,13 @@ const PhotoAlbumTimeline = () => {
       if (isForward) {
         // When moving forward, create timeline effect
         // Move current photo down to timeline position
-        const timelinePosition = viewedPages.length * 120; // Stack previous photos
+        const timelinePosition = viewedPages.length * 150; // Stack previous photos with more spacing
         
         tl.to(currentPageEl, {
-          y: timelinePosition + 100,
-          scale: 0.6,
-          opacity: 0.8,
-          duration: 0.4,
+          y: timelinePosition + 120,
+          scale: 0.7,
+          opacity: 0.9,
+          duration: 0.5,
           ease: "power2.out",
           zIndex: viewedPages.length
         })
@@ -190,19 +190,22 @@ const PhotoAlbumTimeline = () => {
   }, []);
 
   return (
-    <div className="py-16 bg-brave-light-gray">
+    <div className="py-16 bg-brave-light-gray overflow-hidden">
       <div className="container mx-auto px-4">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-6xl mx-auto" style={{ minHeight: `${Math.max(800, viewedPages.length * 150 + 600)}px` }}>
           <h2 className="text-3xl md:text-4xl font-bold mb-16 text-center font-montserrat text-brave-gray">
             Our BRAVE Journey
           </h2>
           
           {/* Photo Album Container with Timeline */}
-          <div className="relative flex justify-center">
+          <div className="relative flex justify-center overflow-visible">
             <div 
               ref={albumRef}
-              className="relative w-full max-w-4xl min-h-[800px] perspective-1000"
-              style={{ perspective: '1000px' }}
+              className="relative w-full max-w-4xl perspective-1000"
+              style={{ 
+                perspective: '1000px',
+                minHeight: `${Math.max(600, viewedPages.length * 150 + 400)}px`
+              }}
             >
               {/* Album Cover/Background */}
               <div className="absolute inset-0 bg-gradient-to-br from-amber-100 to-amber-200 rounded-lg shadow-2xl transform rotate-1">
@@ -214,13 +217,13 @@ const PhotoAlbumTimeline = () => {
               </div>
 
               {/* Timeline Track - Visual indicator of progression */}
-              <div className="absolute right-8 top-8 w-1 bg-gradient-to-b from-brave-teal to-gray-300 rounded-full opacity-30" 
-                   style={{ height: `${Math.max(600, viewedPages.length * 120 + 200)}px` }}>
+              <div className="absolute right-4 top-8 w-1 bg-gradient-to-b from-brave-teal to-gray-300 rounded-full opacity-40" 
+                   style={{ height: `${Math.max(600, viewedPages.length * 150 + 200)}px` }}>
                 {viewedPages.map((pageIndex, i) => (
                   <div 
                     key={pageIndex}
-                    className="absolute w-4 h-4 bg-brave-teal rounded-full transform -translate-x-1.5 border-2 border-white shadow-md"
-                    style={{ top: `${i * 120 + 50}px` }}
+                    className="absolute w-3 h-3 bg-brave-teal rounded-full transform -translate-x-1 border-2 border-white shadow-sm"
+                    style={{ top: `${i * 150 + 60}px` }}
                   />
                 ))}
               </div>
@@ -237,35 +240,35 @@ const PhotoAlbumTimeline = () => {
                   }}
                 >
                   {/* Page content */}
-                  <div className="h-full p-8 flex flex-col">
+                  <div className="h-full p-6 flex flex-col">
                     {/* Vintage photo with album styling */}
-                    <div className="flex-1 flex items-center justify-center mb-6">
-                      <div className="relative max-w-md w-full">
+                    <div className="flex-1 flex items-center justify-center mb-4">
+                      <div className="relative max-w-sm w-full">
                         {/* Photo corners */}
-                        <div className="retro-photo-corners -top-2 -left-2"></div>
-                        <div className="retro-photo-corners -top-2 -right-2"></div>
-                        <div className="retro-photo-corners -bottom-2 -left-2"></div>
-                        <div className="retro-photo-corners -bottom-2 -right-2"></div>
+                        <div className="retro-photo-corners -top-1 -left-1"></div>
+                        <div className="retro-photo-corners -top-1 -right-1"></div>
+                        <div className="retro-photo-corners -bottom-1 -left-1"></div>
+                        <div className="retro-photo-corners -bottom-1 -right-1"></div>
                         
                         <div className="retro-photo-frame">
                           <img 
                             src={entry.image}
                             alt={entry.alt}
-                            className="w-full h-64 object-cover retro-photo-filter"
+                            className="w-full h-48 object-cover retro-photo-filter"
                           />
                           <div className="retro-photo-overlay"></div>
                         </div>
                         
                         {/* Year badge positioned like a photo caption */}
-                        <div className="absolute -bottom-4 right-4 bg-brave-teal text-white px-4 py-2 rounded-full text-xl font-bold font-montserrat shadow-lg transform rotate-3">
+                        <div className="absolute -bottom-3 right-2 bg-brave-teal text-white px-3 py-1 rounded-full text-lg font-bold font-montserrat shadow-lg transform rotate-2">
                           {entry.year}
                         </div>
                       </div>
                     </div>
                     
                     {/* Story text styled like handwritten album notes */}
-                    <div className="bg-white bg-opacity-70 p-6 rounded-lg shadow-inner border border-gray-200">
-                      <p className="text-lg leading-relaxed text-gray-700 font-serif">
+                    <div className="bg-white bg-opacity-95 p-4 rounded-lg shadow-lg border border-gray-300 backdrop-blur-sm relative z-10">
+                      <p className="text-sm leading-relaxed text-gray-800 font-sans font-medium">
                         {entry.description}
                       </p>
                     </div>
@@ -278,7 +281,7 @@ const PhotoAlbumTimeline = () => {
             <button
               onClick={prevPage}
               disabled={currentPage === 0 || isFlipping}
-              className="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white bg-opacity-90 hover:bg-opacity-100 disabled:opacity-50 disabled:cursor-not-allowed rounded-full p-3 shadow-lg transition-all duration-200"
+              className="absolute left-4 top-80 transform -translate-y-1/2 bg-white bg-opacity-90 hover:bg-opacity-100 disabled:opacity-50 disabled:cursor-not-allowed rounded-full p-3 shadow-lg transition-all duration-200 z-20"
             >
               <ChevronLeft className="h-6 w-6 text-brave-gray" />
             </button>
@@ -286,7 +289,7 @@ const PhotoAlbumTimeline = () => {
             <button
               onClick={nextPage}
               disabled={currentPage === timelineEntries.length - 1 || isFlipping}
-              className="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white bg-opacity-90 hover:bg-opacity-100 disabled:opacity-50 disabled:cursor-not-allowed rounded-full p-3 shadow-lg transition-all duration-200"
+              className="absolute right-12 top-80 transform -translate-y-1/2 bg-white bg-opacity-90 hover:bg-opacity-100 disabled:opacity-50 disabled:cursor-not-allowed rounded-full p-3 shadow-lg transition-all duration-200 z-20"
             >
               <ChevronRight className="h-6 w-6 text-brave-gray" />
             </button>
