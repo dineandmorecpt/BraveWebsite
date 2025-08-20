@@ -89,7 +89,7 @@ const HeroSection = () => {
               BRAVE Rock Girl empowers young women to lead, advocate, and create positive change in their communities
             </p>
             <div ref={buttonsRef} className="flex flex-wrap justify-center gap-4">
-              <Link href="#who-we-serve">
+              <Link href="/programmes">
                 <Button 
                   className="bg-brave-teal hover:bg-brave-teal-dark text-white font-bold py-3 px-8 rounded transition-all"
                 >
