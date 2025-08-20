@@ -1,12 +1,17 @@
 import { Button } from "@/components/ui/button";
 import { Play, X } from "lucide-react";
 import { Link } from "wouter";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
+import { gsap } from "gsap";
 import homeBgImage from "@assets/home-hero-bg.jpg";
 
 const HeroSection = () => {
   const [isVideoModalOpen, setIsVideoModalOpen] = useState(false);
   const [imageLoaded, setImageLoaded] = useState(false);
+  const heroRef = useRef<HTMLDivElement>(null);
+  const titleRef = useRef<HTMLHeadingElement>(null);
+  const subtitleRef = useRef<HTMLParagraphElement>(null);
+  const buttonsRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const img = new Image();
@@ -14,8 +19,51 @@ const HeroSection = () => {
     img.src = homeBgImage;
   }, []);
 
+  useEffect(() => {
+    if (imageLoaded && heroRef.current) {
+      // GSAP animation timeline for hero section
+      const tl = gsap.timeline();
+      
+      // Animate title with stagger effect
+      if (titleRef.current) {
+        gsap.set(titleRef.current, { opacity: 0, y: 50 });
+        tl.to(titleRef.current, {
+          opacity: 1,
+          y: 0,
+          duration: 1,
+          ease: "power2.out",
+        }, 0.3);
+      }
+
+      // Animate subtitle
+      if (subtitleRef.current) {
+        gsap.set(subtitleRef.current, { opacity: 0, y: 30 });
+        tl.to(subtitleRef.current, {
+          opacity: 1,
+          y: 0,
+          duration: 0.8,
+          ease: "power2.out",
+        }, 0.6);
+      }
+
+      // Animate buttons with slight stagger
+      if (buttonsRef.current) {
+        const buttons = buttonsRef.current.children;
+        gsap.set(buttons, { opacity: 0, y: 30, scale: 0.9 });
+        tl.to(buttons, {
+          opacity: 1,
+          y: 0,
+          scale: 1,
+          duration: 0.6,
+          ease: "back.out(1.7)",
+          stagger: 0.1,
+        }, 0.9);
+      }
+    }
+  }, [imageLoaded]);
+
   return (
-    <div className="relative bg-brave-light-gray">
+    <div ref={heroRef} className="relative bg-brave-light-gray">
       {/* Hero background image showing BRAVE participants in authentic group discussion */}
       <div 
         className={`h-[60vh] md:h-[70vh] bg-cover bg-center transition-all duration-500 ${
@@ -28,13 +76,19 @@ const HeroSection = () => {
       >
         <div className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
           <div className="container mx-auto px-4 text-center">
-            <h1 className="text-4xl md:text-6xl font-bold text-white font-montserrat mb-6">
+            <h1 
+              ref={titleRef}
+              className="text-4xl md:text-6xl font-bold text-white font-montserrat mb-6"
+            >
               Empowering Girls Through Education
             </h1>
-            <p className="text-xl md:text-2xl text-white mb-8 max-w-3xl mx-auto">
+            <p 
+              ref={subtitleRef}
+              className="text-xl md:text-2xl text-white mb-8 max-w-3xl mx-auto"
+            >
               BRAVE Rock Girl empowers young women to lead, advocate, and create positive change in their communities
             </p>
-            <div className="flex flex-wrap justify-center gap-4">
+            <div ref={buttonsRef} className="flex flex-wrap justify-center gap-4">
               <Link href="#who-we-serve">
                 <Button 
                   className="bg-brave-teal hover:bg-brave-teal-dark text-white font-bold py-3 px-8 rounded transition-all"

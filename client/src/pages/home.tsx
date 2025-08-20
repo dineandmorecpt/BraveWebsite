@@ -5,7 +5,7 @@ import ProgramsHighlightSection from "@/components/home/programs-highlight-secti
 import AccomplishmentsSection from "@/components/home/accomplishments-section";
 import TestimonialsSection from "@/components/home/testimonials-section";
 import ImagePreloader from "@/components/ui/image-preloader";
-import DeferredRender from "@/components/ui/deferred-render";
+import GSAPSection from "@/components/ui/gsap-section";
 import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
 import { Helmet } from 'react-helmet';
 
@@ -31,22 +31,24 @@ const Home = () => {
         <meta property="og:url" content="https://brave-foundation.org" />
       </Helmet>
       <ImagePreloader images={imagesToPreload} />
-      <PageTransitionWrapper>
+      <div>
         <HeroSection />
-        <WhoWeServeSection />
-        <DeferredRender delay={200}>
+        <GSAPSection animationType="fadeUp" stagger={0.2}>
+          <WhoWeServeSection />
+        </GSAPSection>
+        <GSAPSection animationType="slideLeft" delay={0.2}>
           <WhyGirlsSection />
-        </DeferredRender>
-        <DeferredRender delay={300}>
+        </GSAPSection>
+        <GSAPSection animationType="scale" delay={0.1} stagger={0.15}>
           <ProgramsHighlightSection />
-        </DeferredRender>
-        <DeferredRender delay={400}>
+        </GSAPSection>
+        <GSAPSection animationType="fadeUp" stagger={0.1}>
           <AccomplishmentsSection />
-        </DeferredRender>
-        <DeferredRender delay={500}>
+        </GSAPSection>
+        <GSAPSection animationType="slideRight" delay={0.3}>
           <TestimonialsSection />
-        </DeferredRender>
-      </PageTransitionWrapper>
+        </GSAPSection>
+      </div>
     </>
   );
 };

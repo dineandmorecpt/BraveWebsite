@@ -1,81 +1,86 @@
-import { useEffect, useRef, useState } from "react";
-import { useLocation } from "wouter";
+import { ReactNode, useEffect, useRef, useState } from "react";
+import { gsap } from 'gsap';
 
 interface PageTransitionWrapperProps {
-  children: React.ReactNode;
-  className?: string;
+  children: ReactNode;
+  location: string;
 }
 
-const PageTransitionWrapper = ({ children, className = "" }: PageTransitionWrapperProps) => {
-  const [location] = useLocation();
-  const [mousePos, setMousePos] = useState({ x: 50, y: 50 });
+const PageTransitionWrapper = ({ children, location }: PageTransitionWrapperProps) => {
+  const [displayLocation, setDisplayLocation] = useState(location);
   const containerRef = useRef<HTMLDivElement>(null);
-  const [isLoaded, setIsLoaded] = useState(false);
+  const timelineRef = useRef<gsap.core.Timeline>();
 
   useEffect(() => {
-    setIsLoaded(true);
-    
-    const handleMouseMove = (e: MouseEvent) => {
-      if (containerRef.current) {
-        const rect = containerRef.current.getBoundingClientRect();
-        const x = ((e.clientX - rect.left) / rect.width) * 100;
-        const y = ((e.clientY - rect.top) / rect.height) * 100;
-        setMousePos({ x, y });
-      }
-    };
+    if (location !== displayLocation && containerRef.current) {
+      // Create smooth exit animation
+      timelineRef.current = gsap.timeline({
+        onComplete: () => {
+          setDisplayLocation(location);
+          // Smooth enter animation
+          gsap.fromTo(
+            containerRef.current,
+            {
+              opacity: 0,
+              y: 30,
+              scale: 0.98,
+            },
+            {
+              opacity: 1,
+              y: 0,
+              scale: 1,
+              duration: 0.6,
+              ease: 'power2.out',
+            }
+          );
+        }
+      });
 
-    const container = containerRef.current;
-    if (container) {
-      container.addEventListener('mousemove', handleMouseMove);
+      timelineRef.current.to(containerRef.current, {
+        opacity: 0,
+        y: -20,
+        scale: 1.02,
+        duration: 0.3,
+        ease: 'power2.in',
+      });
     }
+  }, [location, displayLocation]);
 
+  useEffect(() => {
+    // Initial page load animation
+    if (containerRef.current) {
+      gsap.fromTo(
+        containerRef.current,
+        {
+          opacity: 0,
+          y: 20,
+        },
+        {
+          opacity: 1,
+          y: 0,
+          duration: 0.8,
+          ease: 'power2.out',
+        }
+      );
+    }
+  }, [displayLocation]);
+
+  useEffect(() => {
     return () => {
-      if (container) {
-        container.removeEventListener('mousemove', handleMouseMove);
+      // Cleanup timeline on unmount
+      if (timelineRef.current) {
+        timelineRef.current.kill();
       }
     };
-  }, [location]);
+  }, []);
 
   return (
-    <div
+    <div 
       ref={containerRef}
-      className={`relative cursor-brush ${className}`}
-      style={{
-        background: `radial-gradient(circle at ${mousePos.x}% ${mousePos.y}%, 
-          rgba(46, 164, 138, 0.05) 0%, 
-          transparent 50%)`
-      }}
+      key={displayLocation}
+      className="w-full h-full"
     >
-      {/* Floating splatter elements */}
-      <div className="absolute inset-0 pointer-events-none overflow-hidden">
-        {[...Array(12)].map((_, i) => (
-          <div
-            key={i}
-            className={`absolute animate-splatter-float`}
-            style={{
-              left: `${10 + (i * 8)}%`,
-              top: `${15 + (i % 4) * 20}%`,
-              animationDelay: `${i * 0.7}s`,
-              animationDuration: `${6 + (i % 3) * 2}s`,
-            }}
-          >
-            <div 
-              className={`w-3 h-3 bg-brave-teal rounded-full opacity-10 ${
-                i % 3 === 0 ? 'rotate-45' : i % 3 === 1 ? 'rotate-90' : ''
-              }`}
-            />
-          </div>
-        ))}
-      </div>
-
-      {/* Main content with reveal animation */}
-      <div 
-        className={`relative z-10 transition-all duration-700 ease-out ${
-          isLoaded ? 'brush-reveal-enter' : 'opacity-0'
-        }`}
-      >
-        {children}
-      </div>
+      {children}
     </div>
   );
 };
