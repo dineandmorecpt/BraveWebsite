@@ -1,4 +1,4 @@
-import aboutBgImage from "@assets/about-hero-bg.jpg";
+import aboutBgImage from "@assets/home-hero-bg.jpg";
 
 const AboutHeroSection = () => {
   return (

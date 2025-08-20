@@ -3,7 +3,7 @@ import { Play, X } from "lucide-react";
 import { Link } from "wouter";
 import { useState, useEffect, useRef } from "react";
 import { gsap } from "gsap";
-import homeBgImage from "@assets/home-hero-bg.jpg";
+import homeBgImage from "@assets/about-hero-bg.jpg";
 
 const HeroSection = () => {
   const [isVideoModalOpen, setIsVideoModalOpen] = useState(false);

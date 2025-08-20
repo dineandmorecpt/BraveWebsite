@@ -4,10 +4,10 @@ import BraveTodaySection from "@/components/about/brave-today-section";
 import ValuesMandateSection from "@/components/about/values-mandate-section";
 import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
 import { Helmet } from 'react-helmet';
-import groupPortrait from "@assets/group-portrait.jpg";
-import portrait4 from "@assets/portrait-4.jpg";
-import portrait6 from "@assets/portrait-6.jpg";
-import portraitFeatured from "@assets/portrait-featured.jpg";
+import groupPortrait from "@assets/portrait-1.jpg";
+import portrait4 from "@assets/portrait-2.jpg";
+import portrait6 from "@assets/portrait-7.jpg";
+import portraitFeatured from "@assets/group-portrait.jpg";
 
 const About = () => {
   return (

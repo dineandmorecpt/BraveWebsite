@@ -4,9 +4,9 @@ import CurrentProgrammesSection from "@/components/programmes/current-programmes
 import InstagramFeedSection from "@/components/programmes/instagram-feed-section";
 import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
 import { Helmet } from 'react-helmet';
-import portrait1 from "@assets/portrait-1.jpg";
-import portrait2 from "@assets/portrait-2.jpg";
-import portrait7 from "@assets/portrait-7.jpg";
+import portrait1 from "@assets/portrait-4.jpg";
+import portrait2 from "@assets/portrait-6.jpg";
+import portrait7 from "@assets/portrait-featured.jpg";
 
 const Programmes = () => {
   return (
