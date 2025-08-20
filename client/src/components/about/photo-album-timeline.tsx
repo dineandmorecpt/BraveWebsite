@@ -12,8 +12,10 @@ interface TimelineEntry {
 const PhotoAlbumTimeline = () => {
   const [currentPage, setCurrentPage] = useState(0);
   const [isFlipping, setIsFlipping] = useState(false);
+  const [viewedPages, setViewedPages] = useState<number[]>([0]); // Track which pages have been viewed
   const albumRef = useRef<HTMLDivElement>(null);
   const pageRefs = useRef<(HTMLDivElement | null)[]>([]);
+  const timelineRef = useRef<HTMLDivElement>(null);
 
   const timelineEntries: TimelineEntry[] = [
     {
@@ -78,34 +80,89 @@ const PhotoAlbumTimeline = () => {
         onComplete: () => {
           setCurrentPage(pageIndex);
           setIsFlipping(false);
+          
+          // Add to viewed pages if moving forward to a new page
+          if (pageIndex > currentPage && !viewedPages.includes(pageIndex)) {
+            setViewedPages(prev => [...prev, pageIndex]);
+          }
         }
       });
 
       // Determine flip direction
       const isForward = pageIndex > currentPage;
       
-      // Flip current page out
-      tl.to(currentPageEl, {
-        rotationY: isForward ? -90 : 90,
-        duration: 0.3,
-        ease: "power2.in",
-        transformOrigin: isForward ? "right center" : "left center"
-      })
-      // Set up next page and flip it in
-      .set(nextPageEl, {
-        rotationY: isForward ? 90 : -90,
-        zIndex: 10
-      })
-      .to(nextPageEl, {
-        rotationY: 0,
-        duration: 0.3,
-        ease: "power2.out",
-        transformOrigin: isForward ? "left center" : "right center"
-      })
-      .set(currentPageEl, {
-        zIndex: 1,
-        rotationY: 0
-      });
+      if (isForward) {
+        // When moving forward, create timeline effect
+        // Move current photo down to timeline position
+        const timelinePosition = viewedPages.length * 120; // Stack previous photos
+        
+        tl.to(currentPageEl, {
+          y: timelinePosition + 100,
+          scale: 0.6,
+          opacity: 0.8,
+          duration: 0.4,
+          ease: "power2.out",
+          zIndex: viewedPages.length
+        })
+        // Bring in next page from top
+        .set(nextPageEl, {
+          y: -100,
+          scale: 1,
+          opacity: 0,
+          zIndex: 10
+        })
+        .to(nextPageEl, {
+          y: 0,
+          opacity: 1,
+          duration: 0.4,
+          ease: "power2.out"
+        }, "-=0.2");
+      } else {
+        // When moving backward, reverse the timeline effect
+        // Hide previous timeline photos
+        viewedPages.forEach((viewedIndex, i) => {
+          if (viewedIndex > pageIndex) {
+            const pageEl = pageRefs.current[viewedIndex];
+            if (pageEl) {
+              tl.to(pageEl, {
+                y: 0,
+                scale: 1,
+                opacity: 0,
+                duration: 0.3,
+                ease: "power2.in"
+              }, 0);
+            }
+          }
+        });
+        
+        // Flip to previous page
+        tl.to(currentPageEl, {
+          rotationY: 90,
+          duration: 0.3,
+          ease: "power2.in",
+          transformOrigin: "left center"
+        })
+        .set(nextPageEl, {
+          rotationY: -90,
+          zIndex: 10,
+          y: 0,
+          scale: 1,
+          opacity: 1
+        })
+        .to(nextPageEl, {
+          rotationY: 0,
+          duration: 0.3,
+          ease: "power2.out",
+          transformOrigin: "right center"
+        })
+        .set(currentPageEl, {
+          zIndex: 1,
+          rotationY: 0
+        });
+        
+        // Update viewed pages when going backward
+        setViewedPages(prev => prev.filter(p => p <= pageIndex));
+      }
     }
   };
 
@@ -125,9 +182,9 @@ const PhotoAlbumTimeline = () => {
     // Initialize all pages except the first one
     pageRefs.current.forEach((page, index) => {
       if (page && index !== 0) {
-        gsap.set(page, { rotationY: 90, zIndex: 1 });
+        gsap.set(page, { rotationY: 90, zIndex: 1, y: 0, scale: 1, opacity: 1 });
       } else if (page && index === 0) {
-        gsap.set(page, { rotationY: 0, zIndex: 10 });
+        gsap.set(page, { rotationY: 0, zIndex: 10, y: 0, scale: 1, opacity: 1 });
       }
     });
   }, []);
@@ -140,11 +197,11 @@ const PhotoAlbumTimeline = () => {
             Our BRAVE Journey
           </h2>
           
-          {/* Photo Album Container */}
+          {/* Photo Album Container with Timeline */}
           <div className="relative flex justify-center">
             <div 
               ref={albumRef}
-              className="relative w-full max-w-4xl h-[600px] perspective-1000"
+              className="relative w-full max-w-4xl min-h-[800px] perspective-1000"
               style={{ perspective: '1000px' }}
             >
               {/* Album Cover/Background */}
@@ -156,12 +213,24 @@ const PhotoAlbumTimeline = () => {
                 </div>
               </div>
 
+              {/* Timeline Track - Visual indicator of progression */}
+              <div className="absolute right-8 top-8 w-1 bg-gradient-to-b from-brave-teal to-gray-300 rounded-full opacity-30" 
+                   style={{ height: `${Math.max(600, viewedPages.length * 120 + 200)}px` }}>
+                {viewedPages.map((pageIndex, i) => (
+                  <div 
+                    key={pageIndex}
+                    className="absolute w-4 h-4 bg-brave-teal rounded-full transform -translate-x-1.5 border-2 border-white shadow-md"
+                    style={{ top: `${i * 120 + 50}px` }}
+                  />
+                ))}
+              </div>
+
               {/* Photo Album Pages */}
               {timelineEntries.map((entry, index) => (
                 <div
                   key={entry.year}
                   ref={el => pageRefs.current[index] = el}
-                  className="absolute inset-8 bg-cream rounded shadow-lg border border-gray-200"
+                  className="absolute inset-8 bg-cream rounded shadow-lg border border-gray-200 overflow-hidden"
                   style={{
                     transformStyle: 'preserve-3d',
                     backfaceVisibility: 'hidden'
