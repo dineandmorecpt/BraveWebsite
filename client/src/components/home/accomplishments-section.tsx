@@ -1,7 +1,3 @@
-import successImage from "@assets/generated_images/Girls_celebrating_success_fa0ab6ce.png";
-import mentorshipImage from "@assets/generated_images/Mentorship_session_0aa87cf2.png";
-import AnimatedImage from "@/components/ui/animated-image";
-
 const AccomplishmentsSection = () => {
   const accomplishments = [
     {
@@ -63,40 +59,7 @@ const AccomplishmentsSection = () => {
           ))}
         </div>
 
-        {/* Animated images showcasing accomplishments */}
-        <div className="grid md:grid-cols-2 gap-12 mt-16">
-          <div className="text-center">
-            <div className="rounded-lg overflow-hidden shadow-xl mb-6">
-              <AnimatedImage
-                src={successImage}
-                alt="BRAVE girls celebrating their achievements and success"
-                animationType="scaleIn"
-                delay={0.2}
-                className="w-full h-64 object-cover"
-              />
-            </div>
-            <h3 className="text-xl font-bold mb-3 font-montserrat text-brave-gray">Celebrating Success</h3>
-            <p className="text-gray-600">
-              Recognition ceremonies and achievement celebrations that honor the growth and accomplishments of our participants.
-            </p>
-          </div>
-          
-          <div className="text-center">
-            <div className="rounded-lg overflow-hidden shadow-xl mb-6">
-              <AnimatedImage
-                src={mentorshipImage}
-                alt="Mentorship sessions guiding girls towards their goals"
-                animationType="float"
-                delay={0.4}
-                className="w-full h-64 object-cover"
-              />
-            </div>
-            <h3 className="text-xl font-bold mb-3 font-montserrat text-brave-gray">Mentorship Impact</h3>
-            <p className="text-gray-600">
-              One-on-one guidance sessions where experienced mentors help girls set goals and develop confidence.
-            </p>
-          </div>
-        </div>
+
       </div>
     </div>
   );

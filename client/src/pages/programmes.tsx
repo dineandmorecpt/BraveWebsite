@@ -7,8 +7,6 @@ import { Helmet } from 'react-helmet';
 import portrait1 from "@assets/portrait-1.jpg";
 import portrait2 from "@assets/portrait-2.jpg";
 import portrait7 from "@assets/portrait-7.jpg";
-import dancingImage from "@assets/generated_images/Girls_dancing_together_2eb5e05b.png";
-import AnimatedImage from "@/components/ui/animated-image";
 
 const Programmes = () => {
   return (
@@ -127,36 +125,6 @@ const Programmes = () => {
                 <h3 className="font-semibold text-lg mb-2">Peer Support</h3>
                 <p className="text-gray-600">
                   Building strong friendships and support networks that extend beyond our programmes.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* Creative Expression Section */}
-        <div className="py-16 bg-brave-light-gray">
-          <div className="container mx-auto px-4">
-            <div className="grid md:grid-cols-2 gap-12 items-center">
-              <div className="order-1 md:order-1">
-                <div className="rounded-lg overflow-hidden shadow-xl">
-                  <AnimatedImage
-                    src={dancingImage}
-                    alt="BRAVE girls expressing creativity through dance and movement"
-                    animationType="fadeIn"
-                    delay={0.2}
-                    className="w-full h-80 object-cover"
-                  />
-                </div>
-              </div>
-              <div className="order-2 md:order-2">
-                <h3 className="text-2xl font-bold mb-4 font-montserrat text-brave-gray">Creative Expression</h3>
-                <p className="text-lg leading-relaxed mb-6">
-                  Through dance, arts, and creative activities, our participants discover new ways to express themselves 
-                  and build confidence. These programmes provide safe spaces for girls to explore their creativity, 
-                  develop their unique voices, and connect with their community through shared experiences.
-                </p>
-                <p className="text-brave-teal font-medium">
-                  Unlocking potential through creative expression and movement.
                 </p>
               </div>
             </div>

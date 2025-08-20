@@ -1,8 +1,6 @@
 import { Helmet } from 'react-helmet';
 import { Calendar, MapPin, Clock } from 'lucide-react';
 import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
-import adventureImage from "@assets/generated_images/Girls_outdoor_adventure_ccc32d6d.png";
-import AnimatedImage from "@/components/ui/animated-image";
 import eventsBgImage from "@assets/events-hero-bg-new.jpg";
 import danceClub1 from "@assets/dance-club-1.jpg";
 import danceClub2 from "@assets/dance-club-2.jpg";
@@ -240,30 +238,13 @@ const Events = () => {
               </div>
             </div>
             
-            <div className="grid md:grid-cols-2 gap-12 items-center mt-12">
-              <div className="order-2 md:order-1">
-                <h4 className="text-xl font-bold mb-4 font-montserrat text-brave-gray">Adventure Awaits</h4>
-                <p className="text-lg max-w-3xl mx-auto text-gray-600 mb-6">
-                  Our Microadventures take girls beyond their comfort zones and into the natural world of Cape Town. 
-                  Through activities like surfing, hiking, and outdoor exploration, participants develop courage, 
-                  resilience, and a deep connection with their environment. These adventures teach girls that they 
-                  can overcome any challenge - in the water and in life.
-                </p>
-                <p className="text-brave-teal font-medium">
-                  Building courage through outdoor exploration in the heart of Cape Town.
-                </p>
-              </div>
-              <div className="order-1 md:order-2">
-                <div className="rounded-lg overflow-hidden shadow-xl">
-                  <AnimatedImage
-                    src={adventureImage}
-                    alt="BRAVE girls on an outdoor adventure exploring Cape Town's natural beauty"
-                    animationType="parallax"
-                    delay={0.1}
-                    className="w-full h-80 object-cover"
-                  />
-                </div>
-              </div>
+            <div className="text-center">
+              <p className="text-lg max-w-3xl mx-auto text-gray-600">
+                Our Microadventures take girls beyond their comfort zones and into the natural world of Cape Town. 
+                Through activities like surfing, hiking, and outdoor exploration, participants develop courage, 
+                resilience, and a deep connection with their environment. These adventures teach girls that they 
+                can overcome any challenge - in the water and in life.
+              </p>
             </div>
           </div>
 
