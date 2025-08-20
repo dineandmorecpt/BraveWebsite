@@ -1,7 +1,8 @@
-import { Route, Switch } from "wouter";
+import { Route, Switch, useLocation } from "wouter";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { queryClient } from "./lib/queryClient";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import { useState, useEffect } from "react";
 
 import Navbar from "@/components/ui/navbar";
 import Footer from "@/components/ui/footer";
@@ -16,23 +17,46 @@ import Team from "@/pages/team";
 import NotFound from "@/pages/not-found";
 
 function App() {
+  const [location] = useLocation();
+  const [isTransitioning, setIsTransitioning] = useState(false);
+  const [displayLocation, setDisplayLocation] = useState(location);
+
+  useEffect(() => {
+    if (location !== displayLocation) {
+      setIsTransitioning(true);
+      const timer = setTimeout(() => {
+        setDisplayLocation(location);
+        setIsTransitioning(false);
+      }, 150); // Half of transition duration
+      return () => clearTimeout(timer);
+    }
+  }, [location, displayLocation]);
+
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <div className="flex flex-col min-h-screen">
           <Navbar />
-          <main className="flex-grow">
-            <Switch>
-              <Route path="/" component={Home} />
-              <Route path="/about" component={About} />
-              <Route path="/programmes" component={Programmes} />
-              <Route path="/impact" component={Impact} />
-              <Route path="/donate" component={Donate} />
-              <Route path="/events" component={Events} />
-              <Route path="/blog" component={Blog} />
-              <Route path="/team" component={Team} />
-              <Route component={NotFound} />
-            </Switch>
+          <main className="flex-grow relative overflow-hidden">
+            <div 
+              className={`transition-all duration-300 ease-in-out ${
+                isTransitioning 
+                  ? 'opacity-0 transform translate-y-4' 
+                  : 'opacity-100 transform translate-y-0'
+              }`}
+            >
+              <Switch location={displayLocation}>
+                <Route path="/" component={Home} />
+                <Route path="/about" component={About} />
+                <Route path="/programmes" component={Programmes} />
+                <Route path="/impact" component={Impact} />
+                <Route path="/donate" component={Donate} />
+                <Route path="/events" component={Events} />
+                <Route path="/blog" component={Blog} />
+                <Route path="/team" component={Team} />
+                <Route component={NotFound} />
+              </Switch>
+            </div>
           </main>
           <Footer />
         </div>
