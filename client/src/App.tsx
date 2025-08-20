@@ -6,7 +6,7 @@ import { useState, useEffect } from "react";
 
 import Navbar from "@/components/ui/navbar";
 import Footer from "@/components/ui/footer";
-import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
+import AdvancedPageTransition from "@/components/ui/advanced-page-transition";
 import Home from "@/pages/home";
 import About from "@/pages/about";
 import Programmes from "@/pages/programmes";
@@ -18,20 +18,6 @@ import Team from "@/pages/team";
 import NotFound from "@/pages/not-found";
 
 function App() {
-  const [location] = useLocation();
-  const [isTransitioning, setIsTransitioning] = useState(false);
-  const [displayLocation, setDisplayLocation] = useState(location);
-
-  useEffect(() => {
-    if (location !== displayLocation) {
-      setIsTransitioning(true);
-      const timer = setTimeout(() => {
-        setDisplayLocation(location);
-        setIsTransitioning(false);
-      }, 200); // Half of transition duration
-      return () => clearTimeout(timer);
-    }
-  }, [location, displayLocation]);
 
   return (
     <QueryClientProvider client={queryClient}>
@@ -39,19 +25,21 @@ function App() {
         <div className="flex flex-col min-h-screen">
           <Navbar />
           <main className="flex-grow relative overflow-hidden">
-            <PageTransitionWrapper location={displayLocation}>
-              <Switch location={displayLocation}>
-                <Route path="/" component={Home} />
-                <Route path="/about" component={About} />
-                <Route path="/programmes" component={Programmes} />
-                <Route path="/impact" component={Impact} />
-                <Route path="/donate" component={Donate} />
-                <Route path="/events" component={Events} />
-                <Route path="/blog" component={Blog} />
-                <Route path="/team" component={Team} />
-                <Route component={NotFound} />
-              </Switch>
-            </PageTransitionWrapper>
+            <AdvancedPageTransition>
+              <div className="page-content">
+                <Switch>
+                  <Route path="/" component={Home} />
+                  <Route path="/about" component={About} />
+                  <Route path="/programmes" component={Programmes} />
+                  <Route path="/impact" component={Impact} />
+                  <Route path="/donate" component={Donate} />
+                  <Route path="/events" component={Events} />
+                  <Route path="/blog" component={Blog} />
+                  <Route path="/team" component={Team} />
+                  <Route component={NotFound} />
+                </Switch>
+              </div>
+            </AdvancedPageTransition>
           </main>
           <Footer />
         </div>

@@ -1,11 +1,13 @@
 import { useState, useEffect } from "react";
-import { Link, useLocation } from "wouter";
+import { useLocation } from "wouter";
 import { Menu, X } from "lucide-react";
 import braveLogo from "@assets/brave-logo-teal.png";
+import { usePageTransition } from "@/hooks/use-page-transition";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [location] = useLocation();
+  const { navigateWithTransition } = usePageTransition();
   const [scrolled, setScrolled] = useState(false);
   const [lastScrollY, setLastScrollY] = useState(0);
   const [headerVisible, setHeaderVisible] = useState(true);
@@ -81,6 +83,12 @@ const Navbar = () => {
     setIsOpen(!isOpen);
   };
 
+  const handleNavClick = (path: string, e: React.MouseEvent) => {
+    e.preventDefault();
+    setIsOpen(false); // Close mobile menu
+    navigateWithTransition(path);
+  };
+
   return (
     <header className={`fixed top-0 w-full z-50 transition-all duration-300 bg-brave-teal ${scrolled ? 'shadow-md' : ''} ${headerVisible ? 'translate-y-0' : '-translate-y-full'}`}>
 
@@ -88,24 +96,25 @@ const Navbar = () => {
       {/* Main navigation */}
       <div className="container mx-auto px-4 py-4 flex justify-between items-center">
         <div className="flex items-center">
-          <Link href="/">
-            <img 
-              src={braveLogo} 
-              alt="BRAVE Foundation Logo" 
-              className="h-16 md:h-20 w-auto cursor-pointer"
-            />
-          </Link>
+          <img 
+            src={braveLogo} 
+            alt="BRAVE Foundation Logo" 
+            className="h-16 md:h-20 w-auto cursor-pointer"
+            onClick={(e) => handleNavClick("/", e)}
+          />
         </div>
 
         {/* Desktop Navigation */}
         <div className="hidden lg:flex items-center">
           <nav className="flex space-x-8">
             {navLinks.map((link) => (
-              <Link key={link.path} href={link.path}>
-                <span className={`relative text-white hover:text-gray-200 transition-all duration-300 font-montserrat font-medium text-sm tracking-wide cursor-pointer ${isActive(link.path) ? 'active text-white font-semibold border-b-2 border-white' : ''} hover:border-b-2 hover:border-white`}>
-                  {link.name}
-                </span>
-              </Link>
+              <span 
+                key={link.path}
+                className={`relative text-white hover:text-gray-200 transition-all duration-300 font-montserrat font-medium text-sm tracking-wide cursor-pointer ${isActive(link.path) ? 'active text-white font-semibold border-b-2 border-white' : ''} hover:border-b-2 hover:border-white`}
+                onClick={(e) => handleNavClick(link.path, e)}
+              >
+                {link.name}
+              </span>
             ))}
           </nav>
         </div>
@@ -127,16 +136,15 @@ const Navbar = () => {
         <div className="lg:hidden border-t border-white/20 transition-all duration-300" style={{ backgroundColor: 'hsl(174, 55%, 65%)' }}>
           <nav className="px-4 py-2 space-y-2">
             {navLinks.map((link) => (
-              <Link key={link.path} href={link.path}>
-                <div 
-                  className={`block py-2 px-4 font-montserrat text-white hover:bg-white/10 rounded cursor-pointer ${
-                    isActive(link.path) ? 'text-white font-semibold bg-white/10' : ''
-                  }`}
-                  onClick={() => setIsOpen(false)}
-                >
-                  {link.name}
-                </div>
-              </Link>
+              <div 
+                key={link.path}
+                className={`block py-2 px-4 font-montserrat text-white hover:bg-white/10 rounded cursor-pointer ${
+                  isActive(link.path) ? 'text-white font-semibold bg-white/10' : ''
+                }`}
+                onClick={(e) => handleNavClick(link.path, e)}
+              >
+                {link.name}
+              </div>
             ))}
           </nav>
         </div>
