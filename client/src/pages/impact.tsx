@@ -123,13 +123,27 @@ const Impact = () => {
             
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
               {Object.entries(stories).map(([key, story]) => (
-                <div key={key} className="bg-white border border-gray-200 rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
-                  <div className="aspect-square bg-gray-200 overflow-hidden">
-                    <img 
-                      src={story.photo} 
-                      alt={`${story.name}, ${story.title}`}
-                      className="w-full h-full object-cover object-top"
-                    />
+                <div key={key} className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 hover:-rotate-1">
+                  {/* Retro photo album style container */}
+                  <div className="p-4 bg-gradient-to-br from-amber-50 to-yellow-50">
+                    <div className="relative">
+                      {/* Photo corners - vintage album style */}
+                      <div className="absolute -top-1 -left-1 w-4 h-4 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                      <div className="absolute -top-1 -right-1 w-4 h-4 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                      <div className="absolute -bottom-1 -left-1 w-4 h-4 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                      <div className="absolute -bottom-1 -right-1 w-4 h-4 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                      
+                      {/* Main photo with retro border */}
+                      <div className="aspect-square bg-gray-200 border-4 border-white shadow-inner relative overflow-hidden">
+                        <img 
+                          src={story.photo} 
+                          alt={`${story.name}, ${story.title}`}
+                          className="w-full h-full object-cover object-top filter sepia-[0.1] contrast-110 brightness-95"
+                        />
+                        {/* Vintage overlay effect */}
+                        <div className="absolute inset-0 bg-gradient-to-br from-amber-200/10 to-yellow-400/5 mix-blend-multiply"></div>
+                      </div>
+                    </div>
                   </div>
                   <div className="p-6">
                     <h3 className="text-xl font-bold mb-2 font-montserrat text-brave-gray">

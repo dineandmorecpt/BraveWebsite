@@ -66,11 +66,24 @@ const Events = () => {
             <h3 className="text-2xl font-bold mb-8 text-center font-montserrat text-brave-gray">Dance Club</h3>
             <div className="grid md:grid-cols-3 gap-8 mb-8">
               <div className="rounded-lg overflow-hidden shadow-lg">
-                <img 
-                  src={danceClub1} 
-                  alt="BRAVE Dance Club - Group Performance" 
-                  className="w-full h-64 object-cover"
-                />
+                {/* Retro photo album style */}
+                <div className="p-3 bg-gradient-to-br from-amber-50 to-yellow-50">
+                  <div className="relative">
+                    <div className="absolute -top-1 -left-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                    <div className="absolute -top-1 -right-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                    <div className="absolute -bottom-1 -left-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                    <div className="absolute -bottom-1 -right-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                    
+                    <div className="border-4 border-white shadow-inner relative overflow-hidden">
+                      <img 
+                        src={danceClub1} 
+                        alt="BRAVE Dance Club - Group Performance" 
+                        className="w-full h-64 object-cover filter sepia-[0.05] contrast-105 brightness-95"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-br from-amber-200/5 to-yellow-400/3 mix-blend-multiply"></div>
+                    </div>
+                  </div>
+                </div>
                 <div className="p-4 bg-brave-light-gray">
                   <h4 className="font-semibold mb-2">Creative Expression</h4>
                   <p className="text-sm">
@@ -80,11 +93,24 @@ const Events = () => {
               </div>
               
               <div className="rounded-lg overflow-hidden shadow-lg">
-                <img 
-                  src={danceClub2} 
-                  alt="BRAVE Dance Club - Floor Work" 
-                  className="w-full h-64 object-cover"
-                />
+                {/* Retro photo album style */}
+                <div className="p-3 bg-gradient-to-br from-amber-50 to-yellow-50">
+                  <div className="relative">
+                    <div className="absolute -top-1 -left-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                    <div className="absolute -top-1 -right-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                    <div className="absolute -bottom-1 -left-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                    <div className="absolute -bottom-1 -right-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                    
+                    <div className="border-4 border-white shadow-inner relative overflow-hidden">
+                      <img 
+                        src={danceClub2} 
+                        alt="BRAVE Dance Club - Floor Work" 
+                        className="w-full h-64 object-cover filter sepia-[0.05] contrast-105 brightness-95"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-br from-amber-200/5 to-yellow-400/3 mix-blend-multiply"></div>
+                    </div>
+                  </div>
+                </div>
                 <div className="p-4 bg-brave-light-gray">
                   <h4 className="font-semibold mb-2">Strength & Flexibility</h4>
                   <p className="text-sm">
@@ -94,11 +120,24 @@ const Events = () => {
               </div>
               
               <div className="rounded-lg overflow-hidden shadow-lg">
-                <img 
-                  src={danceClub3} 
-                  alt="BRAVE Dance Club - Solo Performance" 
-                  className="w-full h-64 object-cover"
-                />
+                {/* Retro photo album style */}
+                <div className="p-3 bg-gradient-to-br from-amber-50 to-yellow-50">
+                  <div className="relative">
+                    <div className="absolute -top-1 -left-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                    <div className="absolute -top-1 -right-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                    <div className="absolute -bottom-1 -left-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                    <div className="absolute -bottom-1 -right-1 w-3 h-3 bg-amber-600 transform rotate-45 z-10 opacity-60"></div>
+                    
+                    <div className="border-4 border-white shadow-inner relative overflow-hidden">
+                      <img 
+                        src={danceClub3} 
+                        alt="BRAVE Dance Club - Solo Performance" 
+                        className="w-full h-64 object-cover filter sepia-[0.05] contrast-105 brightness-95"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-br from-amber-200/5 to-yellow-400/3 mix-blend-multiply"></div>
+                    </div>
+                  </div>
+                </div>
                 <div className="p-4 bg-brave-light-gray">
                   <h4 className="font-semibold mb-2">Individual Growth</h4>
                   <p className="text-sm">
