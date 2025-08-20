@@ -2,6 +2,7 @@ import { Route, Switch, useLocation } from "wouter";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { queryClient } from "./lib/queryClient";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import InteractiveCursor from "@/components/ui/interactive-cursor";
 import { useState, useEffect } from "react";
 
 import Navbar from "@/components/ui/navbar";
@@ -27,7 +28,7 @@ function App() {
       const timer = setTimeout(() => {
         setDisplayLocation(location);
         setIsTransitioning(false);
-      }, 150); // Half of transition duration
+      }, 200); // Half of transition duration
       return () => clearTimeout(timer);
     }
   }, [location, displayLocation]);
@@ -36,14 +37,19 @@ function App() {
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <div className="flex flex-col min-h-screen">
+          <InteractiveCursor />
           <Navbar />
           <main className="flex-grow relative overflow-hidden">
             <div 
-              className={`transition-all duration-300 ease-in-out ${
+              className={`transition-all duration-500 ease-out ${
                 isTransitioning 
-                  ? 'opacity-0 transform translate-y-4' 
-                  : 'opacity-100 transform translate-y-0'
+                  ? 'opacity-0 transform scale-95 translate-y-8 blur-sm' 
+                  : 'opacity-100 transform scale-100 translate-y-0 blur-0'
               }`}
+              style={{
+                transformOrigin: 'center top',
+                filter: isTransitioning ? 'brightness(0.8)' : 'brightness(1)',
+              }}
             >
               <Switch location={displayLocation}>
                 <Route path="/" component={Home} />

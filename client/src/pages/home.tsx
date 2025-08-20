@@ -6,6 +6,7 @@ import AccomplishmentsSection from "@/components/home/accomplishments-section";
 import TestimonialsSection from "@/components/home/testimonials-section";
 import ImagePreloader from "@/components/ui/image-preloader";
 import DeferredRender from "@/components/ui/deferred-render";
+import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
 import { Helmet } from 'react-helmet';
 
 const Home = () => {
@@ -30,7 +31,7 @@ const Home = () => {
         <meta property="og:url" content="https://brave-foundation.org" />
       </Helmet>
       <ImagePreloader images={imagesToPreload} />
-      <div>
+      <PageTransitionWrapper>
         <HeroSection />
         <WhoWeServeSection />
         <DeferredRender delay={200}>
@@ -45,7 +46,7 @@ const Home = () => {
         <DeferredRender delay={500}>
           <TestimonialsSection />
         </DeferredRender>
-      </div>
+      </PageTransitionWrapper>
     </>
   );
 };

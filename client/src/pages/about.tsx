@@ -2,6 +2,7 @@ import AboutHeroSection from "@/components/about/about-hero-section";
 import OriginStorySection from "@/components/about/origin-story-section";
 import BraveTodaySection from "@/components/about/brave-today-section";
 import ValuesMandateSection from "@/components/about/values-mandate-section";
+import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
 import { Helmet } from 'react-helmet';
 import groupPortrait from "@assets/group-portrait.jpg";
 import portrait4 from "@assets/portrait-4.jpg";
@@ -22,7 +23,7 @@ const About = () => {
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://brave-foundation.org/about" />
       </Helmet>
-      <div>
+      <PageTransitionWrapper>
         <AboutHeroSection />
         
         {/* Featured Portrait Section */}
@@ -331,7 +332,7 @@ const About = () => {
         
         <BraveTodaySection />
         <ValuesMandateSection />
-      </div>
+      </PageTransitionWrapper>
     </>
   );
 };

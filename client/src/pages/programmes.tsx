@@ -2,6 +2,7 @@ import ProgrammesHeroSection from "@/components/programmes/programmes-hero-secti
 import TheoryOfChangeSection from "@/components/programmes/theory-of-change-section";
 import CurrentProgrammesSection from "@/components/programmes/current-programmes-section";
 import InstagramFeedSection from "@/components/programmes/instagram-feed-section";
+import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
 import { Helmet } from 'react-helmet';
 import portrait1 from "@assets/portrait-1.jpg";
 import portrait2 from "@assets/portrait-2.jpg";
@@ -21,7 +22,7 @@ const Programmes = () => {
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://brave-foundation.org/programmes" />
       </Helmet>
-      <div>
+      <PageTransitionWrapper>
         <ProgrammesHeroSection />
         <TheoryOfChangeSection />
         <CurrentProgrammesSection />
@@ -81,7 +82,7 @@ const Programmes = () => {
 
         {/* Instagram Feed Section */}
         <InstagramFeedSection />
-      </div>
+      </PageTransitionWrapper>
     </>
   );
 };

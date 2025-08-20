@@ -1,5 +1,6 @@
 import { Helmet } from 'react-helmet';
 import { Calendar, MapPin, Clock } from 'lucide-react';
+import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
 import eventsBgImage from "@assets/events-hero-bg-new.jpg";
 import danceClub1 from "@assets/dance-club-1.jpg";
 import danceClub2 from "@assets/dance-club-2.jpg";
@@ -29,6 +30,7 @@ const Events = () => {
         <meta property="og:url" content="https://brave-foundation.org/events" />
       </Helmet>
       
+      <PageTransitionWrapper>
       {/* Hero Section */}
       <div className="relative bg-brave-light-gray">
         <div 
@@ -345,6 +347,7 @@ const Events = () => {
           </div>
         </div>
       </div>
+      </PageTransitionWrapper>
     </>
   );
 };
