@@ -2,7 +2,6 @@ import { Route, Switch, useLocation } from "wouter";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { queryClient } from "./lib/queryClient";
 import { TooltipProvider } from "@/components/ui/tooltip";
-import InteractiveCursor from "@/components/ui/interactive-cursor";
 import { useState, useEffect } from "react";
 
 import Navbar from "@/components/ui/navbar";
@@ -37,7 +36,6 @@ function App() {
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <div className="flex flex-col min-h-screen">
-          <InteractiveCursor />
           <Navbar />
           <main className="flex-grow relative overflow-hidden">
             <div 
