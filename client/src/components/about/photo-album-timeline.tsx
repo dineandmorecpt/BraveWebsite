@@ -298,28 +298,7 @@ const PhotoAlbumTimeline = () => {
             </button>
           </div>
 
-          {/* Page Indicators */}
-          <div className="flex justify-center mt-8 space-x-2">
-            {timelineEntries.map((_, index) => (
-              <button
-                key={index}
-                onClick={() => flipToPage(index)}
-                disabled={isFlipping}
-                className={`w-3 h-3 rounded-full transition-all duration-200 ${
-                  index === currentPage 
-                    ? 'bg-brave-teal scale-125' 
-                    : 'bg-gray-300 hover:bg-gray-400'
-                }`}
-              />
-            ))}
-          </div>
 
-          {/* Album navigation info */}
-          <div className="text-center mt-6">
-            <p className="text-sm text-gray-600">
-              Page {currentPage + 1} of {timelineEntries.length} • Click the dots or use arrows to flip through our journey
-            </p>
-          </div>
         </div>
       </div>
     </div>
