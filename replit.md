@@ -5,6 +5,7 @@ BRAVE Foundation is a comprehensive web application for a non-profit organizatio
 # User Preferences
 
 Preferred communication style: Simple, everyday language.
+Animation style preference: KidSuper-inspired interactive animations with mouse responsiveness and dynamic visual effects.
 
 # System Architecture
 
@@ -27,7 +28,9 @@ Preferred communication style: Simple, everyday language.
 - **Component Library**: Comprehensive UI component system with clean, professional styling
 - **Typography**: Montserrat for headings and Open Sans for body text
 - **Color Scheme**: Original BRAVE brand colors (teal primary, gray, orange accent)
-- **Design Philosophy**: Clean, accessible design focused on mission and impact
+- **Design Philosophy**: Clean, accessible design focused on mission and impact with KidSuper-inspired animations
+- **Interactive Features**: Mouse-responsive gradients, floating particles, staggered reveals, and scroll-triggered animations
+- **Animation System**: Custom CSS keyframes with JavaScript intersection observers for performance
 - **Responsive Design**: Mobile-first approach with Tailwind breakpoints
 - **Accessibility**: Focus on WCAG compliance through Radix UI primitives
 
