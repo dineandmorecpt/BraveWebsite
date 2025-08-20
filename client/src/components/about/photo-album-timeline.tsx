@@ -94,12 +94,12 @@ const PhotoAlbumTimeline = () => {
       if (isForward) {
         // When moving forward, create timeline effect
         // Move current photo down to timeline position
-        const timelinePosition = viewedPages.length * 150; // Stack previous photos with more spacing
+        const timelinePosition = viewedPages.length * 220; // Increased spacing between timeline entries
         
         tl.to(currentPageEl, {
-          y: timelinePosition + 120,
-          scale: 0.7,
-          opacity: 0.9,
+          y: timelinePosition + 150,
+          scale: 0.65,
+          opacity: 0.85,
           duration: 0.5,
           ease: "power2.out",
           zIndex: viewedPages.length
@@ -192,7 +192,7 @@ const PhotoAlbumTimeline = () => {
   return (
     <div className="py-16 bg-brave-light-gray overflow-hidden">
       <div className="container mx-auto px-4">
-        <div className="max-w-6xl mx-auto" style={{ minHeight: `${Math.max(800, viewedPages.length * 150 + 600)}px` }}>
+        <div className="max-w-6xl mx-auto" style={{ minHeight: `${Math.max(800, viewedPages.length * 220 + 700)}px` }}>
           <h2 className="text-3xl md:text-4xl font-bold mb-16 text-center font-montserrat text-brave-gray">
             Our BRAVE Journey
           </h2>
@@ -204,7 +204,7 @@ const PhotoAlbumTimeline = () => {
               className="relative w-full max-w-4xl perspective-1000"
               style={{ 
                 perspective: '1000px',
-                minHeight: `${Math.max(600, viewedPages.length * 150 + 400)}px`
+                minHeight: `${Math.max(600, viewedPages.length * 220 + 500)}px`
               }}
             >
               {/* Album Cover/Background */}
@@ -218,12 +218,12 @@ const PhotoAlbumTimeline = () => {
 
               {/* Timeline Track - Visual indicator of progression */}
               <div className="absolute right-4 top-8 w-1 bg-gradient-to-b from-brave-teal to-gray-300 rounded-full opacity-40" 
-                   style={{ height: `${Math.max(600, viewedPages.length * 150 + 200)}px` }}>
+                   style={{ height: `${Math.max(600, viewedPages.length * 220 + 200)}px` }}>
                 {viewedPages.map((pageIndex, i) => (
                   <div 
                     key={pageIndex}
                     className="absolute w-3 h-3 bg-brave-teal rounded-full transform -translate-x-1 border-2 border-white shadow-sm"
-                    style={{ top: `${i * 150 + 60}px` }}
+                    style={{ top: `${i * 220 + 80}px` }}
                   />
                 ))}
               </div>
@@ -267,11 +267,14 @@ const PhotoAlbumTimeline = () => {
                     </div>
                     
                     {/* Story text styled like handwritten album notes */}
-                    <div className="bg-white bg-opacity-95 p-4 rounded-lg shadow-lg border border-gray-300 backdrop-blur-sm relative z-10">
+                    <div className="bg-white bg-opacity-95 p-4 rounded-lg shadow-lg border border-gray-300 backdrop-blur-sm relative z-10 mb-8">
                       <p className="text-sm leading-relaxed text-gray-800 font-sans font-medium">
                         {entry.description}
                       </p>
                     </div>
+                    
+                    {/* Subtle separator line for timeline entries */}
+                    <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-32 h-px bg-gradient-to-r from-transparent via-gray-300 to-transparent opacity-50"></div>
                   </div>
                 </div>
               ))}
