@@ -95,7 +95,7 @@ const PhotoAlbumTimeline = () => {
       
       if (isMovingForward) {
         // Moving forward - add to timeline
-        const timelinePosition = viewedEntries.length * 350; // 350px spacing between timeline entries
+        const timelinePosition = viewedEntries.length * 280; // 280px spacing between timeline entries
         
         // Move current entry to timeline position
         tl.to(currentEntry, {
@@ -207,7 +207,7 @@ const PhotoAlbumTimeline = () => {
               <div 
                 ref={containerRef}
                 className="relative overflow-visible"
-                style={{ minHeight: `${Math.max(500, viewedEntries.length * 350 + 200)}px` }}
+                style={{ minHeight: `${Math.max(500, viewedEntries.length * 280 + 200)}px` }}
               >
                 {timelineEntries.map((entry, index) => (
                   <div
