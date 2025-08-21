@@ -102,18 +102,18 @@ const PhotoAlbumTimeline = () => {
         const rowIndex = Math.floor(viewedEntries.length / entriesPerRow);
         const colIndex = viewedEntries.length % entriesPerRow;
         
-        const timelineX = colIndex * 450 - 400; // Position in timeline grid with more spacing
-        const timelineY = rowIndex * 240 + 120; // Better vertical spacing for readability
+        const timelineX = colIndex * 450 - 380; // Position in timeline grid with more spacing
+        const timelineY = rowIndex * 260 + 100; // Better vertical spacing for readability
         
         // Move current entry to timeline position
         tl.to(currentEntry, {
           y: timelineY,
           x: timelineX,
-          scale: 0.5,
-          opacity: 0.7,
+          scale: 0.45,
+          opacity: 0.75,
           duration: 0.5,
           ease: "power2.out",
-          zIndex: viewedEntries.length
+          zIndex: viewedEntries.length + 1
         })
         // Bring in next entry from the right
         .set(targetEntry, {
@@ -216,7 +216,7 @@ const PhotoAlbumTimeline = () => {
               <div 
                 ref={containerRef}
                 className="relative overflow-visible"
-                style={{ minHeight: `${Math.max(700, Math.ceil(viewedEntries.length / entriesPerRow) * 240 + 500)}px` }}
+                style={{ minHeight: `${Math.max(700, Math.ceil(viewedEntries.length / entriesPerRow) * 260 + 500)}px` }}
               >
                 {timelineEntries.map((entry, index) => (
                   <div
