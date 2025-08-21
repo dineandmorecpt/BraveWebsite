@@ -82,7 +82,7 @@ const Navbar = () => {
   };
 
   return (
-    <header className={`fixed top-0 w-full z-50 transition-all duration-300 bg-brave-teal ${scrolled ? 'shadow-md' : ''} ${headerVisible ? 'translate-y-0' : '-translate-y-full'}`}>
+    <header className={`fixed top-0 w-full z-50 transition-all duration-300 bg-brave-teal ${scrolled ? 'shadow-md' : ''} translate-y-0`}>
 
       
       {/* Main navigation */}
