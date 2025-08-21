@@ -95,14 +95,14 @@ const PhotoAlbumTimeline = () => {
       
       if (isMovingForward) {
         // Moving forward - add to timeline
-        const timelinePosition = viewedEntries.length * 280; // 280px spacing between timeline entries
+        const timelinePosition = viewedEntries.length * 320; // 320px spacing between timeline entries
         
         // Move current entry to timeline position
         tl.to(currentEntry, {
           y: timelinePosition,
-          x: -120, // Offset to the left for timeline view
-          scale: 0.7,
-          opacity: 0.85,
+          x: -150, // Offset to the left for timeline view
+          scale: 0.65,
+          opacity: 0.8,
           duration: 0.5,
           ease: "power2.out",
           zIndex: viewedEntries.length
@@ -207,7 +207,7 @@ const PhotoAlbumTimeline = () => {
               <div 
                 ref={containerRef}
                 className="relative overflow-visible"
-                style={{ minHeight: `${Math.max(500, viewedEntries.length * 280 + 200)}px` }}
+                style={{ minHeight: `${Math.max(500, viewedEntries.length * 320 + 300)}px` }}
               >
                 {timelineEntries.map((entry, index) => (
                   <div
@@ -217,7 +217,7 @@ const PhotoAlbumTimeline = () => {
                     style={{ transformOrigin: 'center top' }}
                   >
                     {/* Photo with vintage styling */}
-                    <div className="relative mb-4">
+                    <div className="relative mb-6">
                       {/* Vintage photo corners */}
                       <div className="retro-photo-corners -top-2 -left-2"></div>
                       <div className="retro-photo-corners -top-2 -right-2"></div>
@@ -240,7 +240,7 @@ const PhotoAlbumTimeline = () => {
                     </div>
                     
                     {/* Description text directly under photo */}
-                    <div className="max-w-lg text-center bg-white bg-opacity-95 rounded-lg shadow-sm border border-gray-200 p-4 mt-3">
+                    <div className="max-w-lg text-center bg-white bg-opacity-95 rounded-lg shadow-sm border border-gray-200 p-4 mt-4 mb-8">
                       <p className="text-sm leading-relaxed text-gray-800 font-sans">
                         {entry.description}
                       </p>
