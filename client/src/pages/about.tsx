@@ -5,7 +5,7 @@ import ValuesMandateSection from "@/components/about/values-mandate-section";
 import PhotoAlbumTimeline from "@/components/about/photo-album-timeline";
 import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
 import { Helmet } from 'react-helmet';
-import { CommunityCircle, EmpoweredGirl } from "@/components/animations/empowerment-illustrations";
+
 
 // Image imports
 import groupPortrait from "@assets/group-portrait.jpg";
@@ -65,10 +65,7 @@ const About = () => {
                   <h3 className="font-semibold text-lg">Sisterhood</h3>
                   <p className="text-gray-600">Together we are stronger - building lasting friendships and support.</p>
                   
-                  {/* Community animated illustration */}
-                  <div className="mt-6 flex justify-center">
-                    <CommunityCircle className="w-20 h-20 opacity-60" />
-                  </div>
+
                 </div>
               </div>
             </div>
