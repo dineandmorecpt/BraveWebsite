@@ -12,7 +12,7 @@ interface TimelineEntry {
 const PhotoAlbumTimeline = () => {
   const [currentPage, setCurrentPage] = useState(0);
   const [isTransitioning, setIsTransitioning] = useState(false);
-  const [viewedEntries, setViewedEntries] = useState<number[]>([0]); // Track which entries have been viewed
+  const [viewedEntries, setViewedEntries] = useState<number[]>([]); // Track which entries have been viewed
   const containerRef = useRef<HTMLDivElement>(null);
   const entryRefs = useRef<(HTMLDivElement | null)[]>([]);
 
@@ -87,14 +87,16 @@ const PhotoAlbumTimeline = () => {
           
           // Update viewed entries
           if (entryIndex > currentPage) {
-            // Moving forward - add current page to viewed entries if not already there
+            // Moving forward - add current page to viewed entries
             setViewedEntries(prev => {
-              const newViewed = prev.includes(currentPage) ? prev : [...prev, currentPage];
-              return newViewed.includes(entryIndex) ? newViewed : [...newViewed, entryIndex];
+              if (!prev.includes(currentPage)) {
+                return [...prev, currentPage];
+              }
+              return prev;
             });
           } else if (entryIndex < currentPage) {
-            // Moving backward - keep only entries up to target
-            setViewedEntries(prev => [...prev.filter(idx => idx <= entryIndex)]);
+            // Moving backward - remove entries after target
+            setViewedEntries(prev => prev.filter(idx => idx < entryIndex));
           }
         }
       });
@@ -138,9 +140,9 @@ const PhotoAlbumTimeline = () => {
         // Moving backward - remove from timeline
         // First, hide entries that come after the target
         viewedEntries.forEach((viewedIndex) => {
-          if (viewedIndex > entryIndex) {
+          if (viewedIndex >= entryIndex) {
             const entryEl = entryRefs.current[viewedIndex];
-            if (entryEl) {
+            if (entryEl && viewedIndex !== entryIndex) {
               tl.to(entryEl, {
                 opacity: 0,
                 scale: 0.3,
@@ -164,7 +166,7 @@ const PhotoAlbumTimeline = () => {
           y: 0,
           scale: 1,
           opacity: 0,
-          zIndex: 20
+          zIndex: 25
         })
         .to(targetEntry, {
           x: 0,
@@ -189,7 +191,7 @@ const PhotoAlbumTimeline = () => {
     entryRefs.current.forEach((entry, index) => {
       if (entry) {
         if (index === 0) {
-          gsap.set(entry, { x: 0, y: 0, scale: 1, opacity: 1, zIndex: 20 });
+          gsap.set(entry, { x: 0, y: 0, scale: 1, opacity: 1, zIndex: 25 });
         } else {
           gsap.set(entry, { x: 100, y: 0, scale: 1, opacity: 0, zIndex: 0 });
         }
