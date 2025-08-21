@@ -1,12 +1,24 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
+import AnimatedIllustration from "@/components/common/animated-illustration";
+import empoweredWoman from "@assets/generated_images/Empowered_young_African_woman_69ac71d9.png";
+import dancingGirl from "@assets/generated_images/Dancing_girl_celebration_illustration_f53ac5cd.png";
 
 const WhyGirlsSection = () => {
   return (
     <div className="py-16 bg-brave-light-gray">
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-2 gap-12">
-          <div>
+          <div className="relative">
+            {/* Animated illustration above "Why Focus on Girls" */}
+            <div className="flex justify-center mb-8">
+              <AnimatedIllustration 
+                src={empoweredWoman} 
+                alt="Empowered young woman" 
+                size="lg" 
+                animation="float"
+              />
+            </div>
             <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">
               Why Focus on Girls?
             </h2>
@@ -18,7 +30,16 @@ const WhyGirlsSection = () => {
             </p>
           </div>
           
-          <div>
+          <div className="relative">
+            {/* Animated illustration above "Our Approach" */}
+            <div className="flex justify-center mb-8">
+              <AnimatedIllustration 
+                src={dancingGirl} 
+                alt="Dancing girl celebrating" 
+                size="lg" 
+                animation="gentle-sway"
+              />
+            </div>
             <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">
               Our Approach
             </h2>

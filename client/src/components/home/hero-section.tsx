@@ -79,25 +79,6 @@ const HeroSection = () => {
         }}
       >
         <div className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
-          {/* Animated Illustrations - positioned around the hero content */}
-          <div className="absolute top-20 left-10 hidden lg:block">
-            <AnimatedIllustration 
-              src={empoweredWoman} 
-              alt="Empowered young woman" 
-              size="lg" 
-              animation="float"
-            />
-          </div>
-          
-          <div className="absolute bottom-20 right-10 hidden lg:block">
-            <AnimatedIllustration 
-              src={dancingGirl} 
-              alt="Dancing girl celebrating" 
-              size="lg" 
-              animation="gentle-sway"
-            />
-          </div>
-
           <div className="container mx-auto px-4 text-center relative z-10">
             <h1 
               ref={titleRef}
