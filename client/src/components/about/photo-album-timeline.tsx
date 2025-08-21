@@ -12,6 +12,7 @@ interface TimelineEntry {
 const PhotoAlbumTimeline = () => {
   const [currentPage, setCurrentPage] = useState(0);
   const [isTransitioning, setIsTransitioning] = useState(false);
+  const [viewedEntries, setViewedEntries] = useState<number[]>([0]); // Track which entries have been viewed
   const containerRef = useRef<HTMLDivElement>(null);
   const entryRefs = useRef<(HTMLDivElement | null)[]>([]);
 
@@ -79,27 +80,86 @@ const PhotoAlbumTimeline = () => {
         onComplete: () => {
           setCurrentPage(entryIndex);
           setIsTransitioning(false);
+          
+          // Update viewed entries when moving forward
+          if (entryIndex > currentPage && !viewedEntries.includes(entryIndex)) {
+            setViewedEntries(prev => [...prev, entryIndex]);
+          } else if (entryIndex < currentPage) {
+            // When moving backward, filter out entries after the target
+            setViewedEntries(prev => prev.filter(idx => idx <= entryIndex));
+          }
         }
       });
 
-      // Slide current entry out
-      tl.to(currentEntry, {
-        x: entryIndex > currentPage ? -100 : 100,
-        opacity: 0,
-        duration: 0.3,
-        ease: "power2.inOut"
-      })
-      // Reset target entry position and bring it in
-      .set(targetEntry, {
-        x: entryIndex > currentPage ? 100 : -100,
-        opacity: 0
-      })
-      .to(targetEntry, {
-        x: 0,
-        opacity: 1,
-        duration: 0.4,
-        ease: "power2.out"
-      });
+      const isMovingForward = entryIndex > currentPage;
+      
+      if (isMovingForward) {
+        // Moving forward - add to timeline
+        const timelinePosition = viewedEntries.length * 280; // 280px spacing between timeline entries
+        
+        // Move current entry to timeline position
+        tl.to(currentEntry, {
+          y: timelinePosition,
+          x: -120, // Offset to the left for timeline view
+          scale: 0.7,
+          opacity: 0.85,
+          duration: 0.5,
+          ease: "power2.out",
+          zIndex: viewedEntries.length
+        })
+        // Bring in next entry from the right
+        .set(targetEntry, {
+          x: 100,
+          y: 0,
+          scale: 1,
+          opacity: 0,
+          zIndex: 20
+        })
+        .to(targetEntry, {
+          x: 0,
+          opacity: 1,
+          duration: 0.4,
+          ease: "power2.out"
+        }, "-=0.2");
+      } else {
+        // Moving backward - remove from timeline
+        // First, hide entries that come after the target
+        viewedEntries.forEach((viewedIndex) => {
+          if (viewedIndex > entryIndex) {
+            const entryEl = entryRefs.current[viewedIndex];
+            if (entryEl) {
+              tl.to(entryEl, {
+                opacity: 0,
+                scale: 0.5,
+                duration: 0.3,
+                ease: "power2.in"
+              }, 0);
+            }
+          }
+        });
+        
+        // Slide current entry out
+        tl.to(currentEntry, {
+          x: 100,
+          opacity: 0,
+          duration: 0.3,
+          ease: "power2.in"
+        })
+        // Bring back target entry
+        .set(targetEntry, {
+          x: -100,
+          y: 0,
+          scale: 1,
+          opacity: 0,
+          zIndex: 20
+        })
+        .to(targetEntry, {
+          x: 0,
+          opacity: 1,
+          duration: 0.4,
+          ease: "power2.out"
+        });
+      }
     }
   };
 
@@ -116,9 +176,9 @@ const PhotoAlbumTimeline = () => {
     entryRefs.current.forEach((entry, index) => {
       if (entry) {
         if (index === 0) {
-          gsap.set(entry, { x: 0, opacity: 1 });
+          gsap.set(entry, { x: 0, y: 0, scale: 1, opacity: 1, zIndex: 20 });
         } else {
-          gsap.set(entry, { x: 100, opacity: 0 });
+          gsap.set(entry, { x: 100, y: 0, scale: 1, opacity: 0, zIndex: 0 });
         }
       }
     });
@@ -127,7 +187,7 @@ const PhotoAlbumTimeline = () => {
   return (
     <div className="py-16 bg-brave-light-gray">
       <div className="container mx-auto px-4">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-5xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-16 text-center font-montserrat text-brave-gray">
             Our BRAVE Journey
           </h2>
@@ -146,14 +206,15 @@ const PhotoAlbumTimeline = () => {
               {/* Timeline Entries Container */}
               <div 
                 ref={containerRef}
-                className="relative overflow-hidden"
-                style={{ minHeight: '500px' }}
+                className="relative overflow-visible"
+                style={{ minHeight: `${Math.max(500, viewedEntries.length * 280 + 200)}px` }}
               >
                 {timelineEntries.map((entry, index) => (
                   <div
                     key={entry.year}
                     ref={el => entryRefs.current[index] = el}
-                    className={`absolute inset-0 flex flex-col items-center ${index === currentPage ? 'z-10' : 'z-0'}`}
+                    className={`absolute top-0 left-0 w-full flex flex-col items-center ${index === currentPage ? 'z-20' : 'z-0'}`}
+                    style={{ transformOrigin: 'center top' }}
                   >
                     {/* Photo with vintage styling */}
                     <div className="relative mb-4">
@@ -179,7 +240,7 @@ const PhotoAlbumTimeline = () => {
                     </div>
                     
                     {/* Description text directly under photo */}
-                    <div className="max-w-lg text-center bg-white bg-opacity-90 rounded-lg shadow-sm border border-gray-200 p-4 mt-2">
+                    <div className="max-w-lg text-center bg-white bg-opacity-95 rounded-lg shadow-sm border border-gray-200 p-4 mt-3">
                       <p className="text-sm leading-relaxed text-gray-800 font-sans">
                         {entry.description}
                       </p>
