@@ -262,11 +262,11 @@ const PhotoAlbumTimeline = () => {
               </div>
             </div>
 
-            {/* Navigation Controls */}
+            {/* Navigation Controls - positioned near photo frame */}
             <button
               onClick={prevEntry}
               disabled={currentPage === 0 || isTransitioning}
-              className="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white hover:bg-gray-50 disabled:opacity-50 disabled:cursor-not-allowed rounded-full p-3 shadow-lg transition-all duration-200 z-20"
+              className="absolute left-4 top-32 bg-white hover:bg-gray-50 disabled:opacity-50 disabled:cursor-not-allowed rounded-full p-3 shadow-lg transition-all duration-200 z-20"
             >
               <ChevronLeft className="h-6 w-6 text-brave-gray" />
             </button>
@@ -274,7 +274,7 @@ const PhotoAlbumTimeline = () => {
             <button
               onClick={nextEntry}
               disabled={currentPage === timelineEntries.length - 1 || isTransitioning}
-              className="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white hover:bg-gray-50 disabled:opacity-50 disabled:cursor-not-allowed rounded-full p-3 shadow-lg transition-all duration-200 z-20"
+              className="absolute right-4 top-32 bg-white hover:bg-gray-50 disabled:opacity-50 disabled:cursor-not-allowed rounded-full p-3 shadow-lg transition-all duration-200 z-20"
             >
               <ChevronRight className="h-6 w-6 text-brave-gray" />
             </button>
