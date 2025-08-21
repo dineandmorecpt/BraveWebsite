@@ -102,8 +102,8 @@ const PhotoAlbumTimeline = () => {
         const rowIndex = Math.floor(viewedEntries.length / entriesPerRow);
         const colIndex = viewedEntries.length % entriesPerRow;
         
-        const timelineX = colIndex * 400 - 350; // Position in timeline grid
-        const timelineY = rowIndex * 200 + 100; // Compact vertical spacing
+        const timelineX = colIndex * 450 - 400; // Position in timeline grid with more spacing
+        const timelineY = rowIndex * 240 + 120; // Better vertical spacing for readability
         
         // Move current entry to timeline position
         tl.to(currentEntry, {
@@ -195,7 +195,7 @@ const PhotoAlbumTimeline = () => {
   return (
     <div className="py-16 bg-brave-light-gray">
       <div className="container mx-auto px-4">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-16 text-center font-montserrat text-brave-gray">
             Our BRAVE Journey
           </h2>
@@ -203,19 +203,20 @@ const PhotoAlbumTimeline = () => {
           {/* Timeline Container */}
           <div className="relative">
             {/* Photo Album Background */}
-            <div className="bg-gradient-to-br from-amber-50 to-amber-100 rounded-lg shadow-2xl p-8 border-4 border-amber-200 relative">
+            <div className="bg-gradient-to-br from-amber-50 to-amber-100 rounded-lg shadow-2xl p-12 border-4 border-amber-200 relative w-full min-h-[800px]">
               {/* Album binding rings */}
-              <div className="absolute left-6 top-1/2 transform -translate-y-1/2 flex flex-col space-y-8">
-                <div className="w-4 h-4 rounded-full border-4 border-amber-400"></div>
-                <div className="w-4 h-4 rounded-full border-4 border-amber-400"></div>
-                <div className="w-4 h-4 rounded-full border-4 border-amber-400"></div>
+              <div className="absolute left-8 top-1/2 transform -translate-y-1/2 flex flex-col space-y-12">
+                <div className="w-5 h-5 rounded-full border-4 border-amber-400"></div>
+                <div className="w-5 h-5 rounded-full border-4 border-amber-400"></div>
+                <div className="w-5 h-5 rounded-full border-4 border-amber-400"></div>
+                <div className="w-5 h-5 rounded-full border-4 border-amber-400"></div>
               </div>
 
               {/* Timeline Entries Container */}
               <div 
                 ref={containerRef}
                 className="relative overflow-visible"
-                style={{ minHeight: `${Math.max(500, Math.ceil(viewedEntries.length / entriesPerRow) * 200 + 400)}px` }}
+                style={{ minHeight: `${Math.max(700, Math.ceil(viewedEntries.length / entriesPerRow) * 240 + 500)}px` }}
               >
                 {timelineEntries.map((entry, index) => (
                   <div
@@ -236,7 +237,7 @@ const PhotoAlbumTimeline = () => {
                         <img 
                           src={entry.image}
                           alt={entry.alt}
-                          className="w-72 h-48 object-cover retro-photo-filter shadow-lg"
+                          className="w-80 h-52 object-cover retro-photo-filter shadow-lg"
                         />
                         <div className="retro-photo-overlay"></div>
                       </div>
@@ -247,9 +248,9 @@ const PhotoAlbumTimeline = () => {
                       </div>
                     </div>
                     
-                    {/* Description text directly under photo - more compact */}
-                    <div className="max-w-sm text-center bg-white bg-opacity-95 rounded-lg shadow-sm border border-gray-200 p-3 mt-2">
-                      <p className="text-xs leading-relaxed text-gray-800 font-sans">
+                    {/* Description text directly under photo */}
+                    <div className="max-w-md text-center bg-white bg-opacity-95 rounded-lg shadow-sm border border-gray-200 p-4 mt-3">
+                      <p className="text-sm leading-relaxed text-gray-800 font-sans">
                         {entry.description}
                       </p>
                     </div>
