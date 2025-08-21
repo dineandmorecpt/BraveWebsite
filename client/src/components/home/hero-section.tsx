@@ -4,7 +4,7 @@ import { Link } from "wouter";
 import { useState, useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import homeBgImage from "@assets/about-hero-bg.jpg";
-import { SimpleAnimatedGirl } from "@/components/animations/simple-animated-girl";
+import { EmpoweredGirl } from "@/components/animations/empowerment-illustrations";
 
 const HeroSection = () => {
   const [isVideoModalOpen, setIsVideoModalOpen] = useState(false);
@@ -120,8 +120,8 @@ const HeroSection = () => {
         </div>
         
         {/* Floating animated illustration */}
-        <div className="absolute bottom-4 right-4 md:bottom-8 md:right-8 opacity-80 bg-white bg-opacity-20 rounded-full p-2">
-          <SimpleAnimatedGirl className="w-16 h-16 md:w-20 md:h-20" />
+        <div className="absolute bottom-6 right-6 md:bottom-12 md:right-12 opacity-90">
+          <EmpoweredGirl className="w-20 h-20 md:w-24 md:h-24" />
         </div>
       </div>
 

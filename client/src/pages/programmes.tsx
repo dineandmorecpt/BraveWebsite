@@ -23,7 +23,7 @@ const Programmes = () => {
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://brave-foundation.org/programmes" />
       </Helmet>
-      <PageTransitionWrapper>
+      <PageTransitionWrapper location="/programmes">
         <ProgrammesHeroSection />
         <TheoryOfChangeSection />
         <CurrentProgrammesSection />
@@ -69,6 +69,11 @@ const Programmes = () => {
                 <p className="text-gray-600">
                   Our programmes help girls develop genuine confidence and find joy in their achievements.
                 </p>
+                
+                {/* Animated illustration */}
+                <div className="mt-4 flex justify-center">
+                  <LearningGirl className="w-16 h-16 opacity-70" />
+                </div>
               </div>
               
               <div className="text-center">
