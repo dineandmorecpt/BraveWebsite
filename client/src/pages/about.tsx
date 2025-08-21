@@ -4,7 +4,10 @@ import BraveTodaySection from "@/components/about/brave-today-section";
 import ValuesMandateSection from "@/components/about/values-mandate-section";
 import PhotoAlbumTimeline from "@/components/about/photo-album-timeline";
 import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
+import AnimatedIllustration from "@/components/common/animated-illustration";
 import { Helmet } from 'react-helmet';
+import empoweredWoman from "@assets/generated_images/Empowered_young_African_woman_69ac71d9.png";
+import dancingGirl from "@assets/generated_images/Dancing_girl_celebration_illustration_f53ac5cd.png";
 
 
 // Image imports
@@ -30,8 +33,27 @@ const About = () => {
         <OriginStorySection />
         
         {/* Our Foundation Section */}
-        <div className="py-16 bg-brave-light-gray">
-          <div className="container mx-auto px-4">
+        <div className="py-16 bg-brave-light-gray relative">
+          {/* Decorative animated illustrations */}
+          <div className="absolute top-8 right-8 hidden lg:block">
+            <AnimatedIllustration 
+              src={empoweredWoman} 
+              alt="Empowered woman illustration" 
+              size="md" 
+              animation="gentle-sway"
+            />
+          </div>
+          
+          <div className="absolute bottom-16 left-8 hidden lg:block">
+            <AnimatedIllustration 
+              src={dancingGirl} 
+              alt="Celebrating girl illustration" 
+              size="md" 
+              animation="bounce"
+            />
+          </div>
+          
+          <div className="container mx-auto px-4 relative">
             <div className="max-w-6xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 font-montserrat text-brave-gray">Our Foundation</h2>
               

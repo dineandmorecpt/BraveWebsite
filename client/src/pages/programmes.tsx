@@ -3,10 +3,13 @@ import TheoryOfChangeSection from "@/components/programmes/theory-of-change-sect
 import CurrentProgrammesSection from "@/components/programmes/current-programmes-section";
 import InstagramFeedSection from "@/components/programmes/instagram-feed-section";
 import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
+import AnimatedIllustration from "@/components/common/animated-illustration";
 import { Helmet } from 'react-helmet';
 import portrait1 from "@assets/portrait-4.jpg";
 import portrait2 from "@assets/portrait-6.jpg";
 import portrait7 from "@assets/portrait-featured.jpg";
+import studyingGirls from "@assets/generated_images/Girls_studying_together_illustration_bfdc16aa.png";
+import leadershipMeeting from "@assets/generated_images/Young_women_leadership_meeting_a58096b8.png";
 
 
 const Programmes = () => {
@@ -29,8 +32,18 @@ const Programmes = () => {
         <CurrentProgrammesSection />
         
         {/* Programme Impact Gallery */}
-        <div className="py-16 bg-white">
-          <div className="container mx-auto px-4">
+        <div className="py-16 bg-white relative">
+          {/* Decorative animated illustrations */}
+          <div className="absolute top-10 left-8 hidden xl:block">
+            <AnimatedIllustration 
+              src={leadershipMeeting} 
+              alt="Leadership meeting illustration" 
+              size="md" 
+              animation="float"
+            />
+          </div>
+          
+          <div className="container mx-auto px-4 relative">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">
                 Programme Impact
@@ -127,7 +140,12 @@ const Programmes = () => {
                   </div>
                 </div>
                 <div className="flex justify-center mb-4">
-                  <SupportNetwork className="w-20 h-20" />
+                  <AnimatedIllustration 
+                    src={studyingGirls} 
+                    alt="Girls supporting each other in learning" 
+                    size="lg" 
+                    animation="pulse"
+                  />
                 </div>
                 <h3 className="font-semibold text-lg mb-2">Peer Support</h3>
                 <p className="text-gray-600">

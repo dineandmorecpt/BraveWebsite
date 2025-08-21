@@ -3,7 +3,10 @@ import { Play, X } from "lucide-react";
 import { Link } from "wouter";
 import { useState, useEffect, useRef } from "react";
 import { gsap } from "gsap";
+import AnimatedIllustration from "@/components/common/animated-illustration";
 import homeBgImage from "@assets/about-hero-bg.jpg";
+import empoweredWoman from "@assets/generated_images/Empowered_young_African_woman_69ac71d9.png";
+import dancingGirl from "@assets/generated_images/Dancing_girl_celebration_illustration_f53ac5cd.png";
 
 
 const HeroSection = () => {
@@ -76,7 +79,26 @@ const HeroSection = () => {
         }}
       >
         <div className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
-          <div className="container mx-auto px-4 text-center">
+          {/* Animated Illustrations - positioned around the hero content */}
+          <div className="absolute top-20 left-10 hidden lg:block">
+            <AnimatedIllustration 
+              src={empoweredWoman} 
+              alt="Empowered young woman" 
+              size="lg" 
+              animation="float"
+            />
+          </div>
+          
+          <div className="absolute bottom-20 right-10 hidden lg:block">
+            <AnimatedIllustration 
+              src={dancingGirl} 
+              alt="Dancing girl celebrating" 
+              size="lg" 
+              animation="gentle-sway"
+            />
+          </div>
+
+          <div className="container mx-auto px-4 text-center relative z-10">
             <h1 
               ref={titleRef}
               className="text-4xl md:text-6xl font-bold text-white font-montserrat mb-6"
