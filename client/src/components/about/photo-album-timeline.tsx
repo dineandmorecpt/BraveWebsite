@@ -67,6 +67,10 @@ const PhotoAlbumTimeline = () => {
     }
   ];
 
+  // Group entries into pairs for more compact display
+  const entriesPerRow = 2;
+  const totalRows = Math.ceil(timelineEntries.length / entriesPerRow);
+  
   const navigateToEntry = (entryIndex: number) => {
     if (isTransitioning || entryIndex === currentPage || entryIndex < 0 || entryIndex >= timelineEntries.length) return;
     
@@ -95,14 +99,18 @@ const PhotoAlbumTimeline = () => {
       
       if (isMovingForward) {
         // Moving forward - add to timeline
-        const timelinePosition = viewedEntries.length * 320; // 320px spacing between timeline entries
+        const rowIndex = Math.floor(viewedEntries.length / entriesPerRow);
+        const colIndex = viewedEntries.length % entriesPerRow;
+        
+        const timelineX = colIndex * 400 - 350; // Position in timeline grid
+        const timelineY = rowIndex * 200 + 100; // Compact vertical spacing
         
         // Move current entry to timeline position
         tl.to(currentEntry, {
-          y: timelinePosition,
-          x: -150, // Offset to the left for timeline view
-          scale: 0.65,
-          opacity: 0.8,
+          y: timelineY,
+          x: timelineX,
+          scale: 0.5,
+          opacity: 0.7,
           duration: 0.5,
           ease: "power2.out",
           zIndex: viewedEntries.length
@@ -130,7 +138,7 @@ const PhotoAlbumTimeline = () => {
             if (entryEl) {
               tl.to(entryEl, {
                 opacity: 0,
-                scale: 0.5,
+                scale: 0.3,
                 duration: 0.3,
                 ease: "power2.in"
               }, 0);
@@ -187,7 +195,7 @@ const PhotoAlbumTimeline = () => {
   return (
     <div className="py-16 bg-brave-light-gray">
       <div className="container mx-auto px-4">
-        <div className="max-w-5xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-16 text-center font-montserrat text-brave-gray">
             Our BRAVE Journey
           </h2>
@@ -207,7 +215,7 @@ const PhotoAlbumTimeline = () => {
               <div 
                 ref={containerRef}
                 className="relative overflow-visible"
-                style={{ minHeight: `${Math.max(500, viewedEntries.length * 320 + 300)}px` }}
+                style={{ minHeight: `${Math.max(500, Math.ceil(viewedEntries.length / entriesPerRow) * 200 + 400)}px` }}
               >
                 {timelineEntries.map((entry, index) => (
                   <div
@@ -216,8 +224,8 @@ const PhotoAlbumTimeline = () => {
                     className={`absolute top-0 left-0 w-full flex flex-col items-center ${index === currentPage ? 'z-20' : 'z-0'}`}
                     style={{ transformOrigin: 'center top' }}
                   >
-                    {/* Photo with vintage styling */}
-                    <div className="relative mb-6">
+                    {/* Photo with vintage styling - more compact */}
+                    <div className="relative mb-3">
                       {/* Vintage photo corners */}
                       <div className="retro-photo-corners -top-2 -left-2"></div>
                       <div className="retro-photo-corners -top-2 -right-2"></div>
@@ -228,7 +236,7 @@ const PhotoAlbumTimeline = () => {
                         <img 
                           src={entry.image}
                           alt={entry.alt}
-                          className="w-80 h-56 object-cover retro-photo-filter shadow-lg"
+                          className="w-72 h-48 object-cover retro-photo-filter shadow-lg"
                         />
                         <div className="retro-photo-overlay"></div>
                       </div>
@@ -239,9 +247,9 @@ const PhotoAlbumTimeline = () => {
                       </div>
                     </div>
                     
-                    {/* Description text directly under photo */}
-                    <div className="max-w-lg text-center bg-white bg-opacity-95 rounded-lg shadow-sm border border-gray-200 p-4 mt-4 mb-8">
-                      <p className="text-sm leading-relaxed text-gray-800 font-sans">
+                    {/* Description text directly under photo - more compact */}
+                    <div className="max-w-sm text-center bg-white bg-opacity-95 rounded-lg shadow-sm border border-gray-200 p-3 mt-2">
+                      <p className="text-xs leading-relaxed text-gray-800 font-sans">
                         {entry.description}
                       </p>
                     </div>
@@ -288,6 +296,29 @@ const PhotoAlbumTimeline = () => {
               <span className="text-sm text-gray-600 font-medium">
                 {currentPage + 1} of {timelineEntries.length}
               </span>
+            </div>
+
+            {/* Mini timeline overview */}
+            <div className="mt-8 bg-white bg-opacity-60 rounded-lg p-4">
+              <h4 className="text-center text-sm font-semibold text-brave-gray mb-3">Timeline Overview</h4>
+              <div className="grid grid-cols-4 gap-2 text-xs text-center">
+                {timelineEntries.map((entry, index) => (
+                  <button
+                    key={entry.year}
+                    onClick={() => navigateToEntry(index)}
+                    disabled={isTransitioning}
+                    className={`p-2 rounded border transition-all duration-200 ${
+                      index === currentPage
+                        ? 'bg-brave-teal text-white border-brave-teal'
+                        : viewedEntries.includes(index)
+                        ? 'bg-gray-200 text-gray-700 border-gray-300 hover:bg-gray-300'
+                        : 'bg-gray-100 text-gray-500 border-gray-200 hover:bg-gray-200'
+                    }`}
+                  >
+                    {entry.year}
+                  </button>
+                ))}
+              </div>
             </div>
           </div>
         </div>
