@@ -84,72 +84,65 @@ const PhotoAlbumTimeline = () => {
         onComplete: () => {
           setCurrentPage(entryIndex);
           setIsTransitioning(false);
-          
-          // Update viewed entries
-          if (entryIndex > currentPage) {
-            // Moving forward - add current page to viewed entries
-            setViewedEntries(prev => {
-              if (!prev.includes(currentPage)) {
-                return [...prev, currentPage];
-              }
-              return prev;
-            });
-          } else if (entryIndex < currentPage) {
-            // Moving backward - remove entries after target
-            setViewedEntries(prev => prev.filter(idx => idx < entryIndex));
-          }
         }
       });
 
       const isMovingForward = entryIndex > currentPage;
       
       if (isMovingForward) {
-        // Moving forward - add to timeline
-        const currentViewedLength = viewedEntries.length;
-        const rowIndex = Math.floor(currentViewedLength / entriesPerRow);
-        const colIndex = currentViewedLength % entriesPerRow;
+        // Moving forward - move current entry to timeline position
+        const timelineEntries = [...viewedEntries, currentPage];
+        const positionIndex = timelineEntries.indexOf(currentPage);
         
-        const timelineX = colIndex * 400 - 350; // Position in timeline grid
-        const timelineY = rowIndex * 280 + 120; // Vertical spacing for timeline
+        // Calculate grid position (2 entries per row)
+        const rowIndex = Math.floor(positionIndex / 2);
+        const colIndex = positionIndex % 2;
         
-        // Move current entry to timeline position
+        const timelineX = colIndex * 380 - 320; // Horizontal spacing
+        const timelineY = rowIndex * 300 + 150; // Vertical spacing - increased for better separation
+        
+        // Animate current entry to timeline position
         tl.to(currentEntry, {
-          y: timelineY,
           x: timelineX,
-          scale: 0.4,
-          opacity: 0.8,
+          y: timelineY,
+          scale: 0.45,
+          opacity: 0.85,
           duration: 0.6,
           ease: "power2.out",
-          zIndex: currentViewedLength + 1
+          zIndex: positionIndex + 1
         })
-        // Bring in next entry from the right
+        // Bring in next entry
         .set(targetEntry, {
           x: 100,
           y: 0,
           scale: 1,
           opacity: 0,
-          zIndex: 25
+          zIndex: 30
         })
         .to(targetEntry, {
           x: 0,
           opacity: 1,
           duration: 0.5,
           ease: "power2.out"
-        }, "-=0.3");
+        }, "-=0.2");
+        
+        // Update viewed entries after animation
+        setViewedEntries(prev => [...prev, currentPage]);
+        
       } else {
-        // Moving backward - remove from timeline
-        // First, hide entries that come after the target
-        viewedEntries.forEach((viewedIndex) => {
-          if (viewedIndex >= entryIndex) {
-            const entryEl = entryRefs.current[viewedIndex];
-            if (entryEl && viewedIndex !== entryIndex) {
-              tl.to(entryEl, {
-                opacity: 0,
-                scale: 0.3,
-                duration: 0.3,
-                ease: "power2.in"
-              }, 0);
-            }
+        // Moving backward
+        const entriesToHide = viewedEntries.filter(idx => idx > entryIndex);
+        
+        // Hide entries that come after the target
+        entriesToHide.forEach((idx) => {
+          const entryEl = entryRefs.current[idx];
+          if (entryEl) {
+            tl.to(entryEl, {
+              opacity: 0,
+              scale: 0.3,
+              duration: 0.3,
+              ease: "power2.in"
+            }, 0);
           }
         });
         
@@ -160,13 +153,13 @@ const PhotoAlbumTimeline = () => {
           duration: 0.3,
           ease: "power2.in"
         })
-        // Bring back target entry
+        // Bring back target entry to center
         .set(targetEntry, {
           x: -100,
           y: 0,
           scale: 1,
           opacity: 0,
-          zIndex: 25
+          zIndex: 30
         })
         .to(targetEntry, {
           x: 0,
@@ -174,6 +167,9 @@ const PhotoAlbumTimeline = () => {
           duration: 0.4,
           ease: "power2.out"
         });
+        
+        // Update viewed entries
+        setViewedEntries(prev => prev.filter(idx => idx < entryIndex));
       }
     }
   };
@@ -223,7 +219,7 @@ const PhotoAlbumTimeline = () => {
               <div 
                 ref={containerRef}
                 className="relative overflow-visible"
-                style={{ minHeight: `${Math.max(700, Math.ceil(viewedEntries.length / entriesPerRow) * 280 + 600)}px` }}
+                style={{ minHeight: `${Math.max(700, Math.ceil(Math.max(viewedEntries.length, 4) / 2) * 300 + 700)}px` }}
               >
                 {timelineEntries.map((entry, index) => (
                   <div
