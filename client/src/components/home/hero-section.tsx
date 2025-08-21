@@ -4,6 +4,7 @@ import { Link } from "wouter";
 import { useState, useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import homeBgImage from "@assets/about-hero-bg.jpg";
+import { EmpoweredGirl } from "@/components/animations/empowerment-illustrations";
 
 const HeroSection = () => {
   const [isVideoModalOpen, setIsVideoModalOpen] = useState(false);
@@ -116,6 +117,11 @@ const HeroSection = () => {
               <p className="text-white mt-2">Watch our story</p>
             </div>
           </div>
+        </div>
+        
+        {/* Floating animated illustration */}
+        <div className="absolute bottom-4 right-4 md:bottom-8 md:right-8 opacity-80">
+          <EmpoweredGirl className="w-16 h-16 md:w-20 md:h-20" />
         </div>
       </div>
 

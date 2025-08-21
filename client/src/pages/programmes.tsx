@@ -7,6 +7,7 @@ import { Helmet } from 'react-helmet';
 import portrait1 from "@assets/portrait-4.jpg";
 import portrait2 from "@assets/portrait-6.jpg";
 import portrait7 from "@assets/portrait-featured.jpg";
+import { LearningGirl, SupportNetwork } from "@/components/animations/empowerment-illustrations";
 
 const Programmes = () => {
   return (
@@ -93,6 +94,9 @@ const Programmes = () => {
                     </div>
                   </div>
                 </div>
+                <div className="flex justify-center mb-4">
+                  <LearningGirl className="w-20 h-20" />
+                </div>
                 <h3 className="font-semibold text-lg mb-2">Active Learning</h3>
                 <p className="text-gray-600">
                   Through interactive sessions, girls learn to engage actively and share their thoughts openly.
@@ -121,6 +125,9 @@ const Programmes = () => {
                       </div>
                     </div>
                   </div>
+                </div>
+                <div className="flex justify-center mb-4">
+                  <SupportNetwork className="w-20 h-20" />
                 </div>
                 <h3 className="font-semibold text-lg mb-2">Peer Support</h3>
                 <p className="text-gray-600">
