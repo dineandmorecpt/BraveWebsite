@@ -16,6 +16,7 @@ import Events from "@/pages/events";
 import Blog from "@/pages/blog";
 import Team from "@/pages/team";
 import NotFound from "@/pages/not-found";
+import TestIllustration from "@/test-illustration";
 
 function App() {
   const [location] = useLocation();
@@ -49,6 +50,7 @@ function App() {
                 <Route path="/events" component={Events} />
                 <Route path="/blog" component={Blog} />
                 <Route path="/team" component={Team} />
+                <Route path="/test" component={TestIllustration} />
                 <Route component={NotFound} />
               </Switch>
             </PageTransitionWrapper>
