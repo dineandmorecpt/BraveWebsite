@@ -105,33 +105,11 @@ const AccomplishmentsSection = () => {
               </div>
             </div>
             
-            {/* Progress Dots */}
-            <div className="absolute bottom-6 left-1/2 transform -translate-x-1/2 flex space-x-2">
-              {accomplishments.map((_, index) => (
-                <button
-                  key={index}
-                  onClick={() => setCurrentSlide(index)}
-                  className={`w-3 h-3 rounded-full transition-all duration-300 ${
-                    index === currentSlide 
-                      ? 'bg-brave-teal scale-125' 
-                      : 'bg-gray-300 hover:bg-brave-teal-dark'
-                  }`}
-                />
-              ))}
-            </div>
+
           </div>
         </div>
         
-        {/* Static Grid Below (Optional - can be removed if you only want carousel) */}
-        <div className="grid md:grid-cols-3 gap-6">
-          {accomplishments.slice(0, 3).map((item, index) => (
-            <div key={index} className="bg-white rounded-xl shadow-lg hover:shadow-xl p-6 text-center transform hover:scale-105 transition-all duration-300 border border-gray-100 group">
-              <div className="text-3xl font-bold bg-gradient-to-r from-brave-teal to-brave-teal-dark bg-clip-text text-transparent mb-3 group-hover:scale-110 transition-transform">{item.number}</div>
-              <h3 className="text-lg font-semibold mb-2 font-montserrat text-brave-gray group-hover:text-brave-teal transition-colors">{item.title}</h3>
-              <p className="text-gray-600 text-sm group-hover:text-gray-700 transition-colors">{item.description}</p>
-            </div>
-          ))}
-        </div>
+
 
       </div>
     </div>
