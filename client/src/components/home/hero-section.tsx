@@ -95,33 +95,47 @@ const HeroSection = () => {
             <div ref={buttonsRef} className="flex flex-wrap justify-center gap-4">
               <Link href="/programmes">
                 <Button 
-                  className="bg-brave-teal hover:bg-brave-teal-dark text-white font-bold py-3 px-8 rounded transition-all"
+                  className="bg-brave-teal hover:bg-brave-teal-dark text-white font-bold py-3 px-8 rounded transition-all duration-300 transform hover:scale-105 hover:shadow-lg group relative overflow-hidden"
                 >
-                  Learn More
+                  <span className="relative z-10">Learn More</span>
+                  <div className="absolute inset-0 bg-gradient-to-r from-brave-teal-dark to-brave-teal opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 </Button>
               </Link>
               <Link href="/donate">
                 <Button 
                   variant="outline" 
-                  className="bg-transparent border-2 border-white text-white hover:bg-white hover:text-brave-teal font-bold py-3 px-8 rounded transition-all"
+                  className="bg-transparent border-2 border-white text-white hover:bg-white hover:text-brave-teal font-bold py-3 px-8 rounded transition-all duration-300 transform hover:scale-105 hover:shadow-lg group relative overflow-hidden"
                 >
-                  Get Involved
+                  <span className="relative z-10">Get Involved</span>
+                  <div className="absolute inset-0 bg-white opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 </Button>
               </Link>
             </div>
-            <div className="mt-12">
+            <div className="mt-12 relative">
               <button 
                 onClick={() => setIsVideoModalOpen(true)}
-                className="bg-white bg-opacity-20 hover:bg-opacity-30 rounded-full p-4 transition duration-300 text-white"
+                className="bg-white bg-opacity-20 hover:bg-opacity-30 rounded-full p-4 transition-all duration-300 text-white hover:scale-110 transform animate-pulse group"
+                style={{ animationDuration: '2s' }}
                 aria-label="Play video"
               >
-                <Play className="h-5 w-5" />
+                <Play className="h-5 w-5 group-hover:scale-125 transition-transform" />
               </button>
-              <p className="text-white mt-2">Watch our story</p>
+              <p className="text-white mt-2 animate-bounce" style={{ animationDuration: '3s' }}>Watch our story</p>
+              
+              {/* Floating decorative elements around video button */}
+              <div className="absolute -top-8 -left-8 w-3 h-3 bg-brave-orange rounded-full animate-ping opacity-50" style={{ animationDuration: '2s' }}></div>
+              <div className="absolute -bottom-6 -right-6 w-4 h-4 bg-brave-teal rounded-full animate-pulse opacity-40" style={{ animationDuration: '3s' }}></div>
+              <div className="absolute top-2 -right-12 w-2 h-2 bg-white rounded-full animate-bounce opacity-60" style={{ animationDuration: '2.5s' }}></div>
             </div>
           </div>
         </div>
         
+        {/* Enhanced floating background elements for more life */}
+        <div className="absolute top-1/4 left-1/4 w-4 h-4 bg-brave-orange rounded-full animate-ping opacity-20" style={{ animationDuration: '3s' }}></div>
+        <div className="absolute top-3/4 right-1/3 w-6 h-6 bg-brave-teal rounded-full animate-pulse opacity-30" style={{ animationDuration: '4s' }}></div>
+        <div className="absolute top-1/2 left-1/6 w-3 h-3 bg-white rounded-full animate-bounce opacity-40" style={{ animationDuration: '2.5s' }}></div>
+        <div className="absolute bottom-1/4 right-1/4 w-5 h-5 bg-brave-orange/30 rounded-full animate-pulse opacity-25" style={{ animationDuration: '5s' }}></div>
+        <div className="absolute top-1/3 right-1/6 w-2 h-2 bg-white rounded-full animate-ping opacity-30" style={{ animationDuration: '3.5s' }}></div>
 
       </div>
 
