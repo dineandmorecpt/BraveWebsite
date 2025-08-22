@@ -62,11 +62,11 @@ const PolaroidTimeline = () => {
       caption: 'THE BEGINNING'
     },
     {
-      year: '2016',
-      image: journey2012,
-      alt: 'BRAVE Mobile Studio 2016',
-      description: 'BRAVE Rock Girl wins With and For Girls Award, one of only 20 girl-led organisations across the world to receive this honour. First BRAVE Awards dinner hosted by GUILD helps purchase our BRAVE mobile studio. Third Road Trip to North West Province and fourth to Cederberg.',
-      caption: 'WINNERS'
+      year: '2012-2014',
+      image: journey2011,
+      alt: 'BRAVE Family Portrait Day',
+      description: 'BRAVE reaches 500+ girls through Rock Girl workshops, holiday camps & weekend programs. Safe Spaces Campaign installs 58 public benches around South Africa. BRAVE interviews UN Women head Phumzile Ngcuka-Mlambo. BRAVE hosts first-ever Family Portrait Day in Manenberg.',
+      caption: '500+ GIRLS REACHED'
     },
     {
       year: '2015',
@@ -76,11 +76,11 @@ const PolaroidTimeline = () => {
       caption: 'RESCUE MISSION'
     },
     {
-      year: '2012-2014',
-      image: journey2011,
-      alt: 'BRAVE Family Portrait Day',
-      description: 'BRAVE reaches 500+ girls through Rock Girl workshops, holiday camps & weekend programs. Safe Spaces Campaign installs 58 public benches around South Africa. BRAVE interviews UN Women head Phumzile Ngcuka-Mlambo. BRAVE hosts first-ever Family Portrait Day in Manenberg.',
-      caption: '500+ GIRLS REACHED'
+      year: '2016',
+      image: journey2012,
+      alt: 'BRAVE Mobile Studio 2016',
+      description: 'BRAVE Rock Girl wins With and For Girls Award, one of only 20 girl-led organisations across the world to receive this honour. First BRAVE Awards dinner hosted by GUILD helps purchase our BRAVE mobile studio. Third Road Trip to North West Province and fourth to Cederberg.',
+      caption: 'WINNERS'
     }
   ];
 
