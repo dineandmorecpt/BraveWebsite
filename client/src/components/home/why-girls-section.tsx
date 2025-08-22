@@ -10,69 +10,79 @@ const WhyGirlsSection = () => {
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-2 gap-12">
           <div className="relative group cursor-pointer">
-            {/* Animated illustration with overlay text on hover */}
-            <div className="relative flex justify-center mb-8">
-              <AnimatedIllustration 
-                src={empoweredWoman} 
-                alt="Empowered young woman" 
-                size="lg" 
-                animation="float"
-              />
-              
-              {/* Hover overlay with text content */}
-              <div className="absolute inset-0 bg-black bg-opacity-75 opacity-0 group-hover:opacity-100 transition-all duration-300 rounded-lg flex flex-col justify-center p-6 text-white">
-                <h3 className="text-xl font-bold mb-4 font-montserrat text-center">
-                  Why Focus on Girls?
-                </h3>
-                <p className="text-sm leading-relaxed mb-3 text-center">
-                  Girls and young women face unique challenges that require targeted support and advocacy. Research shows that investing in girls' education and leadership development creates ripple effects that benefit entire communities.
-                </p>
-                <p className="text-sm leading-relaxed text-center">
-                  When girls are empowered with education, leadership skills, and safe spaces to grow, they become powerful agents of change who lift up others around them.
-                </p>
+            {/* Flip card container */}
+            <div className="relative flex justify-center mb-8 h-80 perspective-1000">
+              <div className="relative w-full max-w-sm h-full transform-style-preserve-3d transition-transform duration-700 group-hover:rotate-y-180">
+                {/* Front side - Image */}
+                <div className="absolute inset-0 w-full h-full backface-hidden flex items-center justify-center">
+                  <AnimatedIllustration 
+                    src={empoweredWoman} 
+                    alt="Empowered young woman" 
+                    size="lg" 
+                    animation="float"
+                  />
+                </div>
+                
+                {/* Back side - Text content */}
+                <div className="absolute inset-0 w-full h-full backface-hidden rotate-y-180 bg-gradient-to-br from-brave-teal to-brave-teal-dark rounded-lg flex flex-col justify-center p-6 text-white shadow-xl">
+                  <h3 className="text-xl font-bold mb-4 font-montserrat text-center">
+                    Why Focus on Girls?
+                  </h3>
+                  <p className="text-sm leading-relaxed mb-3 text-center">
+                    Girls and young women face unique challenges that require targeted support and advocacy. Research shows that investing in girls' education and leadership development creates ripple effects that benefit entire communities.
+                  </p>
+                  <p className="text-sm leading-relaxed text-center">
+                    When girls are empowered with education, leadership skills, and safe spaces to grow, they become powerful agents of change who lift up others around them.
+                  </p>
+                </div>
               </div>
             </div>
             <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">
               Why Focus on Girls?
             </h2>
-            {/* Hidden text - only visible as hint */}
+            {/* Hint text */}
             <div className="text-center text-brave-teal font-medium italic">
-              Hover over the image to learn more
+              Hover over the image to flip and learn more
             </div>
           </div>
           
           <div className="relative group cursor-pointer">
-            {/* Animated illustration with overlay text on hover */}
-            <div className="relative flex justify-center mb-8">
-              <AnimatedIllustration 
-                src={dancingGirl} 
-                alt="Dancing girl celebrating" 
-                size="lg" 
-                animation="gentle-sway"
-              />
-              
-              {/* Hover overlay with text content */}
-              <div className="absolute inset-0 bg-black bg-opacity-75 opacity-0 group-hover:opacity-100 transition-all duration-300 rounded-lg flex flex-col justify-center p-6 text-white">
-                <h3 className="text-xl font-bold mb-4 font-montserrat text-center">
-                  Our Approach
-                </h3>
-                <p className="text-sm leading-relaxed mb-3 text-center">
-                  BRAVE Rock Girl takes a holistic approach to youth development, combining education, mentorship, and advocacy training to create confident, capable leaders.
-                </p>
-                <p className="text-sm leading-relaxed mb-3 text-center">
-                  Our programs are designed to meet young women where they are, providing culturally relevant support that addresses their specific needs and challenges.
-                </p>
-                <p className="text-sm leading-relaxed text-center">
-                  Through community partnerships and evidence-based practices, we create sustainable pathways to success for the young women we serve.
-                </p>
+            {/* Flip card container */}
+            <div className="relative flex justify-center mb-8 h-80 perspective-1000">
+              <div className="relative w-full max-w-sm h-full transform-style-preserve-3d transition-transform duration-700 group-hover:rotate-y-180">
+                {/* Front side - Image */}
+                <div className="absolute inset-0 w-full h-full backface-hidden flex items-center justify-center">
+                  <AnimatedIllustration 
+                    src={dancingGirl} 
+                    alt="Dancing girl celebrating" 
+                    size="lg" 
+                    animation="gentle-sway"
+                  />
+                </div>
+                
+                {/* Back side - Text content */}
+                <div className="absolute inset-0 w-full h-full backface-hidden rotate-y-180 bg-gradient-to-br from-brave-orange to-brave-teal rounded-lg flex flex-col justify-center p-6 text-white shadow-xl">
+                  <h3 className="text-xl font-bold mb-4 font-montserrat text-center">
+                    Our Approach
+                  </h3>
+                  <p className="text-sm leading-relaxed mb-3 text-center">
+                    BRAVE Rock Girl takes a holistic approach to youth development, combining education, mentorship, and advocacy training to create confident, capable leaders.
+                  </p>
+                  <p className="text-sm leading-relaxed mb-3 text-center">
+                    Our programs are designed to meet young women where they are, providing culturally relevant support that addresses their specific needs and challenges.
+                  </p>
+                  <p className="text-sm leading-relaxed text-center">
+                    Through community partnerships and evidence-based practices, we create sustainable pathways to success for the young women we serve.
+                  </p>
+                </div>
               </div>
             </div>
             <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">
               Our Approach
             </h2>
-            {/* Hidden text - only visible as hint */}
+            {/* Hint text */}
             <div className="text-center text-brave-teal font-medium italic">
-              Hover over the image to learn more
+              Hover over the image to flip and learn more
             </div>
           </div>
         </div>
