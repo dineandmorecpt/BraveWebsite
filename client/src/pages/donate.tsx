@@ -72,16 +72,22 @@ const Donate = () => {
                         <h3 className="text-xl font-bold font-montserrat text-brave-teal mb-4 text-center">EFT Bank Transfer</h3>
                         <div className="space-y-3 text-sm">
                           <div>
-                            <strong>Account Name:</strong> BRAVE Foundation
+                            <strong>Bank:</strong> Nedbank
                           </div>
                           <div>
-                            <strong>Bank:</strong> Standard Bank
+                            <strong>Branch:</strong> Sea Point
                           </div>
                           <div>
-                            <strong>Account Number:</strong> 123456789
+                            <strong>Account Name:</strong> Brave Rock Girl 168-667 NPO
                           </div>
                           <div>
-                            <strong>Branch Code:</strong> 051001
+                            <strong>Account Number:</strong> 120 8988 824
+                          </div>
+                          <div>
+                            <strong>Branch Code:</strong> 198765
+                          </div>
+                          <div>
+                            <strong>Swift Code:</strong> NEDSZAJJ
                           </div>
                           <div>
                             <strong>Reference:</strong> Your name + "Donation"
