@@ -1,6 +1,6 @@
 import { Helmet } from 'react-helmet';
 import { Button } from "@/components/ui/button";
-import { Heart, Gift, Users } from "lucide-react";
+import { Heart, Gift, Users, Monitor, Wallet } from "lucide-react";
 import donateBgImage from "@assets/donate-hero-bg.jpg";
 import portrait3 from "@assets/portrait-3.jpg";
 import portrait5 from "@assets/portrait-5.jpg";
@@ -43,6 +43,101 @@ const Donate = () => {
       <div className="py-16 bg-white">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
+            {/* Donation Options Section */}
+            <div className="mb-16">
+              <h2 className="text-3xl font-bold mb-12 font-montserrat text-brave-gray text-center">Choose Your Way to Give</h2>
+              
+              <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto mb-16">
+                {/* EFT Donation Card */}
+                <div className="group relative cursor-pointer perspective-1000">
+                  <div className="relative h-80 transform-style-preserve-3d transition-transform duration-500 group-hover:rotate-y-180">
+                    {/* Front side */}
+                    <div className="absolute inset-0 w-full h-full backface-hidden">
+                      <div className="h-full bg-gradient-to-br from-brave-teal to-brave-teal-dark rounded-2xl flex flex-col items-center justify-center text-white shadow-xl p-8">
+                        <div className="w-24 h-24 bg-white bg-opacity-20 rounded-full flex items-center justify-center mb-6">
+                          <Monitor className="h-12 w-12 text-white" />
+                        </div>
+                        <h3 className="text-2xl font-bold font-montserrat mb-4">EFT DONATION</h3>
+                        <p className="text-center text-lg opacity-90">Electronic bank transfer</p>
+                        <div className="mt-4 text-sm opacity-75">Hover to learn more</div>
+                      </div>
+                    </div>
+                    
+                    {/* Back side */}
+                    <div className="absolute inset-0 w-full h-full backface-hidden rotate-y-180">
+                      <div className="h-full bg-white border-2 border-brave-teal rounded-2xl flex flex-col justify-center p-8 shadow-xl">
+                        <h3 className="text-xl font-bold font-montserrat text-brave-teal mb-4 text-center">EFT Bank Transfer</h3>
+                        <div className="space-y-3 text-sm">
+                          <div>
+                            <strong>Account Name:</strong> BRAVE Foundation
+                          </div>
+                          <div>
+                            <strong>Bank:</strong> Standard Bank
+                          </div>
+                          <div>
+                            <strong>Account Number:</strong> 123456789
+                          </div>
+                          <div>
+                            <strong>Branch Code:</strong> 051001
+                          </div>
+                          <div>
+                            <strong>Reference:</strong> Your name + "Donation"
+                          </div>
+                        </div>
+                        <div className="mt-4 text-xs text-gray-600 text-center">
+                          Please email proof of payment to info@bravesa.org.za
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* In-Kind Donation Card */}
+                <div className="group relative cursor-pointer perspective-1000">
+                  <div className="relative h-80 transform-style-preserve-3d transition-transform duration-500 group-hover:rotate-y-180">
+                    {/* Front side */}
+                    <div className="absolute inset-0 w-full h-full backface-hidden">
+                      <div className="h-full bg-gradient-to-br from-brave-orange to-brave-teal rounded-2xl flex flex-col items-center justify-center text-white shadow-xl p-8">
+                        <div className="w-24 h-24 bg-white bg-opacity-20 rounded-full flex items-center justify-center mb-6">
+                          <Wallet className="h-12 w-12 text-white" />
+                        </div>
+                        <h3 className="text-2xl font-bold font-montserrat mb-4 text-center">MAKE AN IN KIND DONATION</h3>
+                        <p className="text-center text-lg opacity-90">Goods and services</p>
+                        <div className="mt-4 text-sm opacity-75">Hover to learn more</div>
+                      </div>
+                    </div>
+                    
+                    {/* Back side */}
+                    <div className="absolute inset-0 w-full h-full backface-hidden rotate-y-180">
+                      <div className="h-full bg-white border-2 border-brave-orange rounded-2xl flex flex-col justify-center p-8 shadow-xl">
+                        <h3 className="text-xl font-bold font-montserrat text-brave-orange mb-4 text-center">In-Kind Donations</h3>
+                        <div className="space-y-3 text-sm">
+                          <div>
+                            <strong>Educational Supplies:</strong> Books, stationery, laptops
+                          </div>
+                          <div>
+                            <strong>Program Materials:</strong> Art supplies, sports equipment
+                          </div>
+                          <div>
+                            <strong>Professional Services:</strong> Legal, accounting, counseling
+                          </div>
+                          <div>
+                            <strong>Transportation:</strong> Vehicle donations or fuel vouchers
+                          </div>
+                          <div>
+                            <strong>Venue Space:</strong> Meeting rooms, event spaces
+                          </div>
+                        </div>
+                        <div className="mt-4 text-xs text-gray-600 text-center">
+                          Contact us to discuss your in-kind contribution
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
             <div className="mb-12 text-center">
               <h2 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">How Your Donation Helps</h2>
               <p className="text-lg mb-6">
