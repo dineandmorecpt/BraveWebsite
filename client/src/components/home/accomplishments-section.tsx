@@ -132,14 +132,9 @@ const AccomplishmentsSection = () => {
                       </div>
                       
                       {/* Title */}
-                      <h3 className="text-sm font-bold mb-2 font-montserrat text-brave-gray group-hover:text-brave-teal transition-colors leading-tight">
+                      <h3 className="text-sm font-bold font-montserrat text-brave-gray group-hover:text-brave-teal transition-colors leading-tight">
                         {item.title}
                       </h3>
-                      
-                      {/* Year/Date */}
-                      <div className="text-xs text-brave-orange font-semibold">
-                        {['2019-2024', '2020-2024', '2021-2024', '2018-2024', '2020-2024', '2019-2024'][index]}
-                      </div>
                     </div>
                   </div>
                 </div>
