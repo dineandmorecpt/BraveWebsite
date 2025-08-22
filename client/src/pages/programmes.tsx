@@ -139,14 +139,7 @@ const Programmes = () => {
                     </div>
                   </div>
                 </div>
-                <div className="flex justify-center mb-4">
-                  <AnimatedIllustration 
-                    src={studyingGirls} 
-                    alt="Girls supporting each other in learning" 
-                    size="lg" 
-                    animation="pulse"
-                  />
-                </div>
+
                 <h3 className="font-semibold text-lg mb-2">Peer Support</h3>
                 <p className="text-gray-600">
                   Building strong friendships and support networks that extend beyond our programmes.
