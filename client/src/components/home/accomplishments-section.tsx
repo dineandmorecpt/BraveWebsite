@@ -67,66 +67,92 @@ const AccomplishmentsSection = () => {
       </div>
       
       <div className="container mx-auto px-4 relative">
-        <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center font-montserrat text-brave-gray relative">
-          Accomplishments
+        <h2 className="text-3xl md:text-4xl font-bold mb-16 text-center font-montserrat text-brave-gray relative">
+          Our Accomplishments
           <div className="absolute -bottom-3 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-gradient-to-r from-brave-teal via-brave-orange to-brave-teal rounded-full"></div>
         </h2>
         
-        {/* Carousel Slideshow */}
-        <div className="max-w-2xl mx-auto mb-16 relative">
-          <div className="relative h-96 bg-white rounded-2xl shadow-2xl overflow-hidden">
-            {/* Corner Frame Borders */}
-            <div className="absolute top-4 left-4 w-8 h-8 border-l-4 border-t-4 border-brave-orange rounded-tl-lg"></div>
-            <div className="absolute top-4 right-4 w-8 h-8 border-r-4 border-t-4 border-brave-orange rounded-tr-lg"></div>
-            <div className="absolute bottom-4 left-4 w-8 h-8 border-l-4 border-b-4 border-brave-orange rounded-bl-lg"></div>
-            <div className="absolute bottom-4 right-4 w-8 h-8 border-r-4 border-b-4 border-brave-orange rounded-br-lg"></div>
-            
-            {/* Slide Content with Vertical Sliding Effect */}
-            <div className="absolute inset-0 flex items-center justify-center overflow-hidden">
-              <div className="relative w-full h-full">
-                {accomplishments.map((item, index) => {
-                  const offset = index - currentSlide;
-                  const isVisible = Math.abs(offset) <= 1;
-                  
-                  return (
-                    <div
-                      key={index}
-                      className={`absolute inset-0 flex items-center justify-center transition-all duration-1000 ease-in-out ${
-                        isVisible ? 'opacity-100' : 'opacity-0'
-                      }`}
-                      style={{
-                        transform: `translateY(${offset * 100}%)`,
-                      }}
-                    >
-                      <div className="text-center p-8">
-                        {/* Icon Circle */}
-                        <div className={`w-32 h-32 mx-auto mb-8 bg-gradient-to-br ${item.bgGradient} rounded-full flex items-center justify-center shadow-lg transform transition-all duration-1000`}>
-                          <div className="text-5xl">{item.icon}</div>
-                        </div>
-                        
-                        {/* Content */}
-                        <div className="text-6xl font-bold bg-gradient-to-r from-brave-teal to-brave-teal-dark bg-clip-text text-transparent mb-4 font-montserrat">
-                          {item.number}
-                        </div>
-                        <h3 className="text-2xl font-bold mb-4 font-montserrat text-brave-gray">
-                          {item.title}
-                        </h3>
-                        <p className="text-gray-600 text-lg leading-relaxed max-w-lg mx-auto">
-                          {item.description}
-                        </p>
+        {/* Zigzag Timeline Layout */}
+        <div className="relative max-w-6xl mx-auto">
+          {/* SVG Curved Connecting Lines */}
+          <svg className="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid meet">
+            {/* Curved lines connecting accomplishments */}
+            <path d="M200,120 Q400,80 600,120" stroke="#FF8C42" strokeWidth="4" fill="none" opacity="0.8"/>
+            <path d="M600,120 Q800,160 1000,120" stroke="#FF8C42" strokeWidth="4" fill="none" opacity="0.8"/>
+            <path d="M1000,120 Q800,200 600,240" stroke="#FF8C42" strokeWidth="4" fill="none" opacity="0.8"/>
+            <path d="M600,240 Q400,280 200,240" stroke="#FF8C42" strokeWidth="4" fill="none" opacity="0.8"/>
+            <path d="M200,240 Q400,320 600,360" stroke="#FF8C42" strokeWidth="4" fill="none" opacity="0.8"/>
+            <path d="M600,360 Q800,400 1000,360" stroke="#FF8C42" strokeWidth="4" fill="none" opacity="0.8"/>
+          </svg>
+
+          {/* Accomplishment Items in Zigzag Pattern */}
+          <div className="relative z-10">
+            {accomplishments.map((item, index) => {
+              // Define positions for zigzag layout
+              const positions = [
+                { top: '10%', left: '10%' },      // Top left
+                { top: '5%', left: '50%' },       // Top center 
+                { top: '10%', right: '10%' },     // Top right
+                { top: '35%', right: '15%' },     // Mid right
+                { top: '30%', left: '10%' },      // Mid left
+                { top: '50%', left: '50%' }       // Bottom center
+              ];
+              
+              const position = positions[index] || positions[0];
+              const isLeft = position.left && (position.left === '10%' || position.left === '50%');
+              
+              return (
+                <div
+                  key={index}
+                  className={`absolute transform ${
+                    currentSlide === index ? 'scale-110 z-20' : 'scale-100 z-10'
+                  } transition-all duration-1000 ${
+                    currentSlide === index ? 'opacity-100' : 'opacity-70'
+                  }`}
+                  style={position}
+                >
+                  {/* Accomplishment Card */}
+                  <div className={`relative bg-white rounded-xl shadow-xl border-4 ${
+                    currentSlide === index ? 'border-brave-orange' : 'border-white'
+                  } transition-all duration-500 hover:shadow-2xl group cursor-pointer max-w-xs`}>
+                    
+                    {/* Red dot indicator */}
+                    <div className={`absolute -top-2 -right-2 w-6 h-6 bg-red-500 rounded-full border-2 border-white ${
+                      currentSlide === index ? 'animate-pulse' : ''
+                    }`}></div>
+                    
+                    <div className="p-6 text-center">
+                      {/* Icon */}
+                      <div className={`w-20 h-20 mx-auto mb-4 bg-gradient-to-br ${item.bgGradient} rounded-full flex items-center justify-center shadow-lg`}>
+                        <div className="text-3xl">{item.icon}</div>
+                      </div>
+                      
+                      {/* Stats */}
+                      <div className="text-4xl font-bold bg-gradient-to-r from-brave-teal to-brave-teal-dark bg-clip-text text-transparent mb-2 font-montserrat">
+                        {item.number}
+                      </div>
+                      
+                      {/* Title */}
+                      <h3 className="text-lg font-bold mb-2 font-montserrat text-brave-gray group-hover:text-brave-teal transition-colors">
+                        {item.title}
+                      </h3>
+                      
+                      {/* Description */}
+                      <p className="text-gray-600 text-sm leading-relaxed">
+                        {item.description}
+                      </p>
+                      
+                      {/* Year/Date */}
+                      <div className="mt-3 text-xs text-brave-orange font-semibold">
+                        {['2019-2024', '2020-2024', '2021-2024', '2018-2024', '2020-2024', '2019-2024'][index]}
                       </div>
                     </div>
-                  );
-                })}
-              </div>
-            </div>
-            
-
+                  </div>
+                </div>
+              );
+            })}
           </div>
         </div>
-        
-
-
       </div>
     </div>
   );
