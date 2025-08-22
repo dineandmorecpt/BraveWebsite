@@ -1,6 +1,8 @@
 import { Users, Shield, Award, Check, Heart, Target, Eye } from "lucide-react";
+import { useState, useEffect } from "react";
 
 const ValuesMandateSection = () => {
+  const [currentValue, setCurrentValue] = useState(0);
   const values = [
     {
       icon: <Users className="text-white text-2xl" />,
@@ -40,6 +42,15 @@ const ValuesMandateSection = () => {
     "Exposing girls to new experiences and people",
     "Supporting girls by building a sisterhood and supporting their needs"
   ];
+
+  // Auto-advance values every 4 seconds
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setCurrentValue((prev) => (prev + 1) % values.length);
+    }, 4000);
+
+    return () => clearInterval(timer);
+  }, [values.length]);
 
   return (
     <div className="py-16 bg-white">
@@ -90,11 +101,33 @@ const ValuesMandateSection = () => {
           
           <div className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
             {values.map((value, index) => (
-              <div key={index} className="bg-brave-light-gray p-6 rounded-lg shadow-md text-center">
-                <div className="w-16 h-16 mx-auto bg-brave-teal rounded-full flex items-center justify-center mb-4">
+              <div 
+                key={index} 
+                className={`relative bg-brave-light-gray p-6 rounded-lg shadow-md text-center transform transition-all duration-1000 ${
+                  currentValue === index 
+                    ? 'scale-105 shadow-xl border-2 border-brave-orange bg-white' 
+                    : 'scale-100 opacity-75 hover:opacity-90'
+                } cursor-pointer`}
+              >
+                {/* Active indicator dot */}
+                {currentValue === index && (
+                  <div className="absolute -top-2 -right-2 w-4 h-4 bg-red-500 rounded-full border-2 border-white animate-pulse"></div>
+                )}
+                
+                <div className={`w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4 transition-all duration-500 ${
+                  currentValue === index 
+                    ? 'bg-brave-orange scale-110' 
+                    : 'bg-brave-teal'
+                }`}>
                   {value.icon}
                 </div>
-                <h3 className="text-xl font-bold mb-3 font-montserrat text-brave-gray">{value.title}</h3>
+                <h3 className={`text-xl font-bold mb-3 font-montserrat transition-colors duration-500 ${
+                  currentValue === index 
+                    ? 'text-brave-orange' 
+                    : 'text-brave-gray'
+                }`}>
+                  {value.title}
+                </h3>
                 <p className="leading-relaxed">{value.description}</p>
               </div>
             ))}
