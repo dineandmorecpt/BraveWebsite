@@ -184,8 +184,73 @@ const Team = () => {
                   </p>
                 </div>
               </div>
+            </div>
+            
+            {/* Additional Core Team Members */}
+            <div className="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto mt-12">
+              {/* Katia Stipinovich */}
+              <div className="bg-white p-8 rounded-lg shadow-lg">
+                <div className="text-center mb-6">
+                  <img 
+                    src={katiaPhoto} 
+                    alt="Katia Stipinovich, Financial Assistant (Consultant)" 
+                    className="w-48 h-48 object-cover object-top rounded-full mx-auto mb-4 shadow-lg"
+                  />
+                  <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Katia Stipinovich</h3>
+                  <p className="text-lg font-semibold text-brave-teal">Financial Assistant (Consultant)</p>
+                </div>
+                
+                <div className="text-left">
+                  <p className="text-gray-700 leading-relaxed">
+                    Katia joined BRAVE at the end of 2019. She holds a CIMA Diploma in Management accounting and a BSC 
+                    in Economics and Mathematics from St. Lawrence University. Prior to working with BRAVE she worked 
+                    as an accountant and bookkeeper in the Property development, asset management and hospitality 
+                    industry for ten years. Outside of work, Katia enjoys exploring the various hiking trails Cape Town has to offer.
+                  </p>
+                </div>
+              </div>
               
-
+              {/* Tiffany Patterson */}
+              <div className="bg-white p-8 rounded-lg shadow-lg">
+                <div className="text-center mb-6">
+                  <div className="w-48 h-48 mx-auto mb-4 bg-brave-teal rounded-full flex items-center justify-center shadow-lg">
+                    <span className="text-white font-bold text-4xl">TP</span>
+                  </div>
+                  <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Tiffany Patterson</h3>
+                  <p className="text-lg font-semibold text-brave-teal">Social Worker</p>
+                </div>
+                
+                <div className="text-left">
+                  <p className="text-gray-700 leading-relaxed">
+                    My name is Tiffany Chante Patterson. I am a qualified Social Worker with a strong passion for youth 
+                    empowerment, education, and community development. I have experience supporting children, adolescents, 
+                    and families through psychosocial services, group facilitation, and outreach work. At BRAVE Rock Girl, 
+                    I am committed to creating safe, inclusive spaces where young people feel heard, supported, and inspired 
+                    to reach their full potential.
+                  </p>
+                </div>
+              </div>
+              
+              {/* Nadia Van Der Westhuizen */}
+              <div className="bg-white p-8 rounded-lg shadow-lg">
+                <div className="text-center mb-6">
+                  <div className="w-48 h-48 mx-auto mb-4 bg-brave-teal rounded-full flex items-center justify-center shadow-lg">
+                    <span className="text-white font-bold text-4xl">NV</span>
+                  </div>
+                  <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Nadia Van Der Westhuizen</h3>
+                  <p className="text-lg font-semibold text-brave-teal">Youth Fellow</p>
+                </div>
+                
+                <div className="text-left">
+                  <p className="text-gray-700 leading-relaxed">
+                    My name is Nadia Van Der Westhuizen. I am a Mental Health Facilitator at BRAVE Rock Girl. I aim to 
+                    create safe, supportive spaces where girls can find their voice, build inner strength, and make 
+                    empowered choices. Through creative and engaging workshops, I help young people navigate life's 
+                    challenges with confidence and compassion. I am committed to walking alongside the girls as they 
+                    grow into bold, BRAVE leaders of change.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
