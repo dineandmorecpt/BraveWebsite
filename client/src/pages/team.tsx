@@ -43,8 +43,12 @@ const Team = () => {
             <div className="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto">
               {/* India Baird */}
               <div className="bg-brave-light-gray p-8 rounded-lg text-center">
-                <div className="w-32 h-32 bg-brave-teal rounded-full flex items-center justify-center mx-auto mb-6">
-                  <span className="text-white text-4xl font-bold">IB</span>
+                <div className="w-32 h-32 mx-auto mb-6 rounded-full overflow-hidden shadow-lg">
+                  <img 
+                    src="/attached_assets/IMG_9907_1755854352035.jpeg" 
+                    alt="India Baird, Founder, Human Rights Lawyer and Activist" 
+                    className="w-full h-full object-cover object-center"
+                  />
                 </div>
                 <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">India Baird</h3>
                 <p className="text-lg font-semibold mb-4 text-brave-teal">Founder, Human Rights Lawyer and Activist</p>
