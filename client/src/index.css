@@ -73,6 +73,21 @@
   --ring: 240 4.9% 83.9%;
 }
 
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.8s ease-out forwards;
+}
+
 @layer base {
   * {
     @apply border-border;
@@ -355,5 +370,21 @@
       0 40px 0 #333,
       0 -40px 0 #333;
     opacity: 0.1;
+  }
+
+  /* Fade-in animation for carousel */
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(20px) scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.8s ease-out forwards;
   }
 }
