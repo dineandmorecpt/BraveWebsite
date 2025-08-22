@@ -35,15 +35,9 @@ const TestimonialsSection = () => {
 
   return (
     <div className="py-16 bg-white relative overflow-hidden">
-      {/* Enhanced decorative background elements with life */}
-      <div className="absolute top-10 right-10 w-40 h-40 bg-gradient-to-br from-brave-teal/5 to-transparent rounded-full blur-2xl animate-pulse" style={{ animationDuration: '6s' }}></div>
-      <div className="absolute bottom-20 left-20 w-32 h-32 bg-gradient-to-tr from-brave-orange/5 to-transparent rounded-full blur-xl animate-pulse" style={{ animationDuration: '4s' }}></div>
-      
-      {/* Floating story elements */}
-      <div className="absolute top-1/4 left-1/6 w-3 h-3 bg-brave-teal/30 rounded-full animate-ping" style={{ animationDuration: '2s' }}></div>
-      <div className="absolute bottom-1/3 right-1/6 w-5 h-5 bg-brave-orange/20 rounded-full animate-bounce" style={{ animationDuration: '3s' }}></div>
-      <div className="absolute top-2/3 left-1/4 w-4 h-4 bg-brave-teal/25 rounded-full animate-pulse" style={{ animationDuration: '2.5s' }}></div>
-      <div className="absolute top-1/2 right-1/3 w-2 h-2 bg-brave-orange/40 rounded-full animate-ping" style={{ animationDuration: '3.5s' }}></div>
+      {/* Decorative background elements */}
+      <div className="absolute top-10 right-10 w-40 h-40 bg-gradient-to-br from-brave-teal/5 to-transparent rounded-full blur-2xl"></div>
+      <div className="absolute bottom-20 left-20 w-32 h-32 bg-gradient-to-tr from-brave-orange/5 to-transparent rounded-full blur-xl"></div>
       
       <div className="container mx-auto px-4 relative">
         <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center font-montserrat text-brave-gray relative">

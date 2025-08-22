@@ -12,12 +12,10 @@ const ProgramsHighlightSection = () => {
 
   return (
     <div className="py-12 bg-gradient-to-r from-brave-teal via-brave-teal-dark to-brave-teal relative overflow-hidden">
-      {/* Enhanced decorative floating elements with varied animations */}
-      <div className="absolute top-4 left-10 w-16 h-16 bg-white/10 rounded-full blur-sm animate-pulse" style={{ animationDuration: '2s' }}></div>
-      <div className="absolute bottom-6 right-20 w-12 h-12 bg-brave-orange/20 rounded-full blur-sm animate-bounce" style={{ animationDuration: '3s' }}></div>
-      <div className="absolute top-1/2 left-1/4 w-8 h-8 bg-white/5 rounded-full blur-lg animate-ping" style={{ animationDuration: '4s' }}></div>
-      <div className="absolute top-3/4 right-1/3 w-6 h-6 bg-white/15 rounded-full blur-sm animate-pulse" style={{ animationDuration: '2.5s' }}></div>
-      <div className="absolute bottom-1/3 left-1/6 w-10 h-10 bg-brave-orange/15 rounded-full blur-md animate-bounce" style={{ animationDuration: '3.5s' }}></div>
+      {/* Decorative floating elements */}
+      <div className="absolute top-4 left-10 w-16 h-16 bg-white/10 rounded-full blur-sm animate-pulse"></div>
+      <div className="absolute bottom-6 right-20 w-12 h-12 bg-brave-orange/20 rounded-full blur-sm animate-pulse delay-1000"></div>
+      <div className="absolute top-1/2 left-1/4 w-8 h-8 bg-white/5 rounded-full blur-lg animate-pulse delay-500"></div>
       
       <div className="container mx-auto px-4 relative">
         <div className="flex flex-wrap justify-center gap-4">
