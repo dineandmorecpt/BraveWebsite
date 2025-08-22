@@ -1,4 +1,5 @@
 import { Helmet } from 'react-helmet';
+import { useState } from 'react';
 import { Button } from "@/components/ui/button";
 import { Heart, Gift, Users, Monitor, Wallet } from "lucide-react";
 import donateBgImage from "@assets/donate-hero-bg.jpg";
@@ -6,6 +7,8 @@ import portrait3 from "@assets/portrait-3.jpg";
 import portrait5 from "@assets/portrait-5.jpg";
 
 const Donate = () => {
+  const [flippedEft, setFlippedEft] = useState(false);
+  const [flippedInKind, setFlippedInKind] = useState(false);
   return (
     <>
       <Helmet>
@@ -49,8 +52,8 @@ const Donate = () => {
               
               <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto mb-16">
                 {/* EFT Donation Card */}
-                <div className="group relative cursor-pointer perspective-1000">
-                  <div className="relative h-80 transform-style-preserve-3d transition-transform duration-500 group-hover:rotate-y-180">
+                <div className="relative cursor-pointer perspective-1000" onClick={() => setFlippedEft(!flippedEft)}>
+                  <div className={`relative h-80 transform-style-preserve-3d transition-transform duration-700 ${flippedEft ? 'rotate-y-180' : ''}`}>
                     {/* Front side */}
                     <div className="absolute inset-0 w-full h-full backface-hidden">
                       <div className="h-full bg-gradient-to-br from-brave-teal to-brave-teal-dark rounded-2xl flex flex-col items-center justify-center text-white shadow-xl p-8">
@@ -59,7 +62,7 @@ const Donate = () => {
                         </div>
                         <h3 className="text-2xl font-bold font-montserrat mb-4">EFT DONATION</h3>
                         <p className="text-center text-lg opacity-90">Electronic bank transfer</p>
-                        <div className="mt-4 text-sm opacity-75">Hover to learn more</div>
+                        <div className="mt-4 text-sm opacity-75">Click to learn more</div>
                       </div>
                     </div>
                     
@@ -93,8 +96,8 @@ const Donate = () => {
                 </div>
 
                 {/* In-Kind Donation Card */}
-                <div className="group relative cursor-pointer perspective-1000">
-                  <div className="relative h-80 transform-style-preserve-3d transition-transform duration-500 group-hover:rotate-y-180">
+                <div className="relative cursor-pointer perspective-1000" onClick={() => setFlippedInKind(!flippedInKind)}>
+                  <div className={`relative h-80 transform-style-preserve-3d transition-transform duration-700 ${flippedInKind ? 'rotate-y-180' : ''}`}>
                     {/* Front side */}
                     <div className="absolute inset-0 w-full h-full backface-hidden">
                       <div className="h-full bg-gradient-to-br from-brave-orange to-brave-teal rounded-2xl flex flex-col items-center justify-center text-white shadow-xl p-8">
@@ -103,7 +106,7 @@ const Donate = () => {
                         </div>
                         <h3 className="text-2xl font-bold font-montserrat mb-4 text-center">MAKE AN IN KIND DONATION</h3>
                         <p className="text-center text-lg opacity-90">Goods and services</p>
-                        <div className="mt-4 text-sm opacity-75">Hover to learn more</div>
+                        <div className="mt-4 text-sm opacity-75">Click to learn more</div>
                       </div>
                     </div>
                     
