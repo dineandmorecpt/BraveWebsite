@@ -3,16 +3,20 @@ import { Button } from "@/components/ui/button";
 import AnimatedIllustration from "@/components/common/animated-illustration";
 import empoweredWoman from "@assets/generated_images/Empowered_young_African_woman_69ac71d9.png";
 import dancingGirl from "@assets/generated_images/Dancing_girl_celebration_illustration_f53ac5cd.png";
+import { useState } from "react";
 
 const WhyGirlsSection = () => {
+  const [flippedCard1, setFlippedCard1] = useState(false);
+  const [flippedCard2, setFlippedCard2] = useState(false);
+
   return (
     <div className="py-16 bg-brave-light-gray">
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-2 gap-12">
-          <div className="relative group cursor-pointer">
+          <div className="relative cursor-pointer">
             {/* Flip card container */}
-            <div className="relative flex justify-center mb-8 h-80 perspective-1000">
-              <div className="relative w-full max-w-sm h-full transform-style-preserve-3d transition-transform duration-700 group-hover:rotate-y-180">
+            <div className="relative flex justify-center mb-8 h-80 perspective-1000" onClick={() => setFlippedCard1(!flippedCard1)}>
+              <div className={`relative w-full max-w-sm h-full transform-style-preserve-3d transition-transform duration-700 ${flippedCard1 ? 'rotate-y-180' : ''}`}>
                 {/* Front side - Image */}
                 <div className="absolute inset-0 w-full h-full backface-hidden flex items-center justify-center">
                   <AnimatedIllustration 
@@ -42,14 +46,14 @@ const WhyGirlsSection = () => {
             </h2>
             {/* Hint text */}
             <div className="text-center text-brave-teal font-medium italic">
-              Hover over the image to flip and learn more
+              Click on the image to flip and learn more
             </div>
           </div>
           
-          <div className="relative group cursor-pointer">
+          <div className="relative cursor-pointer">
             {/* Flip card container */}
-            <div className="relative flex justify-center mb-8 h-80 perspective-1000">
-              <div className="relative w-full max-w-sm h-full transform-style-preserve-3d transition-transform duration-700 group-hover:rotate-y-180">
+            <div className="relative flex justify-center mb-8 h-80 perspective-1000" onClick={() => setFlippedCard2(!flippedCard2)}>
+              <div className={`relative w-full max-w-sm h-full transform-style-preserve-3d transition-transform duration-700 ${flippedCard2 ? 'rotate-y-180' : ''}`}>
                 {/* Front side - Image */}
                 <div className="absolute inset-0 w-full h-full backface-hidden flex items-center justify-center">
                   <AnimatedIllustration 
@@ -82,7 +86,7 @@ const WhyGirlsSection = () => {
             </h2>
             {/* Hint text */}
             <div className="text-center text-brave-teal font-medium italic">
-              Hover over the image to flip and learn more
+              Click on the image to flip and learn more
             </div>
           </div>
         </div>
