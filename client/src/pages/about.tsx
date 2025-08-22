@@ -2,7 +2,7 @@ import AboutHeroSection from "@/components/about/about-hero-section";
 import OriginStorySection from "@/components/about/origin-story-section";
 import BraveTodaySection from "@/components/about/brave-today-section";
 import ValuesMandateSection from "@/components/about/values-mandate-section";
-import PhotoAlbumTimeline from "@/components/about/photo-album-timeline";
+import PolaroidTimeline from "@/components/about/polaroid-timeline";
 import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
 import AnimatedIllustration from "@/components/common/animated-illustration";
 import { Helmet } from 'react-helmet';
@@ -89,7 +89,7 @@ const About = () => {
         </div>
         
         {/* BRAVE Journey Photo Album Timeline Section */}
-        <PhotoAlbumTimeline />
+        <PolaroidTimeline />
         
         {/* Becoming Girl-Led Section */}
         <div className="py-16 bg-white">
