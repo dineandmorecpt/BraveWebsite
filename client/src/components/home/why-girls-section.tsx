@@ -15,8 +15,8 @@ const WhyGirlsSection = () => {
         <div className="grid md:grid-cols-2 gap-12">
           <div className="relative cursor-pointer">
             {/* Flip card container */}
-            <div className="relative flex justify-center mb-8 h-80 perspective-1000" onClick={() => setFlippedCard1(!flippedCard1)}>
-              <div className={`relative w-full max-w-sm h-full transform-style-preserve-3d transition-transform duration-700 ${flippedCard1 ? 'rotate-y-180' : ''}`}>
+            <div className="relative flex justify-center mb-8 h-96 perspective-1000" onClick={() => setFlippedCard1(!flippedCard1)}>
+              <div className={`relative w-full max-w-md h-full transform-style-preserve-3d transition-transform duration-700 ${flippedCard1 ? 'rotate-y-180' : ''}`}>
                 {/* Front side - Image */}
                 <div className="absolute inset-0 w-full h-full backface-hidden flex items-center justify-center">
                   <AnimatedIllustration 
@@ -24,6 +24,7 @@ const WhyGirlsSection = () => {
                     alt="Empowered young woman" 
                     size="lg" 
                     animation="float"
+                    className="transform scale-125"
                   />
                 </div>
                 
@@ -52,8 +53,8 @@ const WhyGirlsSection = () => {
           
           <div className="relative cursor-pointer">
             {/* Flip card container */}
-            <div className="relative flex justify-center mb-8 h-80 perspective-1000" onClick={() => setFlippedCard2(!flippedCard2)}>
-              <div className={`relative w-full max-w-sm h-full transform-style-preserve-3d transition-transform duration-700 ${flippedCard2 ? 'rotate-y-180' : ''}`}>
+            <div className="relative flex justify-center mb-8 h-96 perspective-1000" onClick={() => setFlippedCard2(!flippedCard2)}>
+              <div className={`relative w-full max-w-md h-full transform-style-preserve-3d transition-transform duration-700 ${flippedCard2 ? 'rotate-y-180' : ''}`}>
                 {/* Front side - Image */}
                 <div className="absolute inset-0 w-full h-full backface-hidden flex items-center justify-center">
                   <AnimatedIllustration 
@@ -61,6 +62,7 @@ const WhyGirlsSection = () => {
                     alt="Dancing girl celebrating" 
                     size="lg" 
                     animation="gentle-sway"
+                    className="transform scale-125"
                   />
                 </div>
                 
