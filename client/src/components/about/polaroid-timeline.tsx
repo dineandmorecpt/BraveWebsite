@@ -2,15 +2,15 @@ import { useState, useEffect, useRef } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { gsap } from 'gsap';
 
-// Timeline data remains the same
-import katiaPic from '@assets/katia-stipinovich.jpg';
-import dominiquePic from '@assets/dominique-fortune-new.jpg';
-import kellyPic from '@assets/kelly-petersen.jpg';
-import alexisPic from '@assets/alexis-brown.jpg';
-import dancePic from '@assets/dance-club-1.jpg';
-import microPic from '@assets/microadventure-1.jpg';
-import radicalPic from '@assets/radical-meetup-1.jpg';
-import impactPic from '@assets/group-portrait.jpg';
+// Original BRAVE journey images using direct paths
+const journey2022 = "/attached_assets/IMG_1476_1754904869466.JPG";
+const journey2019 = "/attached_assets/Awards Day-2_1754914116103.jpg";
+const journey2016 = "/attached_assets/microadventure-1.jpg";
+const journey2014 = "/attached_assets/Awards Day_1754042182630.jpg";
+const journey2012 = "/attached_assets/microadventure-2.jpg";
+const journey2011b = "/attached_assets/Radical Meet Up_1754040596418.JPG";
+const journey2011 = "/attached_assets/group-portrait.jpg";
+const journeyToday = "/attached_assets/portrait-featured.jpg";
 
 interface TimelineEntry {
   year: string;
@@ -28,59 +28,59 @@ const PolaroidTimeline = () => {
   const timelineEntries: TimelineEntry[] = [
     {
       year: '2022-2024',
-      image: katiaPic,
-      alt: 'BRAVE participants in leadership development',
-      description: 'BRAVE Rock Girl continues to expand its leadership programs, with over 300 young women participating in various workshops and mentorship programs.',
+      image: journey2022,
+      alt: 'BRAVE Global Representation 2022-2024',
+      description: 'Our Senior Leaders represented BRAVE internationally, from Sierra Leone to Los Angeles. We expanded our scholarship programs and welcomed new interns. India Baird ran 646km to raise funds for BRAVE, showcasing our continued commitment to empowering girls through education and leadership.',
       caption: 'CROSSING BORDERS!'
     },
     {
       year: '2019-2021',
-      image: dominiquePic,
-      alt: 'Virtual engagement during COVID',
-      description: 'During the pandemic, BRAVE adapted to virtual platforms, ensuring continuous support and engagement with participants through online workshops and digital mentoring.',
-      caption: 'ADAPTING TOGETHER'
+      image: journey2019,
+      alt: 'BRAVE Awards Day celebration 2019-2021',
+      description: 'BRAVE\'s seventh road trip took place in Kenya, partnering with Samburu Girls Foundation. We transitioned to become truly girl-led, with co-founder India Baird stepping down as director. During COVID, we provided care packages for families and celebrated our 10th anniversary with the film "Staying BRAVE".',
+      caption: 'STAYING BRAVE'
     },
     {
-      year: '2016-2018',
-      image: kellyPic,
-      alt: 'Community partnerships and growth',
-      description: 'BRAVE established key partnerships with local schools and community organizations, expanding reach and creating sustainable support networks.',
+      year: '2018',
+      image: journey2016,
+      alt: 'BRAVE Road Trip 2018',
+      description: 'First BRAVE Road Trips across borders & oceans, connecting girls from South Africa, Tanzania, and the US to inspire political participation and advocate for girls. BRAVE partners with Singita to host first-ever all-woman run across Serengeti to empower and support girl leaders.',
+      caption: 'ROAD TRIPS'
+    },
+    {
+      year: '2017',
+      image: journey2014,
+      alt: 'BRAVE Awards 2017',
+      description: 'First BRAVE girls graduate high school! BRAVE writes weekly column for the Cape Times. BRAVE speaks at Cons Lab in Cape Town, challenging conservationists to provide more opportunities for girls. Black Mambas inspire girls at 2nd annual BRAVE awards dinner.',
+      caption: 'FIRST GRADUATES'
+    },
+    {
+      year: '2016',
+      image: journey2012,
+      alt: 'BRAVE Mobile Studio 2016',
+      description: 'BRAVE Rock Girl wins With and For Girls Award, one of only 20 girl-led organisations across the world to receive this honour. First BRAVE Awards dinner hosted by GUILD helps purchase our BRAVE mobile studio. Third Road Trip to North West Province and fourth to Cederberg.',
       caption: 'WINNERS'
     },
     {
-      year: '2014-2015',
-      image: alexisPic,
-      alt: 'Program development and recognition',
-      description: 'The foundation formally structured its programs and received recognition for innovative youth development approaches in South Africa.',
-      caption: 'BUILDING FOUNDATIONS'
+      year: '2015',
+      image: journey2011b,
+      alt: 'BRAVE Road Trip 2015',
+      description: 'First BRAVE Rock Girl Road Trip rescues 18 girls from gang war and takes them thousands of kilometres to Eastern Cape to document lives of girls. BRAVE Rock Girl partners with Open Society Foundation & Children\'s Radio Foundation to create radio programming.',
+      caption: 'RESCUE MISSION'
     },
     {
       year: '2012-2014',
-      image: dancePic,
-      alt: 'First dance and creative expression programs',
-      description: 'BRAVE introduced creative arts programs including dance and music, recognizing the importance of creative expression in youth development.',
+      image: journey2011,
+      alt: 'BRAVE Family Portrait Day',
+      description: 'BRAVE reaches 500+ girls through Rock Girl workshops, holiday camps & weekend programs. Safe Spaces Campaign installs 58 public benches around South Africa. BRAVE interviews UN Women head Phumzile Ngcuka-Mlambo. BRAVE hosts first-ever Family Portrait Day in Manenberg.',
       caption: '500+ GIRLS REACHED'
     },
     {
-      year: '2011-2012',
-      image: microPic,
-      alt: 'Early adventure-based learning',
-      description: 'The foundation began incorporating outdoor education and adventure-based learning as core components of personal development.',
-      caption: 'ADVENTURE LEARNING'
-    },
-    {
       year: '2011',
-      image: radicalPic,
-      alt: 'First community gatherings',
-      description: 'BRAVE Rock Girl founded at Red River Primary School by 10 year old girls who want to make their school & community safe. First Safe Space bench designed and installed at the school.',
+      image: journeyToday,
+      alt: 'BRAVE Founded 2011',
+      description: 'BRAVE Rock Girl founded at Red River Primary School by 10 year old girls who want to make their school & community safer. First Safe Space bench designed and installed at the school & showcased at Design Indaba Expo 2011. First fundraiser helps install another five Safe Space benches.',
       caption: 'THE BEGINNING'
-    },
-    {
-      year: 'TODAY',
-      image: impactPic,
-      alt: 'Current BRAVE impact and community',
-      description: 'Today, BRAVE continues to empower hundreds of young women across Cape Town, with alumni becoming community leaders and advocates.',
-      caption: 'OUR LEGACY'
     }
   ];
 
