@@ -81,27 +81,43 @@ const AccomplishmentsSection = () => {
             <div className="absolute bottom-4 left-4 w-8 h-8 border-l-4 border-b-4 border-brave-orange rounded-bl-lg"></div>
             <div className="absolute bottom-4 right-4 w-8 h-8 border-r-4 border-b-4 border-brave-orange rounded-br-lg"></div>
             
-            {/* Slide Content */}
-            <div className="absolute inset-0 flex items-center justify-center">
-              <div 
-                key={currentSlide}
-                className="text-center p-8 animate-fade-in"
-              >
-                {/* Icon Circle */}
-                <div className={`w-32 h-32 mx-auto mb-8 bg-gradient-to-br ${accomplishments[currentSlide].bgGradient} rounded-full flex items-center justify-center shadow-lg transform transition-all duration-1000`}>
-                  <div className="text-5xl">{accomplishments[currentSlide].icon}</div>
-                </div>
-                
-                {/* Content */}
-                <div className="text-6xl font-bold bg-gradient-to-r from-brave-teal to-brave-teal-dark bg-clip-text text-transparent mb-4 font-montserrat">
-                  {accomplishments[currentSlide].number}
-                </div>
-                <h3 className="text-2xl font-bold mb-4 font-montserrat text-brave-gray">
-                  {accomplishments[currentSlide].title}
-                </h3>
-                <p className="text-gray-600 text-lg leading-relaxed max-w-lg mx-auto">
-                  {accomplishments[currentSlide].description}
-                </p>
+            {/* Slide Content with Vertical Sliding Effect */}
+            <div className="absolute inset-0 flex items-center justify-center overflow-hidden">
+              <div className="relative w-full h-full">
+                {accomplishments.map((item, index) => {
+                  const offset = index - currentSlide;
+                  const isVisible = Math.abs(offset) <= 1;
+                  
+                  return (
+                    <div
+                      key={index}
+                      className={`absolute inset-0 flex items-center justify-center transition-all duration-1000 ease-in-out ${
+                        isVisible ? 'opacity-100' : 'opacity-0'
+                      }`}
+                      style={{
+                        transform: `translateY(${offset * 100}%)`,
+                      }}
+                    >
+                      <div className="text-center p-8">
+                        {/* Icon Circle */}
+                        <div className={`w-32 h-32 mx-auto mb-8 bg-gradient-to-br ${item.bgGradient} rounded-full flex items-center justify-center shadow-lg transform transition-all duration-1000`}>
+                          <div className="text-5xl">{item.icon}</div>
+                        </div>
+                        
+                        {/* Content */}
+                        <div className="text-6xl font-bold bg-gradient-to-r from-brave-teal to-brave-teal-dark bg-clip-text text-transparent mb-4 font-montserrat">
+                          {item.number}
+                        </div>
+                        <h3 className="text-2xl font-bold mb-4 font-montserrat text-brave-gray">
+                          {item.title}
+                        </h3>
+                        <p className="text-gray-600 text-lg leading-relaxed max-w-lg mx-auto">
+                          {item.description}
+                        </p>
+                      </div>
+                    </div>
+                  );
+                })}
               </div>
             </div>
             
