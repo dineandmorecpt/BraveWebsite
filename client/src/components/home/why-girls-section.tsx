@@ -41,7 +41,7 @@ const WhyGirlsSection = () => {
                 </div>
               </div>
             </div>
-            <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">
+            <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray text-center">
               Why Focus on Girls?
             </h2>
             {/* Hint text */}
@@ -81,7 +81,7 @@ const WhyGirlsSection = () => {
                 </div>
               </div>
             </div>
-            <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">
+            <h2 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray text-center">
               Our Approach
             </h2>
             {/* Hint text */}
