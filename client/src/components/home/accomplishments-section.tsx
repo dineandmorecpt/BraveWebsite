@@ -33,32 +33,41 @@ const AccomplishmentsSection = () => {
   ];
 
   return (
-    <div className="py-16 bg-brave-light-gray">
-      <div className="container mx-auto px-4">
-        <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center font-montserrat text-brave-gray">
+    <div className="py-16 bg-gradient-to-br from-brave-light-gray to-gray-100 relative overflow-hidden">
+      {/* Decorative background pattern */}
+      <div className="absolute inset-0 opacity-5">
+        <div className="absolute top-20 left-20 w-32 h-32 border-2 border-brave-teal rounded-full"></div>
+        <div className="absolute bottom-32 right-32 w-24 h-24 border-2 border-brave-orange rounded-full"></div>
+        <div className="absolute top-1/2 left-1/3 w-16 h-16 border border-brave-teal rotate-45"></div>
+      </div>
+      
+      <div className="container mx-auto px-4 relative">
+        <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center font-montserrat text-brave-gray relative">
           Accomplishments
+          <div className="absolute -bottom-3 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-gradient-to-r from-brave-teal via-brave-orange to-brave-teal rounded-full"></div>
         </h2>
         
         <div className="grid md:grid-cols-3 gap-6 mb-12">
           {accomplishments.slice(0, 3).map((item, index) => (
-            <div key={index} className="bg-white rounded-lg shadow-md p-8 text-center">
-              <div className="text-5xl font-bold text-brave-teal mb-4">{item.number}</div>
-              <h3 className="text-xl font-semibold mb-4 font-montserrat">{item.title}</h3>
-              <p>{item.description}</p>
+            <div key={index} className="bg-white rounded-xl shadow-lg hover:shadow-xl p-8 text-center transform hover:scale-105 transition-all duration-300 border border-gray-100 group">
+              <div className="text-5xl font-bold bg-gradient-to-r from-brave-teal to-brave-teal-dark bg-clip-text text-transparent mb-4 group-hover:scale-110 transition-transform">{item.number}</div>
+              <h3 className="text-xl font-semibold mb-4 font-montserrat text-brave-gray group-hover:text-brave-teal transition-colors">{item.title}</h3>
+              <p className="text-gray-600 group-hover:text-gray-700 transition-colors">{item.description}</p>
+              <div className="absolute -top-1 -right-1 w-6 h-6 bg-gradient-to-br from-brave-orange to-brave-teal rounded-full opacity-0 group-hover:opacity-100 transition-opacity"></div>
             </div>
           ))}
         </div>
         
         <div className="grid md:grid-cols-3 gap-6">
           {accomplishments.slice(3).map((item, index) => (
-            <div key={index} className="bg-white rounded-lg shadow-md p-8 text-center">
-              <div className="text-5xl font-bold text-brave-teal mb-4">{item.number}</div>
-              <h3 className="text-xl font-semibold mb-4 font-montserrat">{item.title}</h3>
-              <p>{item.description}</p>
+            <div key={index} className="bg-white rounded-xl shadow-lg hover:shadow-xl p-8 text-center transform hover:scale-105 transition-all duration-300 border border-gray-100 group">
+              <div className="text-5xl font-bold bg-gradient-to-r from-brave-teal to-brave-teal-dark bg-clip-text text-transparent mb-4 group-hover:scale-110 transition-transform">{item.number}</div>
+              <h3 className="text-xl font-semibold mb-4 font-montserrat text-brave-gray group-hover:text-brave-teal transition-colors">{item.title}</h3>
+              <p className="text-gray-600 group-hover:text-gray-700 transition-colors">{item.description}</p>
+              <div className="absolute -top-1 -right-1 w-6 h-6 bg-gradient-to-br from-brave-orange to-brave-teal rounded-full opacity-0 group-hover:opacity-100 transition-opacity"></div>
             </div>
           ))}
         </div>
-
 
       </div>
     </div>

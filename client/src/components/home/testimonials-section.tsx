@@ -34,41 +34,52 @@ const TestimonialsSection = () => {
   const [activeIndex, setActiveIndex] = useState(0);
 
   return (
-    <div className="py-16 bg-white">
-      <div className="container mx-auto px-4">
-        <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center font-montserrat text-brave-gray">
+    <div className="py-16 bg-white relative overflow-hidden">
+      {/* Decorative background elements */}
+      <div className="absolute top-10 right-10 w-40 h-40 bg-gradient-to-br from-brave-teal/5 to-transparent rounded-full blur-2xl"></div>
+      <div className="absolute bottom-20 left-20 w-32 h-32 bg-gradient-to-tr from-brave-orange/5 to-transparent rounded-full blur-xl"></div>
+      
+      <div className="container mx-auto px-4 relative">
+        <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center font-montserrat text-brave-gray relative">
           What the Girls Say
+          <div className="absolute -bottom-3 left-1/2 transform -translate-x-1/2 w-20 h-1 bg-gradient-to-r from-brave-teal to-brave-orange rounded-full"></div>
         </h2>
         
-        <div className="max-w-4xl mx-auto bg-brave-light-gray rounded-lg p-10 relative shadow-md">
-          <div className="text-6xl text-brave-teal absolute top-4 left-6 opacity-25">
+        <div className="max-w-4xl mx-auto bg-gradient-to-r from-brave-light-gray to-gray-50 rounded-2xl p-10 relative shadow-xl hover:shadow-2xl transition-all duration-300 border border-gray-100">
+          <div className="text-6xl text-brave-teal absolute top-4 left-6 opacity-20">
             <QuoteIcon size={48} />
           </div>
+          <div className="absolute top-4 right-6 w-8 h-8 bg-gradient-to-br from-brave-orange to-brave-teal rounded-full opacity-20"></div>
           <div className="relative z-10">
-            <p className="text-xl italic mb-6">
+            <p className="text-xl italic mb-6 text-gray-700 leading-relaxed">
               {testimonials[activeIndex].content}
             </p>
             <div className="flex items-center">
-              <LazyImage 
-                src={testimonials[activeIndex].image} 
-                alt={`${testimonials[activeIndex].name} testimonial`} 
-                className="w-16 h-16 rounded-full object-cover object-top mr-4"
-                placeholderClassName="w-16 h-16 rounded-full bg-gray-200 animate-pulse mr-4"
-              />
+              <div className="relative">
+                <LazyImage 
+                  src={testimonials[activeIndex].image} 
+                  alt={`${testimonials[activeIndex].name} testimonial`} 
+                  className="w-16 h-16 rounded-full object-cover object-top mr-4 ring-2 ring-brave-teal/20"
+                  placeholderClassName="w-16 h-16 rounded-full bg-gray-200 animate-pulse mr-4"
+                />
+                <div className="absolute -bottom-1 -right-2 w-6 h-6 bg-gradient-to-br from-brave-teal to-brave-orange rounded-full ring-2 ring-white"></div>
+              </div>
               <div>
-                <p className="font-bold">{testimonials[activeIndex].name}</p>
-                <p className="text-sm">{testimonials[activeIndex].role}</p>
+                <p className="font-bold text-brave-gray">{testimonials[activeIndex].name}</p>
+                <p className="text-sm text-brave-teal font-medium">{testimonials[activeIndex].role}</p>
               </div>
             </div>
           </div>
         </div>
         
-        <div className="flex justify-center mt-8">
+        <div className="flex justify-center mt-8 space-x-2">
           {testimonials.map((_, index) => (
             <button
               key={index}
-              className={`w-3 h-3 rounded-full mx-1 transition-colors duration-300 ${
-                index === activeIndex ? 'bg-brave-teal' : 'bg-gray-300 hover:bg-brave-teal-dark'
+              className={`w-4 h-4 rounded-full transition-all duration-300 transform ${
+                index === activeIndex 
+                  ? 'bg-brave-teal scale-125 shadow-lg' 
+                  : 'bg-gray-300 hover:bg-brave-teal-dark hover:scale-110'
               }`}
               onClick={() => setActiveIndex(index)}
               aria-label={`View testimonial ${index + 1}`}
