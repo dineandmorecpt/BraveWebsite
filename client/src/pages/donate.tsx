@@ -2,14 +2,9 @@ import { Helmet } from 'react-helmet';
 import { useState } from 'react';
 import { Button } from "@/components/ui/button";
 import { Heart, Gift, Users, Monitor, Wallet } from "lucide-react";
-import AnimatedIllustration from "@/components/common/animated-illustration";
 import donateBgImage from "@assets/donate-hero-bg.jpg";
 import portrait3 from "@assets/portrait-3.jpg";
 import portrait5 from "@assets/portrait-5.jpg";
-
-// BRAVE impact photos
-import impactStory from "@assets/portrait-1.jpg";
-import communitySupport from "@assets/group-portrait.jpg";
 
 const Donate = () => {
   const [flippedEft, setFlippedEft] = useState(false);

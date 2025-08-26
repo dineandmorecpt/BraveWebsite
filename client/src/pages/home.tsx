@@ -7,14 +7,7 @@ import TestimonialsSection from "@/components/home/testimonials-section";
 import ImagePreloader from "@/components/ui/image-preloader";
 import GSAPSection from "@/components/ui/gsap-section";
 import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
-import AnimatedIllustration from "@/components/common/animated-illustration";
 import { Helmet } from 'react-helmet';
-
-// Import authentic BRAVE photos
-import radicalMeetup from "@assets/radical-meetup-1.jpg";
-import danceClub from "@assets/dance-club-1.jpg";
-import microadventure from "@assets/microadventure-1.jpg";
-import confidenceImg from "@assets/portrait-featured.jpg";
 
 const Home = () => {
   // Preload images that will be used in below-the-fold sections
@@ -38,57 +31,22 @@ const Home = () => {
         <meta property="og:url" content="https://brave-foundation.org" />
       </Helmet>
       <ImagePreloader images={imagesToPreload} />
-      <div className="relative">
-        <HeroSection />
+      <PageTransitionWrapper location="/">
+        <GSAPSection animationType="fadeUp">
+          <HeroSection />
+        </GSAPSection>
         
-        {/* Animated BRAVE photos throughout the page */}
-        <div className="absolute top-[100vh] right-8 hidden xl:block">
-          <AnimatedIllustration 
-            src={confidenceImg} 
-            alt="BRAVE girl showing confidence and empowerment" 
-            size="sm" 
-            animation="float"
-          />
-        </div>
-        
-        <GSAPSection animationType="fadeUp" stagger={0.2}>
+        <GSAPSection animationType="slideUp" delay={0.1}>
           <WhoWeServeSection />
         </GSAPSection>
         
-        <div className="absolute top-[150vh] left-8 hidden xl:block">
-          <AnimatedIllustration 
-            src={radicalMeetup} 
-            alt="BRAVE Radical Meet-Up session" 
-            size="md" 
-            animation="float"
-          />
-        </div>
-        
-        <GSAPSection animationType="slideLeft" delay={0.2}>
+        <GSAPSection animationType="scale" delay={0.2} stagger={0.1}>
           <WhyGirlsSection />
         </GSAPSection>
-        
-        <div className="absolute top-[200vh] right-16 hidden xl:block">
-          <AnimatedIllustration 
-            src={danceClub} 
-            alt="BRAVE Dance Club activities" 
-            size="sm" 
-            animation="float"
-          />
-        </div>
         
         <GSAPSection animationType="scale" delay={0.1} stagger={0.15}>
           <ProgramsHighlightSection />
         </GSAPSection>
-        
-        <div className="absolute top-[250vh] left-16 hidden xl:block">
-          <AnimatedIllustration 
-            src={microadventure} 
-            alt="BRAVE Microadventure experience" 
-            size="md" 
-            animation="float"
-          />
-        </div>
         
         <GSAPSection animationType="fadeUp" stagger={0.1}>
           <AccomplishmentsSection />
@@ -96,7 +54,7 @@ const Home = () => {
         <GSAPSection animationType="slideRight" delay={0.3}>
           <TestimonialsSection />
         </GSAPSection>
-      </div>
+      </PageTransitionWrapper>
     </>
   );
 };

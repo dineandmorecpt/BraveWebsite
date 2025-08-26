@@ -4,14 +4,7 @@ import BraveTodaySection from "@/components/about/brave-today-section";
 import ValuesMandateSection from "@/components/about/values-mandate-section";
 import PolaroidTimeline from "@/components/about/polaroid-timeline";
 import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
-import AnimatedIllustration from "@/components/common/animated-illustration";
 import { Helmet } from 'react-helmet';
-
-// Authentic BRAVE photos
-import awardsCeremony from "@assets/portrait-4.jpg";
-import teamWork from "@assets/portrait-6.jpg";
-import swimming from "@assets/portrait-2.jpg";
-import leadershipMoment from "@assets/portrait-3.jpg";
 
 // Image imports
 import groupPortrait from "@assets/group-portrait.jpg";
@@ -34,27 +27,7 @@ const About = () => {
       <PageTransitionWrapper location="/about">
         <div className="relative">
           <AboutHeroSection />
-          
-          {/* Floating BRAVE photos throughout About page */}
-          <div className="absolute top-[80vh] right-8 hidden xl:block">
-            <AnimatedIllustration 
-              src={awardsCeremony} 
-              alt="BRAVE Awards ceremony celebrating achievements" 
-              size="md" 
-              animation="float"
-            />
-          </div>
-          
           <OriginStorySection />
-          
-          <div className="absolute top-[120vh] left-8 hidden xl:block">
-            <AnimatedIllustration 
-              src={teamWork} 
-              alt="BRAVE team collaboration and sisterhood" 
-              size="sm" 
-              animation="float"
-            />
-          </div>
         
         {/* Our Foundation Section */}
         <div className="py-16 bg-brave-light-gray relative">
