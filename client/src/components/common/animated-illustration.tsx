@@ -178,7 +178,7 @@ const AnimatedIllustration = ({
       <img 
         src={src}
         alt={alt}
-        className="w-full h-full object-cover rounded-lg"
+        className="w-full h-full object-cover rounded-lg animated-illustration-style"
       />
     </div>
   );

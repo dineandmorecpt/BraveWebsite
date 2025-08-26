@@ -400,4 +400,46 @@
   .animate-fade-in {
     animation: fade-in 0.8s ease-out forwards;
   }
+
+  /* Animated Illustration Style - Transform Photos to Look Like Cartoons */
+  .animated-illustration-style {
+    /* Cartoon/illustration effect filters */
+    filter: 
+      contrast(1.4)           /* Higher contrast for bold look */
+      saturate(1.6)           /* More vibrant colors */
+      brightness(1.1)         /* Slight brightness boost */
+      blur(0.3px)             /* Tiny blur to smooth details */
+      hue-rotate(5deg);       /* Slight color shift for warmth */
+    
+    /* Additional cartoon styling */
+    border-radius: 12px;
+    box-shadow: 
+      0 8px 25px rgba(0, 0, 0, 0.15),
+      0 0 0 3px rgba(255, 255, 255, 0.8),
+      0 0 0 6px rgba(0, 188, 177, 0.3);
+    
+    /* Smooth vector-like appearance */
+    image-rendering: auto;
+    -webkit-font-smoothing: antialiased;
+    
+    /* Transform to make it pop like illustration */
+    transform: translateZ(0) scale(1.02);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .animated-illustration-style:hover {
+    filter: 
+      contrast(1.5)
+      saturate(1.8)
+      brightness(1.15)
+      blur(0.2px)
+      hue-rotate(8deg);
+    
+    box-shadow: 
+      0 12px 35px rgba(0, 0, 0, 0.2),
+      0 0 0 4px rgba(255, 255, 255, 0.9),
+      0 0 0 8px rgba(0, 188, 177, 0.4);
+    
+    transform: translateZ(0) scale(1.05);
+  }
 }
