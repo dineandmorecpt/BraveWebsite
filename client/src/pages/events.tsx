@@ -1,10 +1,15 @@
 import { Helmet } from 'react-helmet';
 import { Calendar, MapPin, Clock } from 'lucide-react';
 import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
+import AnimatedIllustration from "@/components/common/animated-illustration";
 import eventsBgImage from "@assets/events-hero-bg-new.jpg";
 import danceClub1 from "@assets/dance-club-1.jpg";
 import danceClub2 from "@assets/dance-club-2.jpg";
 import danceClub3 from "@assets/dance-club-3.jpg";
+
+// Authentic BRAVE activity photos
+import groupCelebration from "@assets/radical-meetup-2.jpg";
+import adventureSpirit from "@assets/microadventure-2.jpg";
 
 import microadventure1 from "@assets/microadventure-1.jpg";
 import microadventure2 from "@assets/microadventure-2.jpg";
@@ -31,6 +36,7 @@ const Events = () => {
       </Helmet>
       
       <PageTransitionWrapper>
+      <div className="relative">
       {/* Hero Section */}
       <div className="relative bg-brave-light-gray">
         <div 
@@ -50,8 +56,26 @@ const Events = () => {
         </div>
       </div>
 
+      {/* Floating BRAVE activity photos */}
+      <div className="absolute top-[80vh] right-8 hidden xl:block">
+        <AnimatedIllustration 
+          src={groupCelebration} 
+          alt="BRAVE community celebrating together" 
+          size="sm" 
+          animation="float"
+        />
+      </div>
+      
       {/* Current Activities Section */}
-      <div className="py-16 bg-white">
+      <div className="py-16 bg-white relative">
+        <div className="absolute top-20 left-12 hidden xl:block">
+          <AnimatedIllustration 
+            src={adventureSpirit} 
+            alt="BRAVE microadventure and exploration" 
+            size="md" 
+            animation="float"
+          />
+        </div>
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">Our Activities</h2>
@@ -394,6 +418,7 @@ const Events = () => {
             </a>
           </div>
         </div>
+      </div>
       </div>
       </PageTransitionWrapper>
     </>

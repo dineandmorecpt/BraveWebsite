@@ -32,7 +32,17 @@ const Programmes = () => {
         <CurrentProgrammesSection />
         
         {/* Programme Impact Gallery */}
-        <div className="py-16 bg-white">
+        <div className="py-16 bg-white relative">
+          {/* Additional floating BRAVE programme photos */}
+          <div className="absolute top-32 right-16 hidden xl:block">
+            <AnimatedIllustration 
+              src={portrait7} 
+              alt="BRAVE programme participant showing growth" 
+              size="sm" 
+              animation="float"
+            />
+          </div>
+          
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">

@@ -1,11 +1,15 @@
 import { Helmet } from 'react-helmet';
+import AnimatedIllustration from "@/components/common/animated-illustration";
 import auderyPhoto from "@assets/Audery_1754314130005.jpg";
 import kellyPhoto from "@assets/kelly-petersen.jpg";
 import leeAnnePhoto from "@assets/lee-anne-jenkins.jpg";
 import alexisPhoto from "@assets/alexis-brown.jpg";
 import katiaPhoto from "@assets/katia-stipinovich.jpg";
-
 import sunePhoto from "@assets/sune-gordon.jpg";
+
+// BRAVE team spirit photos
+import teamSpirit from "@assets/group-portrait.jpg";
+import leadership from "@assets/portrait-1.jpg";
 
 const Team = () => {
   return (
@@ -21,6 +25,7 @@ const Team = () => {
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://brave-foundation.org/team" />
       </Helmet>
+      <div className="relative">
       {/* Hero Section */}
       <div className="bg-brave-light-gray py-16">
         <div className="container mx-auto px-4 text-center">
@@ -32,8 +37,26 @@ const Team = () => {
         </div>
       </div>
 
+      {/* Floating BRAVE team photos */}
+      <div className="absolute top-[60vh] right-8 hidden xl:block">
+        <AnimatedIllustration 
+          src={teamSpirit} 
+          alt="BRAVE team working together in unity" 
+          size="md" 
+          animation="float"
+        />
+      </div>
+
       {/* Management Committee Section */}
-      <div className="py-16 bg-white">
+      <div className="py-16 bg-white relative">
+        <div className="absolute top-20 left-12 hidden xl:block">
+          <AnimatedIllustration 
+            src={leadership} 
+            alt="BRAVE leadership and empowerment in action" 
+            size="sm" 
+            animation="float"
+          />
+        </div>
         <div className="container mx-auto px-4">
           <div className="max-w-6xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 font-montserrat text-brave-gray">
@@ -378,6 +401,7 @@ const Team = () => {
             </div>
           </div>
         </div>
+      </div>
       </div>
     </>
   );

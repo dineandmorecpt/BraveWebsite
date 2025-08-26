@@ -6,9 +6,12 @@ import PolaroidTimeline from "@/components/about/polaroid-timeline";
 import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
 import AnimatedIllustration from "@/components/common/animated-illustration";
 import { Helmet } from 'react-helmet';
-import empoweredWoman from "@assets/generated_images/Empowered_young_African_woman_69ac71d9.png";
-import dancingGirl from "@assets/generated_images/Dancing_girl_celebration_illustration_f53ac5cd.png";
 
+// Authentic BRAVE photos
+import awardsCeremony from "@assets/portrait-4.jpg";
+import teamWork from "@assets/portrait-6.jpg";
+import swimming from "@assets/portrait-2.jpg";
+import leadershipMoment from "@assets/portrait-3.jpg";
 
 // Image imports
 import groupPortrait from "@assets/group-portrait.jpg";
@@ -29,11 +32,41 @@ const About = () => {
       </Helmet>
       
       <PageTransitionWrapper location="/about">
-        <AboutHeroSection />
-        <OriginStorySection />
+        <div className="relative">
+          <AboutHeroSection />
+          
+          {/* Floating BRAVE photos throughout About page */}
+          <div className="absolute top-[80vh] right-8 hidden xl:block">
+            <AnimatedIllustration 
+              src={awardsCeremony} 
+              alt="BRAVE Awards ceremony celebrating achievements" 
+              size="md" 
+              animation="float"
+            />
+          </div>
+          
+          <OriginStorySection />
+          
+          <div className="absolute top-[120vh] left-8 hidden xl:block">
+            <AnimatedIllustration 
+              src={teamWork} 
+              alt="BRAVE team collaboration and sisterhood" 
+              size="sm" 
+              animation="float"
+            />
+          </div>
         
         {/* Our Foundation Section */}
-        <div className="py-16 bg-brave-light-gray">
+        <div className="py-16 bg-brave-light-gray relative">
+          <div className="absolute top-16 right-16 hidden xl:block">
+            <AnimatedIllustration 
+              src={swimming} 
+              alt="BRAVE swimming activity promoting wellness" 
+              size="sm" 
+              animation="float"
+            />
+          </div>
+          
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 font-montserrat text-brave-gray">Our Foundation</h2>
@@ -103,8 +136,18 @@ const About = () => {
           </div>
         </div>
         
+        <div className="absolute top-[250vh] left-12 hidden xl:block">
+          <AnimatedIllustration 
+            src={leadershipMoment} 
+            alt="BRAVE leadership development in action" 
+            size="md" 
+            animation="float"
+          />
+        </div>
+        
         <BraveTodaySection />
         <ValuesMandateSection />
+        </div>
       </PageTransitionWrapper>
     </>
   );

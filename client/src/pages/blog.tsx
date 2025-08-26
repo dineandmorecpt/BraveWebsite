@@ -3,6 +3,11 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { Badge } from "@/components/ui/badge";
 import { Helmet } from 'react-helmet';
 import { useState } from 'react';
+import AnimatedIllustration from "@/components/common/animated-illustration";
+
+// BRAVE storytelling photos
+import storytelling from "@assets/portrait-2.jpg";
+import communityVoices from "@assets/radical-meetup-3.jpg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -206,7 +211,26 @@ export default function Blog() {
         <meta property="og:type" content="website" />
       </Helmet>
       
-      <div className="min-h-screen bg-white">
+      <div className="min-h-screen bg-white relative">
+        {/* Floating BRAVE storytelling photos */}
+        <div className="absolute top-[100vh] right-8 hidden xl:block z-10">
+          <AnimatedIllustration 
+            src={storytelling} 
+            alt="BRAVE girl sharing her powerful story" 
+            size="sm" 
+            animation="float"
+          />
+        </div>
+        
+        <div className="absolute top-[150vh] left-12 hidden xl:block z-10">
+          <AnimatedIllustration 
+            src={communityVoices} 
+            alt="BRAVE community voices and discussion" 
+            size="md" 
+            animation="float"
+          />
+        </div>
+
         {/* Hero Section */}
         <section 
           className="relative text-white py-20 bg-cover bg-center bg-no-repeat"

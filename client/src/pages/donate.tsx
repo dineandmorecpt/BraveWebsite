@@ -2,9 +2,14 @@ import { Helmet } from 'react-helmet';
 import { useState } from 'react';
 import { Button } from "@/components/ui/button";
 import { Heart, Gift, Users, Monitor, Wallet } from "lucide-react";
+import AnimatedIllustration from "@/components/common/animated-illustration";
 import donateBgImage from "@assets/donate-hero-bg.jpg";
 import portrait3 from "@assets/portrait-3.jpg";
 import portrait5 from "@assets/portrait-5.jpg";
+
+// BRAVE impact photos
+import impactStory from "@assets/portrait-1.jpg";
+import communitySupport from "@assets/group-portrait.jpg";
 
 const Donate = () => {
   const [flippedEft, setFlippedEft] = useState(false);
@@ -23,6 +28,7 @@ const Donate = () => {
         <meta property="og:url" content="https://brave-foundation.org/donate" />
       </Helmet>
       
+      <div className="relative">
       {/* Hero Section */}
       <div className="relative bg-brave-light-gray">
         <div 
@@ -42,8 +48,26 @@ const Donate = () => {
         </div>
       </div>
       
+      {/* Floating BRAVE impact photos */}
+      <div className="absolute top-[60vh] right-8 hidden xl:block">
+        <AnimatedIllustration 
+          src={impactStory} 
+          alt="BRAVE girl showcasing transformation through education" 
+          size="sm" 
+          animation="float"
+        />
+      </div>
+      
       {/* Main Content */}
-      <div className="py-16 bg-white">
+      <div className="py-16 bg-white relative">
+        <div className="absolute top-32 left-12 hidden xl:block">
+          <AnimatedIllustration 
+            src={communitySupport} 
+            alt="BRAVE community showing unity and support" 
+            size="md" 
+            animation="float"
+          />
+        </div>
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             {/* Donation Options Section */}
@@ -353,6 +377,7 @@ const Donate = () => {
             </div>
           </div>
         </div>
+      </div>
       </div>
     </>
   );
