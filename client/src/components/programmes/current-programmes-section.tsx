@@ -8,6 +8,7 @@ import careerPathwaysImg from "@assets/career-pathways.jpg";
 import mentorshipImg from "@assets/mentorship-session.jpg";
 import creativeExpressionImg from "@assets/creative-expression.jpg";
 import academicSupportImg from "@assets/academic-support-group.jpg";
+import programsHeaderImg from "@assets/image_1756207190390.png";
 
 interface Programme {
   title: string;
@@ -89,6 +90,15 @@ const CurrentProgrammesSection = () => {
   return (
     <div className="py-16 bg-brave-light-gray">
       <div className="container mx-auto px-4">
+        {/* Programs Header Image */}
+        <div className="flex justify-center mb-8">
+          <img 
+            src={programsHeaderImg} 
+            alt="BRAVE programmes illustration showing diverse participants in educational activities"
+            className="max-w-md w-full h-auto rounded-lg shadow-md"
+          />
+        </div>
+        
         <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center font-montserrat text-brave-gray">
           Current Programmes
         </h2>
