@@ -88,6 +88,19 @@
   animation: fade-in 0.8s ease-out forwards;
 }
 
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
 @layer base {
   * {
     @apply border-border;

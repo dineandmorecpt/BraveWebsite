@@ -95,7 +95,7 @@ const CurrentProgrammesSection = () => {
           <img 
             src={programsHeaderImg} 
             alt="BRAVE programmes illustration showing diverse participants in educational activities"
-            className="max-w-md w-full h-auto rounded-lg shadow-md"
+            className="max-w-md w-full h-auto rounded-lg shadow-md animate-float"
           />
         </div>
         
