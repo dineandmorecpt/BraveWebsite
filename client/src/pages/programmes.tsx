@@ -32,18 +32,8 @@ const Programmes = () => {
         <CurrentProgrammesSection />
         
         {/* Programme Impact Gallery */}
-        <div className="py-16 bg-white relative">
-          {/* Decorative animated illustrations */}
-          <div className="absolute top-10 left-8 hidden xl:block">
-            <AnimatedIllustration 
-              src={leadershipMeeting} 
-              alt="Leadership meeting illustration" 
-              size="md" 
-              animation="float"
-            />
-          </div>
-          
-          <div className="container mx-auto px-4 relative">
+        <div className="py-16 bg-white">
+          <div className="container mx-auto px-4">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">
                 Programme Impact
