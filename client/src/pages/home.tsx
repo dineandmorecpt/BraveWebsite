@@ -60,7 +60,7 @@ const Home = () => {
             src={radicalMeetup} 
             alt="BRAVE Radical Meet-Up session" 
             size="md" 
-            animation="float"
+            animation="dynamic-dance"
           />
         </div>
         
@@ -73,7 +73,7 @@ const Home = () => {
             src={danceClub} 
             alt="BRAVE Dance Club activities" 
             size="sm" 
-            animation="float"
+            animation="celebration"
           />
         </div>
         
@@ -86,7 +86,7 @@ const Home = () => {
             src={microadventure} 
             alt="BRAVE Microadventure experience" 
             size="md" 
-            animation="float"
+            animation="excited-bounce"
           />
         </div>
         

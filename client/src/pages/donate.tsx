@@ -65,7 +65,7 @@ const Donate = () => {
             src={communitySupport} 
             alt="BRAVE community showing unity and support" 
             size="md" 
-            animation="float"
+            animation="celebration"
           />
         </div>
         <div className="container mx-auto px-4">

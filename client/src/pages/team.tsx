@@ -43,7 +43,7 @@ const Team = () => {
           src={teamSpirit} 
           alt="BRAVE team working together in unity" 
           size="md" 
-          animation="float"
+          animation="celebration"
         />
       </div>
 
@@ -54,7 +54,7 @@ const Team = () => {
             src={leadership} 
             alt="BRAVE leadership and empowerment in action" 
             size="sm" 
-            animation="float"
+            animation="excited-bounce"
           />
         </div>
         <div className="container mx-auto px-4">

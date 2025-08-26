@@ -218,7 +218,7 @@ export default function Blog() {
             src={storytelling} 
             alt="BRAVE girl sharing her powerful story" 
             size="sm" 
-            animation="float"
+            animation="celebration"
           />
         </div>
         
@@ -227,7 +227,7 @@ export default function Blog() {
             src={communityVoices} 
             alt="BRAVE community voices and discussion" 
             size="md" 
-            animation="float"
+            animation="excited-bounce"
           />
         </div>
 

@@ -141,7 +141,7 @@ const About = () => {
             src={leadershipMoment} 
             alt="BRAVE leadership development in action" 
             size="md" 
-            animation="float"
+            animation="dynamic-dance"
           />
         </div>
         

@@ -39,7 +39,7 @@ const Programmes = () => {
               src={portrait7} 
               alt="BRAVE programme participant showing growth" 
               size="sm" 
-              animation="float"
+              animation="excited-bounce"
             />
           </div>
           

@@ -73,7 +73,7 @@ const Events = () => {
             src={adventureSpirit} 
             alt="BRAVE microadventure and exploration" 
             size="md" 
-            animation="float"
+            animation="dynamic-dance"
           />
         </div>
         <div className="container mx-auto px-4">
