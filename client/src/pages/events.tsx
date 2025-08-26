@@ -1,10 +1,15 @@
 import { Helmet } from 'react-helmet';
 import { Calendar, MapPin, Clock } from 'lucide-react';
 import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
+import AnimatedIllustration from "@/components/common/animated-illustration";
 import eventsBgImage from "@assets/events-hero-bg-new.jpg";
 import danceClub1 from "@assets/dance-club-1.jpg";
 import danceClub2 from "@assets/dance-club-2.jpg";
 import danceClub3 from "@assets/dance-club-3.jpg";
+
+// Authentic BRAVE activity photos
+import groupCelebration from "@assets/radical-meetup-2.jpg";
+import adventureSpirit from "@assets/microadventure-2.jpg";
 
 import microadventure1 from "@assets/microadventure-1.jpg";
 import microadventure2 from "@assets/microadventure-2.jpg";
