@@ -73,27 +73,9 @@ const Home = () => {
           />
         </div>
         
-        <div className="absolute top-[180vh] right-4 hidden lg:block z-10">
-          <AnimatedIllustration 
-            src="/attached_assets/generated_images/cartoon_girl_celebrating_victory_f01b0206.png" 
-            alt="Cartoon BRAVE girl celebrating achievements" 
-            size="sm" 
-            animation="celebration"
-          />
-        </div>
-        
         <GSAPSection animationType="slideLeft" delay={0.2}>
           <WhyGirlsSection />
         </GSAPSection>
-        
-        <div className="absolute top-[200vh] right-16 hidden xl:block z-10">
-          <AnimatedIllustration 
-            src={danceClub} 
-            alt="BRAVE Dance Club activities" 
-            size="md" 
-            animation="celebration"
-          />
-        </div>
         
         <GSAPSection animationType="scale" delay={0.1} stagger={0.15}>
           <ProgramsHighlightSection />
