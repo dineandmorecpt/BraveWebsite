@@ -72,15 +72,6 @@ const Home = () => {
           <ProgramsHighlightSection />
         </GSAPSection>
         
-        <div className="absolute top-[250vh] left-16 hidden lg:block z-10">
-          <AnimatedIllustration 
-            src={microadventure} 
-            alt="BRAVE Microadventure experience" 
-            size="md" 
-            animation="excited-bounce"
-          />
-        </div>
-        
         <div className="absolute top-[300vh] right-12 hidden lg:block z-10">
           <AnimatedIllustration 
             src="/attached_assets/generated_images/cartoon_brave_girl_dancing_814b07f8.png" 
