@@ -38,8 +38,26 @@ const Programmes = () => {
             <AnimatedIllustration 
               src={portrait7} 
               alt="BRAVE programme participant showing growth" 
-              size="sm" 
+              size="md" 
               animation="excited-bounce"
+            />
+          </div>
+          
+          <div className="absolute top-[120vh] left-8 hidden lg:block z-10">
+            <AnimatedIllustration 
+              src="/attached_assets/dance-club-1.jpg" 
+              alt="BRAVE creative arts programming" 
+              size="sm" 
+              animation="dynamic-dance"
+            />
+          </div>
+          
+          <div className="absolute top-[200vh] right-4 hidden lg:block z-10">
+            <AnimatedIllustration 
+              src="/attached_assets/portrait-2.jpg" 
+              alt="BRAVE empowerment through education" 
+              size="md" 
+              animation="celebration"
             />
           </div>
           

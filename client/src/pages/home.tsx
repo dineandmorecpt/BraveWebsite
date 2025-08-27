@@ -64,12 +64,21 @@ const Home = () => {
           <WhoWeServeSection />
         </GSAPSection>
         
-        <div className="absolute top-[150vh] left-8 hidden xl:block z-10">
+        <div className="absolute top-[150vh] left-8 hidden lg:block z-10">
           <AnimatedIllustration 
             src={radicalMeetup} 
             alt="BRAVE Radical Meet-Up session" 
             size="md" 
             animation="dynamic-dance"
+          />
+        </div>
+        
+        <div className="absolute top-[180vh] right-4 hidden lg:block z-10">
+          <AnimatedIllustration 
+            src="/attached_assets/portrait-5.jpg" 
+            alt="BRAVE participant showing confidence" 
+            size="sm" 
+            animation="celebration"
           />
         </div>
         
@@ -90,12 +99,30 @@ const Home = () => {
           <ProgramsHighlightSection />
         </GSAPSection>
         
-        <div className="absolute top-[250vh] left-16 hidden xl:block z-10">
+        <div className="absolute top-[250vh] left-16 hidden lg:block z-10">
           <AnimatedIllustration 
             src={microadventure} 
             alt="BRAVE Microadventure experience" 
             size="md" 
             animation="excited-bounce"
+          />
+        </div>
+        
+        <div className="absolute top-[300vh] right-12 hidden lg:block z-10">
+          <AnimatedIllustration 
+            src="/attached_assets/dance-club-2.jpg" 
+            alt="BRAVE Dance Club energy and movement" 
+            size="sm" 
+            animation="dynamic-dance"
+          />
+        </div>
+        
+        <div className="absolute top-[350vh] left-4 hidden lg:block z-10">
+          <AnimatedIllustration 
+            src="/attached_assets/group-portrait.jpg" 
+            alt="BRAVE community sisterhood" 
+            size="md" 
+            animation="celebration"
           />
         </div>
         

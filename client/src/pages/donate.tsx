@@ -60,12 +60,30 @@ const Donate = () => {
       
       {/* Main Content */}
       <div className="py-16 bg-white relative">
-        <div className="absolute top-32 left-12 hidden xl:block">
+        <div className="absolute top-32 left-12 hidden lg:block z-10">
           <AnimatedIllustration 
             src={communitySupport} 
             alt="BRAVE community showing unity and support" 
             size="md" 
             animation="celebration"
+          />
+        </div>
+        
+        <div className="absolute top-[150vh] right-8 hidden lg:block z-10">
+          <AnimatedIllustration 
+            src="/attached_assets/portrait-7.jpg" 
+            alt="BRAVE impact and transformation" 
+            size="sm" 
+            animation="dynamic-dance"
+          />
+        </div>
+        
+        <div className="absolute top-[250vh] left-4 hidden lg:block z-10">
+          <AnimatedIllustration 
+            src="/attached_assets/radical-meetup-4.jpg" 
+            alt="BRAVE community support" 
+            size="md" 
+            animation="excited-bounce"
           />
         </div>
         <div className="container mx-auto px-4">

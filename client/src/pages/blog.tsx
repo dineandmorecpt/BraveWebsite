@@ -213,21 +213,39 @@ export default function Blog() {
       
       <div className="min-h-screen bg-white relative">
         {/* Floating BRAVE storytelling photos */}
-        <div className="absolute top-[100vh] right-8 hidden xl:block z-10">
+        <div className="absolute top-[100vh] right-8 hidden lg:block z-10">
           <AnimatedIllustration 
             src={storytelling} 
             alt="BRAVE girl sharing her powerful story" 
-            size="sm" 
+            size="md" 
             animation="celebration"
           />
         </div>
         
-        <div className="absolute top-[150vh] left-12 hidden xl:block z-10">
+        <div className="absolute top-[80vh] left-4 hidden lg:block z-10">
+          <AnimatedIllustration 
+            src="/attached_assets/portrait-3.jpg" 
+            alt="BRAVE storytelling and expression" 
+            size="sm" 
+            animation="dynamic-dance"
+          />
+        </div>
+        
+        <div className="absolute top-[150vh] left-12 hidden lg:block z-10">
           <AnimatedIllustration 
             src={communityVoices} 
             alt="BRAVE community voices and discussion" 
             size="md" 
             animation="excited-bounce"
+          />
+        </div>
+        
+        <div className="absolute top-[200vh] right-8 hidden lg:block z-10">
+          <AnimatedIllustration 
+            src="/attached_assets/portrait-4.jpg" 
+            alt="BRAVE community engagement" 
+            size="sm" 
+            animation="celebration"
           />
         </div>
 

@@ -39,12 +39,21 @@ const Team = () => {
       </div>
 
       {/* Floating BRAVE team photos */}
-      <div className="absolute top-[60vh] right-8 hidden xl:block">
+      <div className="absolute top-[60vh] right-8 hidden lg:block z-10">
         <AnimatedIllustration 
           src={teamSpirit} 
           alt="BRAVE team working together in unity" 
           size="md" 
           animation="celebration"
+        />
+      </div>
+      
+      <div className="absolute top-[150vh] left-4 hidden lg:block z-10">
+        <AnimatedIllustration 
+          src="/attached_assets/portrait-5.jpg" 
+          alt="BRAVE team leadership" 
+          size="sm" 
+          animation="dynamic-dance"
         />
       </div>
 

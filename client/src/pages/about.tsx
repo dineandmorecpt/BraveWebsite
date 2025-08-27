@@ -47,12 +47,30 @@ const About = () => {
           
           <OriginStorySection />
           
-          <div className="absolute top-[120vh] left-8 hidden xl:block z-10">
+          <div className="absolute top-[120vh] left-8 hidden lg:block z-10">
             <AnimatedIllustration 
               src={teamWork} 
               alt="BRAVE team collaboration and sisterhood" 
               size="md" 
               animation="excited-bounce"
+            />
+          </div>
+          
+          <div className="absolute top-[160vh] right-4 hidden lg:block z-10">
+            <AnimatedIllustration 
+              src="/attached_assets/microadventure-2.jpg" 
+              alt="BRAVE outdoor exploration and growth" 
+              size="sm" 
+              animation="dynamic-dance"
+            />
+          </div>
+          
+          <div className="absolute top-[200vh] left-12 hidden lg:block z-10">
+            <AnimatedIllustration 
+              src={swimming} 
+              alt="BRAVE wellness and swimming activities" 
+              size="md" 
+              animation="celebration"
             />
           </div>
         

@@ -68,12 +68,30 @@ const Events = () => {
       
       {/* Current Activities Section */}
       <div className="py-16 bg-white relative">
-        <div className="absolute top-20 left-12 hidden xl:block">
+        <div className="absolute top-20 left-12 hidden lg:block z-10">
           <AnimatedIllustration 
             src={adventureSpirit} 
             alt="BRAVE microadventure and exploration" 
             size="md" 
             animation="dynamic-dance"
+          />
+        </div>
+        
+        <div className="absolute top-[120vh] right-8 hidden lg:block z-10">
+          <AnimatedIllustration 
+            src="/attached_assets/radical-meetup-3.jpg" 
+            alt="BRAVE community gatherings" 
+            size="sm" 
+            animation="celebration"
+          />
+        </div>
+        
+        <div className="absolute top-[200vh] left-4 hidden lg:block z-10">
+          <AnimatedIllustration 
+            src="/attached_assets/portrait-6.jpg" 
+            alt="BRAVE empowerment and growth" 
+            size="md" 
+            animation="excited-bounce"
           />
         </div>
         <div className="container mx-auto px-4">
