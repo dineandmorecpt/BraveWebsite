@@ -6,6 +6,7 @@ import leeAnnePhoto from "@assets/lee-anne-jenkins.jpg";
 import alexisPhoto from "@assets/alexis-brown.jpg";
 import katiaPhoto from "@assets/katia-stipinovich.jpg";
 import sunePhoto from "@assets/sune-gordon.jpg";
+// import lynnDavisPhoto from "@assets/Lynn Davis - Financial Manager_1756284033130.JPG";
 
 // BRAVE team spirit photos
 import teamSpirit from "@assets/group-portrait.jpg";
@@ -84,8 +85,12 @@ const Team = () => {
               
               {/* Lynn Davis */}
               <div className="bg-brave-light-gray p-8 rounded-lg text-center">
-                <div className="w-32 h-32 bg-brave-teal rounded-full flex items-center justify-center mx-auto mb-6">
-                  <span className="text-white text-4xl font-bold">LD</span>
+                <div className="w-32 h-32 mx-auto mb-6 rounded-full overflow-hidden shadow-lg">
+                  <img 
+                    src="/attached_assets/Lynn Davis - Financial Manager_1756284033130.JPG" 
+                    alt="Lynn Davis, CA(SA) Financial Director" 
+                    className="w-full h-full object-cover object-center"
+                  />
                 </div>
                 <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Lynn Davis</h3>
                 <p className="text-lg font-semibold mb-4 text-brave-teal">CA(SA) Financial Director</p>
