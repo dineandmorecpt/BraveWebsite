@@ -64,15 +64,6 @@ const Home = () => {
           <WhoWeServeSection />
         </GSAPSection>
         
-        <div className="absolute top-[150vh] left-8 hidden lg:block z-10">
-          <AnimatedIllustration 
-            src="/attached_assets/generated_images/cartoon_girl_reading_book_8c9a1102.png" 
-            alt="Cartoon BRAVE girl reading and learning" 
-            size="md" 
-            animation="dynamic-dance"
-          />
-        </div>
-        
         <GSAPSection animationType="slideLeft" delay={0.2}>
           <WhyGirlsSection />
         </GSAPSection>
