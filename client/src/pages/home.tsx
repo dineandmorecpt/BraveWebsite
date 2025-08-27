@@ -42,14 +42,6 @@ const Home = () => {
         <HeroSection />
         
         {/* Animated BRAVE cartoon illustrations throughout the page */}
-        <div className="fixed top-20 right-8 z-20">
-          <AnimatedIllustration 
-            src="/attached_assets/generated_images/cartoon_brave_girl_dancing_814b07f8.png" 
-            alt="Cartoon BRAVE girl dancing with joy and confidence" 
-            size="md" 
-            animation="dynamic-dance"
-          />
-        </div>
         
         <div className="absolute top-[100vh] right-8 hidden xl:block z-10">
           <AnimatedIllustration 
@@ -57,6 +49,15 @@ const Home = () => {
             alt="Cartoon BRAVE girl in empowering pose" 
             size="md" 
             animation="celebration"
+          />
+        </div>
+        
+        <div className="absolute top-[65vh] right-8 hidden lg:block z-10">
+          <AnimatedIllustration 
+            src="/attached_assets/generated_images/cartoon_brave_girl_dancing_814b07f8.png" 
+            alt="Cartoon BRAVE girl dancing with joy and confidence" 
+            size="md" 
+            animation="dynamic-dance"
           />
         </div>
         
