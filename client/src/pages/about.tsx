@@ -36,23 +36,23 @@ const About = () => {
           <AboutHeroSection />
           
           {/* Floating BRAVE photos throughout About page */}
-          <div className="absolute top-[80vh] right-8 hidden xl:block">
+          <div className="absolute top-[80vh] right-8 hidden xl:block z-10">
             <AnimatedIllustration 
               src={awardsCeremony} 
               alt="BRAVE Awards ceremony celebrating achievements" 
               size="md" 
-              animation="float"
+              animation="celebration"
             />
           </div>
           
           <OriginStorySection />
           
-          <div className="absolute top-[120vh] left-8 hidden xl:block">
+          <div className="absolute top-[120vh] left-8 hidden xl:block z-10">
             <AnimatedIllustration 
               src={teamWork} 
               alt="BRAVE team collaboration and sisterhood" 
-              size="sm" 
-              animation="float"
+              size="md" 
+              animation="excited-bounce"
             />
           </div>
         

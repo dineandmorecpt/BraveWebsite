@@ -42,12 +42,21 @@ const Home = () => {
         <HeroSection />
         
         {/* Animated BRAVE photos throughout the page */}
-        <div className="absolute top-[100vh] right-8 hidden xl:block">
+        <div className="fixed top-20 right-8 z-20">
           <AnimatedIllustration 
             src={confidenceImg} 
             alt="BRAVE girl showing confidence and empowerment" 
-            size="sm" 
-            animation="float"
+            size="md" 
+            animation="dynamic-dance"
+          />
+        </div>
+        
+        <div className="absolute top-[100vh] right-8 hidden xl:block z-10">
+          <AnimatedIllustration 
+            src={radicalMeetup} 
+            alt="BRAVE Radical Meet-Up session" 
+            size="md" 
+            animation="celebration"
           />
         </div>
         
@@ -55,7 +64,7 @@ const Home = () => {
           <WhoWeServeSection />
         </GSAPSection>
         
-        <div className="absolute top-[150vh] left-8 hidden xl:block">
+        <div className="absolute top-[150vh] left-8 hidden xl:block z-10">
           <AnimatedIllustration 
             src={radicalMeetup} 
             alt="BRAVE Radical Meet-Up session" 
@@ -68,11 +77,11 @@ const Home = () => {
           <WhyGirlsSection />
         </GSAPSection>
         
-        <div className="absolute top-[200vh] right-16 hidden xl:block">
+        <div className="absolute top-[200vh] right-16 hidden xl:block z-10">
           <AnimatedIllustration 
             src={danceClub} 
             alt="BRAVE Dance Club activities" 
-            size="sm" 
+            size="md" 
             animation="celebration"
           />
         </div>
@@ -81,7 +90,7 @@ const Home = () => {
           <ProgramsHighlightSection />
         </GSAPSection>
         
-        <div className="absolute top-[250vh] left-16 hidden xl:block">
+        <div className="absolute top-[250vh] left-16 hidden xl:block z-10">
           <AnimatedIllustration 
             src={microadventure} 
             alt="BRAVE Microadventure experience" 
