@@ -35,7 +35,7 @@ const Events = () => {
         <meta property="og:url" content="https://brave-foundation.org/events" />
       </Helmet>
       
-      <PageTransitionWrapper>
+      <PageTransitionWrapper location="/events">
       <div className="relative">
       {/* Hero Section */}
       <div className="relative bg-brave-light-gray">
@@ -70,8 +70,8 @@ const Events = () => {
       <div className="py-16 bg-white relative">
         <div className="absolute top-20 left-12 hidden lg:block z-10">
           <AnimatedIllustration 
-            src={adventureSpirit} 
-            alt="BRAVE microadventure and exploration" 
+            src="/attached_assets/generated_images/cartoon_brave_girl_dancing_814b07f8.png" 
+            alt="Cartoon BRAVE girl celebrating through dance" 
             size="md" 
             animation="dynamic-dance"
           />
@@ -79,8 +79,8 @@ const Events = () => {
         
         <div className="absolute top-[120vh] right-8 hidden lg:block z-10">
           <AnimatedIllustration 
-            src="/attached_assets/radical-meetup-3.jpg" 
-            alt="BRAVE community gatherings" 
+            src="/attached_assets/generated_images/cartoon_superhero_girl_pose_c31a5d07.png" 
+            alt="Cartoon BRAVE girl showing strength and confidence" 
             size="sm" 
             animation="celebration"
           />
@@ -88,8 +88,8 @@ const Events = () => {
         
         <div className="absolute top-[200vh] left-4 hidden lg:block z-10">
           <AnimatedIllustration 
-            src="/attached_assets/portrait-6.jpg" 
-            alt="BRAVE empowerment and growth" 
+            src="/attached_assets/generated_images/cartoon_girl_celebrating_victory_f01b0206.png" 
+            alt="Cartoon BRAVE girl achieving success" 
             size="md" 
             animation="excited-bounce"
           />

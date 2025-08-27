@@ -41,11 +41,11 @@ const Home = () => {
       <div className="relative">
         <HeroSection />
         
-        {/* Animated BRAVE photos throughout the page */}
+        {/* Animated BRAVE cartoon illustrations throughout the page */}
         <div className="fixed top-20 right-8 z-20">
           <AnimatedIllustration 
-            src={confidenceImg} 
-            alt="BRAVE girl showing confidence and empowerment" 
+            src="/attached_assets/generated_images/cartoon_brave_girl_dancing_814b07f8.png" 
+            alt="Cartoon BRAVE girl dancing with joy and confidence" 
             size="md" 
             animation="dynamic-dance"
           />
@@ -53,8 +53,8 @@ const Home = () => {
         
         <div className="absolute top-[100vh] right-8 hidden xl:block z-10">
           <AnimatedIllustration 
-            src={radicalMeetup} 
-            alt="BRAVE Radical Meet-Up session" 
+            src="/attached_assets/generated_images/cartoon_superhero_girl_pose_c31a5d07.png" 
+            alt="Cartoon BRAVE girl in empowering pose" 
             size="md" 
             animation="celebration"
           />
@@ -66,8 +66,8 @@ const Home = () => {
         
         <div className="absolute top-[150vh] left-8 hidden lg:block z-10">
           <AnimatedIllustration 
-            src={radicalMeetup} 
-            alt="BRAVE Radical Meet-Up session" 
+            src="/attached_assets/generated_images/cartoon_girl_reading_book_8c9a1102.png" 
+            alt="Cartoon BRAVE girl reading and learning" 
             size="md" 
             animation="dynamic-dance"
           />
@@ -75,8 +75,8 @@ const Home = () => {
         
         <div className="absolute top-[180vh] right-4 hidden lg:block z-10">
           <AnimatedIllustration 
-            src="/attached_assets/portrait-5.jpg" 
-            alt="BRAVE participant showing confidence" 
+            src="/attached_assets/generated_images/cartoon_girl_celebrating_victory_f01b0206.png" 
+            alt="Cartoon BRAVE girl celebrating achievements" 
             size="sm" 
             animation="celebration"
           />
@@ -110,8 +110,8 @@ const Home = () => {
         
         <div className="absolute top-[300vh] right-12 hidden lg:block z-10">
           <AnimatedIllustration 
-            src="/attached_assets/dance-club-2.jpg" 
-            alt="BRAVE Dance Club energy and movement" 
+            src="/attached_assets/generated_images/cartoon_brave_girl_dancing_814b07f8.png" 
+            alt="Cartoon BRAVE girl dancing with energy" 
             size="sm" 
             animation="dynamic-dance"
           />
@@ -119,8 +119,8 @@ const Home = () => {
         
         <div className="absolute top-[350vh] left-4 hidden lg:block z-10">
           <AnimatedIllustration 
-            src="/attached_assets/group-portrait.jpg" 
-            alt="BRAVE community sisterhood" 
+            src="/attached_assets/generated_images/cartoon_girl_with_computer_a04e3ae0.png" 
+            alt="Cartoon BRAVE girl learning with technology" 
             size="md" 
             animation="celebration"
           />

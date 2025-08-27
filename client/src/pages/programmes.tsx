@@ -45,8 +45,8 @@ const Programmes = () => {
           
           <div className="absolute top-[120vh] left-8 hidden lg:block z-10">
             <AnimatedIllustration 
-              src="/attached_assets/dance-club-1.jpg" 
-              alt="BRAVE creative arts programming" 
+              src="/attached_assets/generated_images/cartoon_brave_girl_dancing_814b07f8.png" 
+              alt="Cartoon BRAVE girl expressing creativity through movement" 
               size="sm" 
               animation="dynamic-dance"
             />
@@ -54,8 +54,8 @@ const Programmes = () => {
           
           <div className="absolute top-[200vh] right-4 hidden lg:block z-10">
             <AnimatedIllustration 
-              src="/attached_assets/portrait-2.jpg" 
-              alt="BRAVE empowerment through education" 
+              src="/attached_assets/generated_images/cartoon_girl_reading_book_8c9a1102.png" 
+              alt="Cartoon BRAVE girl engaged in educational programming" 
               size="md" 
               animation="celebration"
             />

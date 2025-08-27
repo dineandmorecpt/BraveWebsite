@@ -41,8 +41,8 @@ const Team = () => {
       {/* Floating BRAVE team photos */}
       <div className="absolute top-[60vh] right-8 hidden lg:block z-10">
         <AnimatedIllustration 
-          src={teamSpirit} 
-          alt="BRAVE team working together in unity" 
+          src="/attached_assets/generated_images/cartoon_superhero_girl_pose_c31a5d07.png" 
+          alt="Cartoon BRAVE team member showing strength and leadership" 
           size="md" 
           animation="celebration"
         />
@@ -50,8 +50,8 @@ const Team = () => {
       
       <div className="absolute top-[150vh] left-4 hidden lg:block z-10">
         <AnimatedIllustration 
-          src="/attached_assets/portrait-5.jpg" 
-          alt="BRAVE team leadership" 
+          src="/attached_assets/generated_images/cartoon_girl_with_computer_a04e3ae0.png" 
+          alt="Cartoon BRAVE team member focused on growth and learning" 
           size="sm" 
           animation="dynamic-dance"
         />

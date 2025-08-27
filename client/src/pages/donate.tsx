@@ -62,8 +62,8 @@ const Donate = () => {
       <div className="py-16 bg-white relative">
         <div className="absolute top-32 left-12 hidden lg:block z-10">
           <AnimatedIllustration 
-            src={communitySupport} 
-            alt="BRAVE community showing unity and support" 
+            src="/attached_assets/generated_images/cartoon_girl_with_computer_a04e3ae0.png" 
+            alt="Cartoon BRAVE girl learning and growing" 
             size="md" 
             animation="celebration"
           />
@@ -71,8 +71,8 @@ const Donate = () => {
         
         <div className="absolute top-[150vh] right-8 hidden lg:block z-10">
           <AnimatedIllustration 
-            src="/attached_assets/portrait-7.jpg" 
-            alt="BRAVE impact and transformation" 
+            src="/attached_assets/generated_images/cartoon_girl_celebrating_victory_f01b0206.png" 
+            alt="Cartoon BRAVE girl showing transformation through education" 
             size="sm" 
             animation="dynamic-dance"
           />
@@ -80,8 +80,8 @@ const Donate = () => {
         
         <div className="absolute top-[250vh] left-4 hidden lg:block z-10">
           <AnimatedIllustration 
-            src="/attached_assets/radical-meetup-4.jpg" 
-            alt="BRAVE community support" 
+            src="/attached_assets/generated_images/cartoon_superhero_girl_pose_c31a5d07.png" 
+            alt="Cartoon BRAVE girl empowered by community support" 
             size="md" 
             animation="excited-bounce"
           />

@@ -35,11 +35,11 @@ const About = () => {
         <div className="relative">
           <AboutHeroSection />
           
-          {/* Floating BRAVE photos throughout About page */}
-          <div className="absolute top-[80vh] right-8 hidden xl:block z-10">
+          {/* Floating BRAVE cartoon illustrations throughout About page */}
+          <div className="absolute top-[80vh] right-8 hidden lg:block z-10">
             <AnimatedIllustration 
-              src={awardsCeremony} 
-              alt="BRAVE Awards ceremony celebrating achievements" 
+              src="/attached_assets/generated_images/cartoon_girl_celebrating_victory_f01b0206.png" 
+              alt="Cartoon BRAVE girl celebrating achievements" 
               size="md" 
               animation="celebration"
             />
@@ -49,8 +49,8 @@ const About = () => {
           
           <div className="absolute top-[120vh] left-8 hidden lg:block z-10">
             <AnimatedIllustration 
-              src={teamWork} 
-              alt="BRAVE team collaboration and sisterhood" 
+              src="/attached_assets/generated_images/cartoon_superhero_girl_pose_c31a5d07.png" 
+              alt="Cartoon BRAVE girl in empowering leadership pose" 
               size="md" 
               animation="excited-bounce"
             />
@@ -58,8 +58,8 @@ const About = () => {
           
           <div className="absolute top-[160vh] right-4 hidden lg:block z-10">
             <AnimatedIllustration 
-              src="/attached_assets/microadventure-2.jpg" 
-              alt="BRAVE outdoor exploration and growth" 
+              src="/attached_assets/generated_images/cartoon_brave_girl_dancing_814b07f8.png" 
+              alt="Cartoon BRAVE girl expressing creativity through dance" 
               size="sm" 
               animation="dynamic-dance"
             />
@@ -67,8 +67,8 @@ const About = () => {
           
           <div className="absolute top-[200vh] left-12 hidden lg:block z-10">
             <AnimatedIllustration 
-              src={swimming} 
-              alt="BRAVE wellness and swimming activities" 
+              src="/attached_assets/generated_images/cartoon_girl_reading_book_8c9a1102.png" 
+              alt="Cartoon BRAVE girl focused on learning and growth" 
               size="md" 
               animation="celebration"
             />
