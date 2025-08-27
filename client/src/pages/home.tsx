@@ -75,8 +75,8 @@ const Home = () => {
         
         <div className="absolute top-[180vh] right-4 hidden lg:block z-10">
           <AnimatedIllustration 
-            src="/attached_assets/portrait-5.jpg" 
-            alt="BRAVE participant showing confidence" 
+            src="/attached_assets/IMG_1357_1754044421662.JPG" 
+            alt="BRAVE girls showing confidence and our approach" 
             size="sm" 
             animation="celebration"
           />
@@ -110,8 +110,8 @@ const Home = () => {
         
         <div className="absolute top-[300vh] right-12 hidden lg:block z-10">
           <AnimatedIllustration 
-            src="/attached_assets/dance-club-2.jpg" 
-            alt="BRAVE Dance Club energy and movement" 
+            src="/attached_assets/Dance Club-2_1754039249066.JPG" 
+            alt="BRAVE girls showing energy through our dance approach" 
             size="sm" 
             animation="dynamic-dance"
           />
@@ -119,8 +119,8 @@ const Home = () => {
         
         <div className="absolute top-[350vh] left-4 hidden lg:block z-10">
           <AnimatedIllustration 
-            src="/attached_assets/group-portrait.jpg" 
-            alt="BRAVE community sisterhood" 
+            src="/attached_assets/IMG_3475_1754048786789.JPG" 
+            alt="BRAVE girls community sisterhood and our approach" 
             size="md" 
             animation="celebration"
           />

@@ -224,8 +224,8 @@ export default function Blog() {
         
         <div className="absolute top-[80vh] left-4 hidden lg:block z-10">
           <AnimatedIllustration 
-            src="/attached_assets/portrait-3.jpg" 
-            alt="BRAVE storytelling and expression" 
+            src="/attached_assets/IMG_2268_1754041463402.JPG" 
+            alt="BRAVE girls storytelling and expression" 
             size="sm" 
             animation="dynamic-dance"
           />
@@ -242,8 +242,8 @@ export default function Blog() {
         
         <div className="absolute top-[200vh] right-8 hidden lg:block z-10">
           <AnimatedIllustration 
-            src="/attached_assets/portrait-4.jpg" 
-            alt="BRAVE community engagement" 
+            src="/attached_assets/Awards Day_1754042182630.jpg" 
+            alt="BRAVE girls community engagement and achievements" 
             size="sm" 
             animation="celebration"
           />

@@ -58,8 +58,8 @@ const About = () => {
           
           <div className="absolute top-[160vh] right-4 hidden lg:block z-10">
             <AnimatedIllustration 
-              src="/attached_assets/microadventure-2.jpg" 
-              alt="BRAVE outdoor exploration and growth" 
+              src="/attached_assets/IMG_2429_1754041567236.JPG" 
+              alt="BRAVE girls showing confidence and joy" 
               size="sm" 
               animation="dynamic-dance"
             />
@@ -67,8 +67,8 @@ const About = () => {
           
           <div className="absolute top-[200vh] left-12 hidden lg:block z-10">
             <AnimatedIllustration 
-              src={swimming} 
-              alt="BRAVE wellness and swimming activities" 
+              src="/attached_assets/IMG_2433 (1)_1754041576036.JPG" 
+              alt="BRAVE girls celebrating achievements" 
               size="md" 
               animation="celebration"
             />

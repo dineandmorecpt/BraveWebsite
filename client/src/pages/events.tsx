@@ -79,8 +79,8 @@ const Events = () => {
         
         <div className="absolute top-[120vh] right-8 hidden lg:block z-10">
           <AnimatedIllustration 
-            src="/attached_assets/radical-meetup-3.jpg" 
-            alt="BRAVE community gatherings" 
+            src="/attached_assets/IMG_2318_1754041495491.JPG" 
+            alt="BRAVE girls in leadership and community" 
             size="sm" 
             animation="celebration"
           />
@@ -88,8 +88,8 @@ const Events = () => {
         
         <div className="absolute top-[200vh] left-4 hidden lg:block z-10">
           <AnimatedIllustration 
-            src="/attached_assets/portrait-6.jpg" 
-            alt="BRAVE empowerment and growth" 
+            src="/attached_assets/IMG_2405_1754041532132.JPG" 
+            alt="BRAVE girls showing empowerment and growth" 
             size="md" 
             animation="excited-bounce"
           />

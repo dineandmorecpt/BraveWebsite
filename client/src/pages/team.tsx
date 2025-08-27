@@ -50,8 +50,8 @@ const Team = () => {
       
       <div className="absolute top-[150vh] left-4 hidden lg:block z-10">
         <AnimatedIllustration 
-          src="/attached_assets/portrait-5.jpg" 
-          alt="BRAVE team leadership" 
+          src="/attached_assets/Awards Day-2_1754042199256.jpg" 
+          alt="BRAVE girls celebrating with team leadership" 
           size="sm" 
           animation="dynamic-dance"
         />

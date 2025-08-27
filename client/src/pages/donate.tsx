@@ -71,8 +71,8 @@ const Donate = () => {
         
         <div className="absolute top-[150vh] right-8 hidden lg:block z-10">
           <AnimatedIllustration 
-            src="/attached_assets/portrait-7.jpg" 
-            alt="BRAVE impact and transformation" 
+            src="/attached_assets/IMG_2414_1754041551586.JPG" 
+            alt="BRAVE girls showing impact and transformation" 
             size="sm" 
             animation="dynamic-dance"
           />
@@ -80,8 +80,8 @@ const Donate = () => {
         
         <div className="absolute top-[250vh] left-4 hidden lg:block z-10">
           <AnimatedIllustration 
-            src="/attached_assets/radical-meetup-4.jpg" 
-            alt="BRAVE community support" 
+            src="/attached_assets/IMG_2288_1754041481283.JPG" 
+            alt="BRAVE girls receiving community support" 
             size="md" 
             animation="excited-bounce"
           />
