@@ -300,47 +300,59 @@ const Impact = () => {
                 const rotations = ['-1deg', '1deg', '-0.5deg', '0.8deg'];
                 
                 return (
-                  <div key={key} className="relative cursor-pointer">
-                    {/* Flip card container - using exact same pattern as home screen */}
-                    <div className="relative flex justify-center mb-8 h-80 perspective-1000" onClick={() => toggleCard(key)}>
-                      <div className={`relative w-full max-w-md h-full transform-style-preserve-3d transition-transform duration-700 ${isFlipped ? 'rotate-y-180' : ''}`} style={{ transform: `rotate(${rotations[index]})` }}>
-                        
-                        {/* Front side - Benefit icon and title */}
-                        <div className={`absolute inset-0 w-full h-full backface-hidden bg-gradient-to-br ${colors[key]} rounded-lg flex flex-col justify-center items-center p-6 text-white shadow-xl`}>
-                          <div className="text-7xl mb-4 animate-bounce">
-                            {benefit.icon}
-                          </div>
-                          <div className="text-2xl font-bold font-montserrat text-center" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
-                            {benefit.title.toUpperCase()}
-                          </div>
+                  <div key={key} className="relative h-80 cursor-pointer" onClick={() => toggleCard(key)} style={{ transform: `rotate(${rotations[index]})` }}>
+                    <div className={`w-full h-full bg-gradient-to-br ${colors[key]} text-white rounded-2xl shadow-lg`}>
+                      <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
+                      
+                      {/* Fixed header - Icon and Title (always visible, highest z-index) */}
+                      <div className="relative z-20 text-center pt-6 px-6 pb-2">
+                        <div className="text-5xl mb-3 animate-bounce">
+                          {benefit.icon}
                         </div>
-                        
-                        {/* Back side - Detailed information */}
-                        <div className={`absolute inset-0 w-full h-full backface-hidden rotate-y-180 bg-gradient-to-br ${colors[key]} rounded-lg flex flex-col justify-center p-6 text-white shadow-xl`}>
-                          <h3 className="text-xl font-bold mb-4 font-montserrat text-center">
-                            {benefit.title}
-                          </h3>
-                          <p className="text-sm leading-relaxed mb-3 text-center">
-                            {benefit.description}
-                          </p>
-                          <div className="text-xs leading-relaxed space-y-2">
-                            <div className="font-semibold mb-2">How BRAVE develops this:</div>
-                            {benefit.details.slice(0, 3).map((detail, idx) => (
-                              <p key={idx} className="text-xs leading-relaxed">
-                                • {detail}
-                              </p>
-                            ))}
+                        <div className="text-xl font-bold font-montserrat" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                          {benefit.title.toUpperCase()}
+                        </div>
+                      </div>
+                      
+                      {/* Content area that flips - positioned below header */}
+                      <div className="relative z-10 h-52 mx-4 mb-4 perspective-1000">
+                        <div 
+                          className={`relative w-full h-full transform-style-preserve-3d transition-transform duration-700 ${isFlipped ? 'rotate-y-180' : ''}`}
+                        >
+                          
+                          {/* Front content - Simple description */}
+                          <div className="absolute inset-0 w-full h-full backface-hidden flex flex-col justify-center items-center p-4 bg-black bg-opacity-20 rounded-lg">
+                            <div className="text-sm opacity-90 font-medium text-center mb-3">
+                              {benefit.description}
+                            </div>
+                            <div className="text-xs opacity-80">
+                              Click to learn more
+                            </div>
+                          </div>
+                          
+                          {/* Back content - Detailed information */}
+                          <div 
+                            className="absolute inset-0 w-full h-full backface-hidden rotate-y-180 flex flex-col justify-start p-4 bg-black bg-opacity-20 rounded-lg overflow-y-auto"
+                          >
+                            <div className="text-sm leading-relaxed">
+                              <div className="font-semibold mb-3 text-center">How BRAVE develops this:</div>
+                              <div className="space-y-2">
+                                {benefit.details.slice(0, 4).map((detail, idx) => (
+                                  <p key={idx} className="text-xs leading-relaxed">
+                                    • {detail}
+                                  </p>
+                                ))}
+                              </div>
+                              
+                              <div className="mt-3 pt-2 border-t border-white border-opacity-30">
+                                <p className="text-center text-xs opacity-90 font-medium">
+                                  Click to see less
+                                </p>
+                              </div>
+                            </div>
                           </div>
                         </div>
                       </div>
-                    </div>
-                    
-                    {/* Title below card */}
-                    <h3 className="text-xl font-bold mb-4 font-montserrat text-brave-gray text-center">
-                      {benefit.title}
-                    </h3>
-                    <div className="text-center text-brave-teal font-medium italic text-sm">
-                      Click to learn more
                     </div>
                   </div>
                 );
@@ -366,120 +378,98 @@ const Impact = () => {
               </p>
             </div>
             
-            {/* Impact Areas - Flip Cards */}
+            {/* Impact Areas - Animated Statistics Cards */}
             <div className="mb-16">
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
-                {[
-                  {
-                    key: 'confidence-stats',
-                    icon: '💪',
-                    percentage: '89%',
-                    title: 'INCREASED CONFIDENCE',
-                    description: 'Girls report feeling more confident in their abilities after 6 months in BRAVE programs',
-                    details: [
-                      'Self-assessment surveys show significant improvement in personal confidence levels',
-                      'Participants demonstrate increased willingness to take on leadership roles',
-                      'Greater participation in classroom discussions and group activities'
-                    ],
-                    gradient: 'from-brave-teal to-teal-600',
-                    rotation: '-1deg'
-                  },
-                  {
-                    key: 'academic-stats',
-                    icon: '📚',
-                    percentage: '92%',
-                    title: 'ACADEMIC IMPROVEMENT',
-                    description: 'Participants show improved academic performance and increased school engagement',
-                    details: [
-                      'Average grade improvement of 15% across all subjects within one academic year',
-                      'Reduced absenteeism and increased punctuality rates',
-                      'Higher completion rates for homework and class assignments'
-                    ],
-                    gradient: 'from-orange-400 to-orange-600',
-                    rotation: '1deg'
-                  },
-                  {
-                    key: 'selfesteem-stats',
-                    icon: '✨',
-                    percentage: '85%',
-                    title: 'HIGHER SELF-ESTEEM',
-                    description: 'Young women report significantly higher levels of self-worth and personal value',
-                    details: [
-                      'Standardized self-esteem assessments show measurable improvements',
-                      'Reduced negative self-talk and increased positive self-affirmations',
-                      'Greater comfort with personal identity and individual strengths'
-                    ],
-                    gradient: 'from-pink-400 to-pink-600',
-                    rotation: '-0.5deg'
-                  },
-                  {
-                    key: 'relationships-stats',
-                    icon: '🤝',
-                    percentage: '94%',
-                    title: 'STRONGER RELATIONSHIPS',
-                    description: 'Participants develop healthier peer relationships and communication skills',
-                    details: [
-                      'Improved conflict resolution skills in peer and family relationships',
-                      'Enhanced empathy and understanding of diverse perspectives',
-                      'Stronger support networks within the BRAVE community'
-                    ],
-                    gradient: 'from-purple-500 to-purple-700',
-                    rotation: '0.8deg'
-                  }
-                ].map((impact, index) => {
-                  const isFlipped = flippedCards.has(impact.key);
-                  
-                  return (
-                    <div key={impact.key} className="relative cursor-pointer">
-                      {/* Flip card container - using exact same pattern as home screen */}
-                      <div className="relative flex justify-center mb-8 h-80 perspective-1000" onClick={() => toggleCard(impact.key)}>
-                        <div className={`relative w-full max-w-md h-full transform-style-preserve-3d transition-transform duration-700 ${isFlipped ? 'rotate-y-180' : ''}`} style={{ transform: `rotate(${impact.rotation})` }}>
-                          
-                          {/* Front side - Impact statistics */}
-                          <div className={`absolute inset-0 w-full h-full backface-hidden bg-gradient-to-br ${impact.gradient} rounded-lg flex flex-col justify-center items-center p-6 text-white shadow-xl`}>
-                            <div className="text-6xl mb-4 animate-bounce">
-                              {impact.icon}
-                            </div>
-                            <div className="text-4xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
-                              {impact.percentage}
-                            </div>
-                            <div className="text-lg font-semibold text-center">
-                              {impact.title}
-                            </div>
-                          </div>
-                          
-                          {/* Back side - Detailed information */}
-                          <div className={`absolute inset-0 w-full h-full backface-hidden rotate-y-180 bg-gradient-to-br ${impact.gradient} rounded-lg flex flex-col justify-center p-6 text-white shadow-xl`}>
-                            <h3 className="text-xl font-bold mb-4 font-montserrat text-center">
-                              {impact.title}
-                            </h3>
-                            <p className="text-sm leading-relaxed mb-3 text-center">
-                              {impact.description}
-                            </p>
-                            <div className="text-xs leading-relaxed space-y-2">
-                              <div className="font-semibold mb-2">Detailed Impact:</div>
-                              {impact.details.map((detail, idx) => (
-                                <p key={idx} className="text-xs leading-relaxed">
-                                  • {detail}
-                                </p>
-                              ))}
-                            </div>
-                          </div>
-                        </div>
+                {/* Card 1: Confidence */}
+                <div className="group">
+                  <div 
+                    className="bg-gradient-to-br from-brave-teal to-teal-600 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
+                    style={{ transform: 'rotate(-1deg)' }}
+                  >
+                    <div className="absolute inset-0 bg-black bg-opacity-10"></div>
+                    <div className="relative z-10 text-center">
+                      <div className="text-6xl mb-4 animate-bounce">
+                        📈
                       </div>
-                      
-                      {/* Title below card */}
-                      <h3 className="text-xl font-bold mb-4 font-montserrat text-brave-gray text-center">
-                        {impact.title}
-                      </h3>
-                      <div className="text-center text-brave-teal font-medium italic text-sm">
-                        Click to learn more
+                      <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                        CONFIDENCE
+                      </div>
+                      <div className="text-sm mt-3 opacity-90 font-medium">
+                        Building self-assurance and leadership skills
                       </div>
                     </div>
-                  );
-                })}
+                  </div>
+                </div>
+                
+                {/* Card 2: Academic Performance */}
+                <div className="group">
+                  <div 
+                    className="bg-gradient-to-br from-orange-400 to-orange-600 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
+                    style={{ transform: 'rotate(1deg)' }}
+                  >
+                    <div className="absolute inset-0 bg-black bg-opacity-10"></div>
+                    <div className="relative z-10 text-center">
+                      <div className="text-6xl mb-4 animate-bounce">
+                        🎓
+                      </div>
+                      <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                        ACADEMIC
+                      </div>
+                      <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                        PERFORMANCE
+                      </div>
+                      <div className="text-sm mt-3 opacity-90 font-medium">
+                        Improving educational outcomes and achievement
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+                {/* Card 3: Self-Esteem */}
+                <div className="group">
+                  <div 
+                    className="bg-gradient-to-br from-pink-400 to-pink-600 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
+                    style={{ transform: 'rotate(-0.5deg)' }}
+                  >
+                    <div className="absolute inset-0 bg-black bg-opacity-10"></div>
+                    <div className="relative z-10 text-center">
+                      <div className="text-6xl mb-4 animate-bounce">
+                        💪
+                      </div>
+                      <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                        SELF-ESTEEM
+                      </div>
+                      <div className="text-sm mt-3 opacity-90 font-medium">
+                        Fostering positive self-image and worth
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+                {/* Card 4: Relationships */}
+                <div className="group">
+                  <div 
+                    className="bg-gradient-to-br from-purple-500 to-purple-700 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
+                    style={{ transform: 'rotate(0.8deg)' }}
+                  >
+                    <div className="absolute inset-0 bg-black bg-opacity-10"></div>
+                    <div className="relative z-10 text-center">
+                      <div className="text-6xl mb-4 animate-bounce">
+                        🤝
+                      </div>
+                      <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                        RELATIONSHIPS
+                      </div>
+                      <div className="text-sm mt-3 opacity-90 font-medium">
+                        Strengthening connections with family and peers
+                      </div>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
+
           </div>
         </div>
       </div>
