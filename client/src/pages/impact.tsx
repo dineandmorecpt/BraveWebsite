@@ -16,6 +16,63 @@ import mentorshipMoment from "@assets/mentorship-session.jpg";
 const Impact = () => {
   const [selectedStory, setSelectedStory] = useState<string | null>(null);
   const [isStoryDialogOpen, setIsStoryDialogOpen] = useState(false);
+  const [selectedBenefit, setSelectedBenefit] = useState<string | null>(null);
+  const [isBenefitDialogOpen, setIsBenefitDialogOpen] = useState(false);
+
+  const benefits = {
+    resilience: {
+      title: "Resilience",
+      icon: "🛡️",
+      description: "Building inner strength to overcome challenges and bounce back from setbacks with confidence",
+      details: [
+        "Developing emotional regulation skills to manage stress and difficult situations",
+        "Learning coping strategies for personal and community challenges",
+        "Building mental toughness through supportive group activities and mentorship",
+        "Practicing problem-solving skills in safe, encouraging environments",
+        "Creating positive mindsets that view challenges as opportunities for growth",
+        "Establishing support networks that provide strength during difficult times"
+      ]
+    },
+    confidence: {
+      title: "Self-Confidence",
+      icon: "⭐",
+      description: "Developing belief in personal abilities and worth through supportive community engagement",
+      details: [
+        "Participating in leadership opportunities that build self-assurance",
+        "Receiving positive reinforcement and recognition for achievements",
+        "Learning to express opinions and ideas in safe, supportive spaces",
+        "Developing public speaking and presentation skills through group activities",
+        "Building self-worth through meaningful contributions to community projects",
+        "Gaining confidence through skill-building workshops and educational programs"
+      ]
+    },
+    safety: {
+      title: "Safety",
+      icon: "🏠",
+      description: "Creating secure spaces where girls can express themselves freely and build meaningful relationships",
+      details: [
+        "Providing physically safe spaces away from community violence and danger",
+        "Creating emotionally safe environments free from judgment and criticism",
+        "Establishing trusted relationships with mentors and peer support networks",
+        "Offering mental health support and counseling when needed",
+        "Building protective community connections that extend beyond BRAVE programs",
+        "Teaching personal safety skills and awareness for navigating challenging environments"
+      ]
+    },
+    leadership: {
+      title: "Leadership",
+      icon: "👑",
+      description: "Developing skills to guide others and create positive change in communities and beyond",
+      details: [
+        "Training in project management and organizational skills",
+        "Opportunities to mentor younger participants and lead group activities",
+        "Developing communication skills for effective team collaboration",
+        "Learning advocacy skills to speak up for important issues and causes",
+        "Building decision-making abilities through real responsibility and trust",
+        "Creating platforms for girls to lead initiatives that matter to their communities"
+      ]
+    }
+  };
 
   const stories = {
     amahn: {
@@ -83,6 +140,11 @@ const Impact = () => {
   const openStory = (storyKey: string) => {
     setSelectedStory(storyKey);
     setIsStoryDialogOpen(true);
+  };
+
+  const openBenefit = (benefitKey: string) => {
+    setSelectedBenefit(benefitKey);
+    setIsBenefitDialogOpen(true);
   };
 
   return (
@@ -206,6 +268,45 @@ const Impact = () => {
         </DialogContent>
       </Dialog>
 
+      {/* Benefits Dialog */}
+      <Dialog open={isBenefitDialogOpen} onOpenChange={setIsBenefitDialogOpen}>
+        <DialogContent className="max-w-3xl max-h-[80vh] overflow-y-auto">
+          {selectedBenefit && benefits[selectedBenefit] && (
+            <>
+              <DialogHeader>
+                <DialogTitle className="text-3xl font-bold mb-4 text-center">
+                  <span className="text-4xl mr-3">{benefits[selectedBenefit].icon}</span>
+                  {benefits[selectedBenefit].title}
+                </DialogTitle>
+              </DialogHeader>
+              <DialogDescription className="text-base text-gray-700 leading-relaxed space-y-6">
+                <p className="text-lg font-medium text-brave-teal text-center">
+                  {benefits[selectedBenefit].description}
+                </p>
+                
+                <div className="mt-8">
+                  <h4 className="text-xl font-semibold text-brave-gray mb-4">How BRAVE Develops This Benefit:</h4>
+                  <ul className="space-y-3">
+                    {benefits[selectedBenefit].details.map((detail, index) => (
+                      <li key={index} className="flex items-start">
+                        <span className="text-brave-teal mr-3 mt-1 flex-shrink-0">•</span>
+                        <span>{detail}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                
+                <div className="mt-8 p-6 bg-brave-light-gray rounded-lg">
+                  <p className="text-center font-medium text-brave-gray">
+                    Through these comprehensive approaches, BRAVE ensures that every girl develops {benefits[selectedBenefit].title.toLowerCase()} as a foundational strength for her future success and wellbeing.
+                  </p>
+                </div>
+              </DialogDescription>
+            </>
+          )}
+        </DialogContent>
+      </Dialog>
+
       {/* Benefits of BRAVE Section */}
       <div className="py-16 bg-brave-light-gray">
         <div className="container mx-auto px-4">
@@ -222,8 +323,9 @@ const Impact = () => {
               {/* Card 1: Resilience */}
               <div className="group">
                 <div 
-                  className="bg-gradient-to-br from-emerald-500 to-emerald-700 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
+                  className="bg-gradient-to-br from-emerald-500 to-emerald-700 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden cursor-pointer"
                   style={{ transform: 'rotate(-1deg)' }}
+                  onClick={() => openBenefit('resilience')}
                 >
                   <div className="absolute inset-0 bg-black bg-opacity-10"></div>
                   <div className="relative z-10 text-center">
@@ -243,8 +345,9 @@ const Impact = () => {
               {/* Card 2: Self-Confidence */}
               <div className="group">
                 <div 
-                  className="bg-gradient-to-br from-yellow-400 to-amber-600 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
+                  className="bg-gradient-to-br from-yellow-400 to-amber-600 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden cursor-pointer"
                   style={{ transform: 'rotate(1deg)' }}
+                  onClick={() => openBenefit('confidence')}
                 >
                   <div className="absolute inset-0 bg-black bg-opacity-10"></div>
                   <div className="relative z-10 text-center">
@@ -264,8 +367,9 @@ const Impact = () => {
               {/* Card 3: Safety */}
               <div className="group">
                 <div 
-                  className="bg-gradient-to-br from-blue-500 to-blue-700 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
+                  className="bg-gradient-to-br from-blue-500 to-blue-700 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden cursor-pointer"
                   style={{ transform: 'rotate(-0.5deg)' }}
+                  onClick={() => openBenefit('safety')}
                 >
                   <div className="absolute inset-0 bg-black bg-opacity-10"></div>
                   <div className="relative z-10 text-center">
@@ -285,8 +389,9 @@ const Impact = () => {
               {/* Card 4: Leadership */}
               <div className="group">
                 <div 
-                  className="bg-gradient-to-br from-red-500 to-red-700 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
+                  className="bg-gradient-to-br from-red-500 to-red-700 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden cursor-pointer"
                   style={{ transform: 'rotate(0.8deg)' }}
+                  onClick={() => openBenefit('leadership')}
                 >
                   <div className="absolute inset-0 bg-black bg-opacity-10"></div>
                   <div className="relative z-10 text-center">
