@@ -300,54 +300,53 @@ const Impact = () => {
                 const rotations = ['-1deg', '1deg', '-0.5deg', '0.8deg'];
                 
                 return (
-                  <div key={key} className="relative flex justify-center h-80 perspective-1000 cursor-pointer" onClick={() => toggleCard(key)}>
-                    <div 
-                      className={`relative w-full h-full transform-style-preserve-3d transition-transform duration-700 ${isFlipped ? 'rotate-y-180' : ''}`}
-                      style={{ 
-                        transform: !isFlipped ? `rotate(${rotations[index]})` : `rotate(${rotations[index]}) rotateY(180deg)`
-                      }}
-                    >
+                  <div key={key} className="relative h-80 cursor-pointer" onClick={() => toggleCard(key)} style={{ transform: `rotate(${rotations[index]})` }}>
+                    <div className={`w-full h-full bg-gradient-to-br ${colors[key]} text-white rounded-2xl shadow-lg flex flex-col`}>
+                      <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
                       
-                      {/* Front side - Simple title only */}
-                      <div 
-                        className={`absolute inset-0 w-full h-full bg-gradient-to-br ${colors[key]} text-white rounded-2xl shadow-lg flex flex-col justify-center items-center backface-hidden`}
-                      >
-                        <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
-                        <div className="relative z-10 text-center p-6">
-                          <div className="text-7xl mb-6 animate-bounce">
-                            {benefit.icon}
-                          </div>
-                          <div className="text-3xl font-bold font-montserrat" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
-                            {benefit.title.toUpperCase()}
-                          </div>
+                      {/* Fixed header - Icon and Title (never flips) */}
+                      <div className="relative z-10 text-center p-6 flex-shrink-0">
+                        <div className="text-6xl mb-4 animate-bounce">
+                          {benefit.icon}
+                        </div>
+                        <div className="text-2xl font-bold font-montserrat" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                          {benefit.title.toUpperCase()}
                         </div>
                       </div>
                       
-                      {/* Back side - Detailed information */}
-                      <div 
-                        className={`absolute inset-0 w-full h-full bg-gradient-to-br ${colors[key]} rounded-2xl shadow-lg backface-hidden rotate-y-180 p-6 text-white`}
-                      >
-                        <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
-                        <div className="relative z-10 h-full flex flex-col justify-center">
-                          <div className="text-center mb-6">
-                            <div className="text-4xl mb-3">{benefit.icon}</div>
-                            <div className="text-xl font-bold font-montserrat mb-4" style={{ textShadow: '1px 1px 0px rgba(0,0,0,0.3)' }}>
-                              {benefit.title}
+                      {/* Content area that flips */}
+                      <div className="relative flex-1 perspective-1000">
+                        <div 
+                          className={`relative w-full h-full transform-style-preserve-3d transition-transform duration-700 ${isFlipped ? 'rotate-y-180' : ''}`}
+                        >
+                          
+                          {/* Front content - Simple description */}
+                          <div className="absolute inset-0 w-full h-full backface-hidden flex flex-col justify-center items-center p-6">
+                            <div className="text-sm opacity-90 font-medium text-center">
+                              {benefit.description}
+                            </div>
+                            <div className="mt-4 text-xs opacity-80">
+                              Click to learn more
                             </div>
                           </div>
                           
-                          <div className="text-center">
-                            <p className="text-sm font-medium mb-4 opacity-90">
-                              {benefit.description}
-                            </p>
-                            
-                            <div className="text-sm leading-relaxed space-y-2">
-                              <div className="font-semibold mb-3">How BRAVE develops this:</div>
-                              {benefit.details.slice(0, 3).map((detail, idx) => (
-                                <p key={idx} className="text-xs leading-relaxed text-left">
+                          {/* Back content - Detailed information */}
+                          <div 
+                            className="absolute inset-0 w-full h-full backface-hidden rotate-y-180 flex flex-col justify-center p-6"
+                          >
+                            <div className="text-sm leading-relaxed space-y-3">
+                              <div className="font-semibold mb-3 text-center">How BRAVE develops this:</div>
+                              {benefit.details.slice(0, 4).map((detail, idx) => (
+                                <p key={idx} className="text-xs leading-relaxed">
                                   • {detail}
                                 </p>
                               ))}
+                              
+                              <div className="mt-4 pt-3 border-t border-white border-opacity-30">
+                                <p className="text-center text-xs opacity-90 font-medium">
+                                  Click to see less
+                                </p>
+                              </div>
                             </div>
                           </div>
                         </div>
