@@ -134,10 +134,9 @@ const Team = () => {
               <div className="bg-white p-8 rounded-lg shadow-lg">
                 <div className="text-center mb-6">
                   <img 
-                    src="/attached_assets/Audery_1754314130005.jpg" 
+                    src="/attached_assets/generated_images/Professional_BRAVE_team_headshot_825dd849.png" 
                     alt="Audrey February, Fundraiser and Communications Officer" 
-                    className="w-48 h-48 object-cover object-top rounded-full mx-auto mb-4 shadow-lg"
-                    style={{ imageRendering: 'auto' }}
+                    className="w-48 h-48 object-cover object-center rounded-full mx-auto mb-4 shadow-lg"
                   />
                   <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Audrey February</h3>
                   <p className="text-lg font-semibold text-brave-teal">Fundraiser and Communications Officer</p>
