@@ -291,13 +291,139 @@ const Impact = () => {
             <h3 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">
               Measuring Our Impact
             </h3>
-            <div className="text-lg leading-relaxed space-y-6 text-gray-700">
+            <div className="text-lg leading-relaxed space-y-6 text-gray-700 mb-16">
               <p className="max-w-3xl mx-auto">
                 We are dedicated to regular evaluations of our programs. This includes evaluating the impact we have on individual girls' lives, including their confidence, academic performance, self-esteem and relationships with others.
               </p>
               <p className="max-w-3xl mx-auto">
                 We provide opportunities for girls to become educated, healthy, safe and empowered. Through comprehensive assessment and ongoing evaluation, we ensure our programs deliver meaningful, lasting change in the lives of the young women we serve.
               </p>
+            </div>
+            
+            {/* BRAVE Feats - Animated Statistics Cards */}
+            <div className="mb-16">
+              <h4 className="text-4xl font-bold mb-12 font-montserrat text-brave-gray" style={{ letterSpacing: '2px' }}>
+                BRAVE FEATS...
+              </h4>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                {/* Card 1: Road Trips */}
+                <div className="group">
+                  <div 
+                    className="bg-gradient-to-br from-orange-400 to-orange-600 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
+                    style={{ transform: 'rotate(-1deg)' }}
+                  >
+                    <div className="absolute inset-0 bg-black bg-opacity-10"></div>
+                    <div className="relative z-10 text-center">
+                      <div className="text-7xl font-black mb-4 animate-pulse" style={{ fontFamily: 'Impact, Arial Black, sans-serif', textShadow: '3px 3px 0px rgba(0,0,0,0.3)' }}>
+                        08
+                      </div>
+                      <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                        ROAD
+                      </div>
+                      <div className="text-2xl font-bold" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                        TRIPS
+                      </div>
+                      <div className="text-sm mt-3 opacity-90 font-medium">
+                        EXPLORING BEYOND BOUNDARIES
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+                {/* Card 2: Girls Trained */}
+                <div className="group">
+                  <div 
+                    className="bg-gradient-to-br from-gray-600 to-gray-800 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
+                    style={{ transform: 'rotate(1deg)' }}
+                  >
+                    <div className="absolute inset-0 bg-black bg-opacity-10"></div>
+                    <div className="relative z-10 text-center">
+                      <div className="text-7xl font-black mb-4 animate-pulse" style={{ fontFamily: 'Impact, Arial Black, sans-serif', textShadow: '3px 3px 0px rgba(0,0,0,0.3)' }}>
+                        48
+                      </div>
+                      <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                        GIRLS
+                      </div>
+                      <div className="text-2xl font-bold" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                        TRAINED
+                      </div>
+                      <div className="text-sm mt-3 opacity-90 font-medium bg-brave-teal px-3 py-1 rounded-full">
+                        AS JOURNALISTS
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+                {/* Card 3: Safe Spaces */}
+                <div className="group">
+                  <div 
+                    className="bg-gradient-to-br from-brave-teal to-teal-600 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
+                    style={{ transform: 'rotate(-0.5deg)' }}
+                  >
+                    <div className="absolute inset-0 bg-black bg-opacity-10"></div>
+                    <div className="relative z-10 text-center">
+                      <div className="text-7xl font-black mb-4 animate-pulse" style={{ fontFamily: 'Impact, Arial Black, sans-serif', textShadow: '3px 3px 0px rgba(0,0,0,0.3)' }}>
+                        58
+                      </div>
+                      <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                        SAFE
+                      </div>
+                      <div className="text-2xl font-bold" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                        SPACES
+                      </div>
+                      <div className="text-sm mt-3 opacity-90 font-medium bg-orange-500 px-3 py-1 rounded-full">
+                        BENCHES
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+                {/* Card 4: Awards Given */}
+                <div className="group md:col-start-2 lg:col-start-2">
+                  <div 
+                    className="bg-gradient-to-br from-pink-400 to-pink-600 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
+                    style={{ transform: 'rotate(0.8deg)' }}
+                  >
+                    <div className="absolute inset-0 bg-black bg-opacity-10"></div>
+                    <div className="relative z-10 text-center">
+                      <div className="text-7xl font-black mb-4 animate-pulse" style={{ fontFamily: 'Impact, Arial Black, sans-serif', textShadow: '3px 3px 0px rgba(0,0,0,0.3)' }}>
+                        8
+                      </div>
+                      <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                        BRAVE
+                      </div>
+                      <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                        AWARDS
+                      </div>
+                      <div className="text-2xl font-bold" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                        GIVEN
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+                {/* Card 5: Camp Participants */}
+                <div className="group">
+                  <div 
+                    className="bg-gradient-to-br from-brave-teal to-green-600 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
+                    style={{ transform: 'rotate(-0.8deg)' }}
+                  >
+                    <div className="absolute inset-0 bg-black bg-opacity-10"></div>
+                    <div className="relative z-10 text-center">
+                      <div className="text-7xl font-black mb-4 animate-pulse" style={{ fontFamily: 'Impact, Arial Black, sans-serif', textShadow: '3px 3px 0px rgba(0,0,0,0.3)' }}>
+                        500
+                      </div>
+                      <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                        GIRLS
+                      </div>
+                      <div className="text-sm mt-3 opacity-90 font-medium bg-orange-500 px-3 py-1 rounded-full">
+                        PARTICIPATED IN CAMPS
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
             
             {/* Impact Areas Grid */}
