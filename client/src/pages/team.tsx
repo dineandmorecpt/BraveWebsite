@@ -133,19 +133,11 @@ const Team = () => {
               {/* Audrey February */}
               <div className="bg-white p-8 rounded-lg shadow-lg">
                 <div className="text-center mb-6">
-                  {/* Retro photo album style for circular photos */}
-                  <div className="w-52 h-52 mx-auto mb-4 p-2 bg-gradient-to-br from-amber-50 to-yellow-50 rounded-full">
-                    <div className="relative w-full h-full">
-                      <div className="w-full h-full border-4 border-white rounded-full shadow-inner overflow-hidden">
-                        <img 
-                          src={auderyPhoto} 
-                          alt="Audrey February, Fundraiser and Communications Officer" 
-                          className="w-full h-full object-cover object-center filter sepia-[0.05] contrast-105 brightness-95"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-br from-amber-200/5 to-yellow-400/3 mix-blend-multiply rounded-full"></div>
-                      </div>
-                    </div>
-                  </div>
+                  <img 
+                    src={auderyPhoto} 
+                    alt="Audrey February, Fundraiser and Communications Officer" 
+                    className="w-48 h-48 object-cover object-center rounded-full mx-auto mb-4 shadow-lg"
+                  />
                   <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Audrey February</h3>
                   <p className="text-lg font-semibold text-brave-teal">Fundraiser and Communications Officer</p>
                 </div>
