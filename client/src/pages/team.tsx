@@ -136,7 +136,7 @@ const Team = () => {
                   <img 
                     src={auderyPhoto} 
                     alt="Audrey February, Fundraiser and Communications Officer" 
-                    className="w-48 h-48 object-cover object-center rounded-full mx-auto mb-4 shadow-lg"
+                    className="w-48 h-48 object-cover object-top rounded-full mx-auto mb-4 shadow-lg"
                   />
                   <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Audrey February</h3>
                   <p className="text-lg font-semibold text-brave-teal">Fundraiser and Communications Officer</p>
