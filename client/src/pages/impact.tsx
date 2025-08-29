@@ -326,7 +326,8 @@ const Impact = () => {
                       
                       {/* Front side - Icon, Title, and Brief Description */}
                       <div 
-                        className={`flip-card-front bg-gradient-to-br ${colors[key]} text-white rounded-2xl shadow-lg flex flex-col`}
+                        className={`absolute inset-0 w-full h-full backface-hidden bg-gradient-to-br ${colors[key]} text-white rounded-2xl shadow-lg flex flex-col`}
+                        style={{ transform: 'rotateY(0deg)' }}
                       >
                         <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
                         <div className="relative z-10 flex flex-col h-full">
@@ -354,7 +355,8 @@ const Impact = () => {
                       
                       {/* Back side - Title/Icon above detailed text */}
                       <div 
-                        className={`flip-card-back bg-gradient-to-br ${colors[key]} text-white rounded-2xl shadow-lg flex flex-col`}
+                        className={`absolute inset-0 w-full h-full backface-hidden bg-gradient-to-br ${colors[key]} text-white rounded-2xl shadow-lg flex flex-col`}
+                        style={{ transform: 'rotateY(180deg)' }}
                       >
                         <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
                         <div className="relative z-10 h-full flex flex-col">
@@ -490,7 +492,10 @@ const Impact = () => {
                         }}
                       >
                         {/* Front side */}
-                        <div className={`flip-card-front bg-gradient-to-br ${impact.color} text-white rounded-2xl shadow-lg flex flex-col justify-center items-center p-8`}>
+                        <div 
+                          className={`absolute inset-0 w-full h-full backface-hidden bg-gradient-to-br ${impact.color} text-white rounded-2xl shadow-lg flex flex-col justify-center items-center p-8`}
+                          style={{ transform: 'rotateY(0deg)' }}
+                        >
                           <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
                           <div className="relative z-10 text-center">
                             <div className="text-6xl mb-4 animate-bounce">
@@ -509,7 +514,10 @@ const Impact = () => {
                         </div>
                         
                         {/* Back side */}
-                        <div className={`flip-card-back bg-gradient-to-br ${impact.color} text-white rounded-2xl shadow-lg flex flex-col`}>
+                        <div 
+                          className={`absolute inset-0 w-full h-full backface-hidden bg-gradient-to-br ${impact.color} text-white rounded-2xl shadow-lg flex flex-col`}
+                          style={{ transform: 'rotateY(180deg)' }}
+                        >
                           <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
                           <div className="relative z-10 h-full flex flex-col">
                             {/* Header section */}
