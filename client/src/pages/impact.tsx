@@ -336,39 +336,26 @@ const Impact = () => {
                         </div>
                       </div>
                       
-                      {/* Back side - Icon, Title at top, Detailed Information below */}
+                      {/* Back side - Text only, no title or icon */}
                       <div 
-                        className={`absolute inset-0 w-full h-full bg-gradient-to-br ${colors[key]} text-white rounded-2xl shadow-lg backface-hidden rotate-y-180 flex flex-col`}
+                        className={`absolute inset-0 w-full h-full bg-gradient-to-br ${colors[key]} text-white rounded-2xl shadow-lg backface-hidden rotate-y-180 flex flex-col justify-center p-6`}
                       >
                         <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
-                        <div className="relative z-10 flex flex-col h-full">
-                          {/* Header section - same as front */}
-                          <div className="text-center pt-4 px-4 pb-2 flex-shrink-0">
-                            <div className="text-3xl mb-2">
-                              {benefit.icon}
-                            </div>
-                            <div className="text-lg font-bold font-montserrat" style={{ textShadow: '1px 1px 0px rgba(0,0,0,0.3)' }}>
-                              {benefit.title.toUpperCase()}
-                            </div>
-                          </div>
-                          
-                          {/* Content section - detailed information */}
-                          <div className="flex-1 px-4 pb-4 overflow-y-auto">
-                            <div className="text-sm leading-relaxed">
-                              <div className="font-semibold mb-3 text-center">How BRAVE develops this:</div>
-                              <div className="space-y-2">
-                                {benefit.details.slice(0, 4).map((detail, idx) => (
-                                  <p key={idx} className="text-xs leading-relaxed">
-                                    • {detail}
-                                  </p>
-                                ))}
-                              </div>
-                              
-                              <div className="mt-4 pt-3 border-t border-white border-opacity-30">
-                                <p className="text-center text-xs opacity-90 font-medium">
-                                  Click to flip back
+                        <div className="relative z-10 h-full flex flex-col justify-center">
+                          <div className="text-sm leading-relaxed space-y-3">
+                            <div className="font-semibold mb-4 text-center text-lg">How BRAVE develops {benefit.title.toLowerCase()}:</div>
+                            <div className="space-y-3">
+                              {benefit.details.map((detail, idx) => (
+                                <p key={idx} className="text-sm leading-relaxed">
+                                  • {detail}
                                 </p>
-                              </div>
+                              ))}
+                            </div>
+                            
+                            <div className="mt-6 pt-4 border-t border-white border-opacity-30">
+                              <p className="text-center text-sm opacity-90 font-medium">
+                                Click to flip back
+                              </p>
                             </div>
                           </div>
                         </div>
