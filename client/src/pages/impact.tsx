@@ -337,26 +337,37 @@ const Impact = () => {
                         </div>
                       </div>
                       
-                      {/* Back side - Text only, completely clean */}
+                      {/* Back side - Title/Icon above detailed text */}
                       <div 
-                        className={`flip-card-back bg-gradient-to-br ${colors[key]} text-white rounded-2xl shadow-lg flex flex-col justify-start p-6`}
+                        className={`flip-card-back bg-gradient-to-br ${colors[key]} text-white rounded-2xl shadow-lg flex flex-col`}
                       >
                         <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
-                        <div className="relative z-10 h-full flex flex-col justify-start pt-4">
-                          <div className="flex-1 overflow-y-auto">
-                            <div className="space-y-4">
+                        <div className="relative z-10 h-full flex flex-col">
+                          {/* Header section - smaller version */}
+                          <div className="text-center pt-4 px-4 pb-2 flex-shrink-0">
+                            <div className="text-3xl mb-2">
+                              {benefit.icon}
+                            </div>
+                            <div className="text-lg font-bold font-montserrat" style={{ textShadow: '1px 1px 0px rgba(0,0,0,0.3)' }}>
+                              {benefit.title.toUpperCase()}
+                            </div>
+                          </div>
+                          
+                          {/* Content section - detailed text below header */}
+                          <div className="flex-1 px-4 pb-4 overflow-y-auto">
+                            <div className="space-y-3">
                               {benefit.details.map((detail, idx) => (
                                 <p key={idx} className="text-sm leading-relaxed">
                                   • {detail}
                                 </p>
                               ))}
                             </div>
-                          </div>
-                          
-                          <div className="mt-4 pt-4 border-t border-white border-opacity-30 flex-shrink-0">
-                            <p className="text-center text-sm opacity-90 font-medium">
-                              Click to flip back
-                            </p>
+                            
+                            <div className="mt-6 pt-3 border-t border-white border-opacity-30">
+                              <p className="text-center text-sm opacity-90 font-medium">
+                                Click to flip back
+                              </p>
+                            </div>
                           </div>
                         </div>
                       </div>
