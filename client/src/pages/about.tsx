@@ -65,14 +65,7 @@ const About = () => {
             />
           </div>
           
-          <div className="absolute top-[200vh] left-12 hidden lg:block z-10">
-            <AnimatedIllustration 
-              src="/attached_assets/generated_images/cartoon_girl_reading_book_8c9a1102.png" 
-              alt="Cartoon BRAVE girl focused on learning and growth" 
-              size="md" 
-              animation="celebration"
-            />
-          </div>
+
         
         {/* Our Foundation Section */}
         <div className="py-16 bg-brave-light-gray relative">
@@ -82,6 +75,15 @@ const About = () => {
               alt="BRAVE swimming activity promoting wellness" 
               size="sm" 
               animation="float"
+            />
+          </div>
+          
+          <div className="absolute top-20 left-16 hidden lg:block z-10">
+            <AnimatedIllustration 
+              src="/attached_assets/generated_images/cartoon_girl_reading_book_8c9a1102.png" 
+              alt="Cartoon BRAVE girl focused on learning and growth" 
+              size="md" 
+              animation="celebration"
             />
           </div>
           
