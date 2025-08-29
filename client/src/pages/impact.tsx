@@ -341,7 +341,7 @@ const Impact = () => {
                         className={`absolute inset-0 w-full h-full bg-gradient-to-br ${colors[key]} text-white rounded-2xl shadow-lg backface-hidden rotate-y-180 flex flex-col justify-start p-6`}
                       >
                         <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
-                        <div className="relative z-10 h-full flex flex-col justify-start pt-4">
+                        <div className="relative z-10 h-full flex flex-col justify-start pt-4 transform rotate-y-180">
                           <div className="flex-1 overflow-y-auto">
                             <div className="space-y-4">
                               {benefit.details.map((detail, idx) => (
