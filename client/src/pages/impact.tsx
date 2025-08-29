@@ -301,48 +301,50 @@ const Impact = () => {
                 
                 return (
                   <div key={key} className="relative h-80 cursor-pointer" onClick={() => toggleCard(key)} style={{ transform: `rotate(${rotations[index]})` }}>
-                    <div className={`w-full h-full bg-gradient-to-br ${colors[key]} text-white rounded-2xl shadow-lg flex flex-col`}>
+                    <div className={`w-full h-full bg-gradient-to-br ${colors[key]} text-white rounded-2xl shadow-lg`}>
                       <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
                       
-                      {/* Fixed header - Icon and Title (never flips) */}
-                      <div className="relative z-10 text-center p-6 flex-shrink-0">
-                        <div className="text-6xl mb-4 animate-bounce">
+                      {/* Fixed header - Icon and Title (always visible, highest z-index) */}
+                      <div className="relative z-20 text-center pt-6 px-6 pb-2">
+                        <div className="text-5xl mb-3 animate-bounce">
                           {benefit.icon}
                         </div>
-                        <div className="text-2xl font-bold font-montserrat" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                        <div className="text-xl font-bold font-montserrat" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
                           {benefit.title.toUpperCase()}
                         </div>
                       </div>
                       
-                      {/* Content area that flips */}
-                      <div className="relative flex-1 perspective-1000">
+                      {/* Content area that flips - positioned below header */}
+                      <div className="relative z-10 h-52 mx-4 mb-4 perspective-1000">
                         <div 
                           className={`relative w-full h-full transform-style-preserve-3d transition-transform duration-700 ${isFlipped ? 'rotate-y-180' : ''}`}
                         >
                           
                           {/* Front content - Simple description */}
-                          <div className="absolute inset-0 w-full h-full backface-hidden flex flex-col justify-center items-center p-6">
-                            <div className="text-sm opacity-90 font-medium text-center">
+                          <div className="absolute inset-0 w-full h-full backface-hidden flex flex-col justify-center items-center p-4 bg-black bg-opacity-20 rounded-lg">
+                            <div className="text-sm opacity-90 font-medium text-center mb-3">
                               {benefit.description}
                             </div>
-                            <div className="mt-4 text-xs opacity-80">
+                            <div className="text-xs opacity-80">
                               Click to learn more
                             </div>
                           </div>
                           
                           {/* Back content - Detailed information */}
                           <div 
-                            className="absolute inset-0 w-full h-full backface-hidden rotate-y-180 flex flex-col justify-center p-6"
+                            className="absolute inset-0 w-full h-full backface-hidden rotate-y-180 flex flex-col justify-start p-4 bg-black bg-opacity-20 rounded-lg overflow-y-auto"
                           >
-                            <div className="text-sm leading-relaxed space-y-3">
+                            <div className="text-sm leading-relaxed">
                               <div className="font-semibold mb-3 text-center">How BRAVE develops this:</div>
-                              {benefit.details.slice(0, 4).map((detail, idx) => (
-                                <p key={idx} className="text-xs leading-relaxed">
-                                  • {detail}
-                                </p>
-                              ))}
+                              <div className="space-y-2">
+                                {benefit.details.slice(0, 4).map((detail, idx) => (
+                                  <p key={idx} className="text-xs leading-relaxed">
+                                    • {detail}
+                                  </p>
+                                ))}
+                              </div>
                               
-                              <div className="mt-4 pt-3 border-t border-white border-opacity-30">
+                              <div className="mt-3 pt-2 border-t border-white border-opacity-30">
                                 <p className="text-center text-xs opacity-90 font-medium">
                                   Click to see less
                                 </p>
