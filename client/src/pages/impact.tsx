@@ -218,66 +218,89 @@ const Impact = () => {
             </h3>
             <div className="w-24 h-1 bg-brave-teal mx-auto mb-12"></div>
             
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-              {/* Resilience */}
-              <div className="bg-brave-teal text-white p-8 rounded-lg shadow-lg">
-                <div className="mb-6">
-                  <div className="w-16 h-16 mx-auto mb-4 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
-                    <svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M9 12a1 1 0 102 0v-1a1 1 0 00-1-1 1 1 0 100-2 1 1 0 001 1v1a3 3 0 11-2 0z"/>
-                      <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-13a1 1 0 10-2 0v1a1 1 0 002 0V5z" clipRule="evenodd"/>
-                    </svg>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
+              {/* Card 1: Resilience */}
+              <div className="group">
+                <div 
+                  className="bg-gradient-to-br from-emerald-500 to-emerald-700 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
+                  style={{ transform: 'rotate(-1deg)' }}
+                >
+                  <div className="absolute inset-0 bg-black bg-opacity-10"></div>
+                  <div className="relative z-10 text-center">
+                    <div className="text-6xl mb-4 animate-bounce">
+                      🛡️
+                    </div>
+                    <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                      RESILIENCE
+                    </div>
+                    <div className="text-sm mt-3 opacity-90 font-medium">
+                      Building inner strength to overcome challenges and bounce back from setbacks with confidence
+                    </div>
                   </div>
                 </div>
-                <h4 className="text-2xl font-bold mb-4 font-montserrat">RESILIENCE</h4>
-                <p className="text-brave-light-gray">
-                  Building inner strength to overcome challenges and bounce back from setbacks with confidence
-                </p>
               </div>
-
-              {/* Increased Self-Confidence */}
-              <div className="bg-white border-4 border-brave-teal p-8 rounded-lg shadow-lg">
-                <div className="mb-6">
-                  <div className="w-20 h-20 mx-auto mb-4">
-                    <svg className="w-full h-full text-brave-teal" fill="currentColor" viewBox="0 0 24 24">
-                      <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/>
-                    </svg>
+              
+              {/* Card 2: Self-Confidence */}
+              <div className="group">
+                <div 
+                  className="bg-gradient-to-br from-yellow-400 to-amber-600 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
+                  style={{ transform: 'rotate(1deg)' }}
+                >
+                  <div className="absolute inset-0 bg-black bg-opacity-10"></div>
+                  <div className="relative z-10 text-center">
+                    <div className="text-6xl mb-4 animate-bounce">
+                      ⭐
+                    </div>
+                    <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                      SELF-CONFIDENCE
+                    </div>
+                    <div className="text-sm mt-3 opacity-90 font-medium">
+                      Developing belief in personal abilities and worth through supportive community engagement
+                    </div>
                   </div>
                 </div>
-                <h4 className="text-xl font-bold mb-2 text-brave-gray font-montserrat">Increased self-confidence</h4>
-                <p className="text-gray-600 text-sm">
-                  Developing belief in personal abilities and worth through supportive community engagement
-                </p>
               </div>
-
-              {/* Safety */}
-              <div className="bg-brave-teal text-white p-8 rounded-lg shadow-lg">
-                <div className="mb-6">
-                  <div className="w-16 h-16 mx-auto mb-4 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
-                    <svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
-                      <path fillRule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd"/>
-                    </svg>
+              
+              {/* Card 3: Safety */}
+              <div className="group">
+                <div 
+                  className="bg-gradient-to-br from-blue-500 to-blue-700 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
+                  style={{ transform: 'rotate(-0.5deg)' }}
+                >
+                  <div className="absolute inset-0 bg-black bg-opacity-10"></div>
+                  <div className="relative z-10 text-center">
+                    <div className="text-6xl mb-4 animate-bounce">
+                      🏠
+                    </div>
+                    <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                      SAFETY
+                    </div>
+                    <div className="text-sm mt-3 opacity-90 font-medium">
+                      Creating secure spaces where girls can express themselves freely and build meaningful relationships
+                    </div>
                   </div>
                 </div>
-                <h4 className="text-2xl font-bold mb-4 font-montserrat">SAFETY</h4>
-                <p className="text-brave-light-gray">
-                  Creating secure spaces where girls can express themselves freely and build meaningful relationships
-                </p>
               </div>
-
-              {/* Leadership */}
-              <div className="bg-brave-teal text-white p-8 rounded-lg shadow-lg">
-                <div className="mb-6">
-                  <div className="w-16 h-16 mx-auto mb-4 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
-                    <svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M9 6a3 3 0 11-6 0 3 3 0 016 0zM17 6a3 3 0 11-6 0 3 3 0 016 0zM12.93 17c.046-.327.07-.66.07-1a6.97 6.97 0 00-1.5-4.33A5 5 0 0119 16v1h-6.07zM6 11a5 5 0 015 5v1H1v-1a5 5 0 015-5z"/>
-                    </svg>
+              
+              {/* Card 4: Leadership */}
+              <div className="group">
+                <div 
+                  className="bg-gradient-to-br from-red-500 to-red-700 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
+                  style={{ transform: 'rotate(0.8deg)' }}
+                >
+                  <div className="absolute inset-0 bg-black bg-opacity-10"></div>
+                  <div className="relative z-10 text-center">
+                    <div className="text-6xl mb-4 animate-bounce">
+                      👑
+                    </div>
+                    <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                      LEADERSHIP
+                    </div>
+                    <div className="text-sm mt-3 opacity-90 font-medium">
+                      Developing skills to guide others and create positive change in communities and beyond
+                    </div>
                   </div>
                 </div>
-                <h4 className="text-2xl font-bold mb-4 font-montserrat">LEADERSHIP</h4>
-                <p className="text-brave-light-gray">
-                  Developing skills to guide others and create positive change in communities and beyond
-                </p>
               </div>
             </div>
           </div>
