@@ -300,18 +300,11 @@ const Impact = () => {
                 const rotations = ['-1deg', '1deg', '-0.5deg', '0.8deg'];
                 
                 return (
-                  <div key={key} className="flip-card-container min-h-[320px]">
-                    <div 
-                      className="flip-card-inner cursor-pointer"
-                      onClick={() => toggleCard(key)}
-                      style={{ 
-                        transform: isFlipped ? 'rotateY(180deg)' : `rotate(${rotations[index]})`
-                      }}
-                    >
-                      {/* Front of card */}
-                      <div 
-                        className={`flip-card-front bg-gradient-to-br ${colors[key]} text-white p-8 rounded-2xl shadow-lg flex flex-col justify-center items-center`}
-                      >
+                  <div key={key} className="relative flex justify-center h-80 perspective-1000 cursor-pointer" onClick={() => toggleCard(key)}>
+                    <div className={`relative w-full h-full transform-style-preserve-3d transition-transform duration-700 ${isFlipped ? 'rotate-y-180' : ''}`} style={{ transform: isFlipped ? 'rotateY(180deg)' : `rotate(${rotations[index]})` }}>
+                      
+                      {/* Front side - Benefit card */}
+                      <div className={`absolute inset-0 w-full h-full backface-hidden bg-gradient-to-br ${colors[key]} text-white p-8 rounded-2xl shadow-lg flex flex-col justify-center items-center`}>
                         <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
                         <div className="relative z-10 text-center">
                           <div className="text-6xl mb-4 animate-bounce">
@@ -329,32 +322,29 @@ const Impact = () => {
                         </div>
                       </div>
                       
-                      {/* Back of card */}
-                      <div 
-                        className={`flip-card-back bg-gradient-to-br ${colors[key]} text-white p-6 rounded-2xl shadow-lg overflow-y-auto`}
-                      >
+                      {/* Back side - Detailed information */}
+                      <div className={`absolute inset-0 w-full h-full backface-hidden rotate-y-180 bg-gradient-to-br ${colors[key]} rounded-2xl flex flex-col justify-center p-6 text-white shadow-xl`}>
                         <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
                         <div className="relative z-10 h-full flex flex-col">
                           <div className="text-center mb-4">
                             <div className="text-3xl mb-2">{benefit.icon}</div>
-                            <div className="text-lg font-bold" style={{ textShadow: '1px 1px 0px rgba(0,0,0,0.3)' }}>
+                            <div className="text-xl font-bold font-montserrat" style={{ textShadow: '1px 1px 0px rgba(0,0,0,0.3)' }}>
                               {benefit.title}
                             </div>
                           </div>
                           
-                          <div className="text-sm leading-relaxed space-y-3 flex-1">
-                            <div className="font-semibold mb-3">How BRAVE develops this:</div>
+                          <div className="text-sm leading-relaxed space-y-2 flex-1 overflow-y-auto">
+                            <div className="font-semibold mb-3 text-center">How BRAVE develops this:</div>
                             {benefit.details.slice(0, 4).map((detail, idx) => (
-                              <div key={idx} className="flex items-start">
-                                <span className="text-white mr-2 mt-1 flex-shrink-0">•</span>
-                                <span className="text-sm">{detail}</span>
-                              </div>
+                              <p key={idx} className="text-xs leading-relaxed mb-2">
+                                • {detail}
+                              </p>
                             ))}
                             
                             <div className="mt-4 pt-3 border-t border-white border-opacity-30">
-                              <div className="text-center text-sm opacity-90 font-medium">
+                              <p className="text-center text-xs opacity-90 font-medium">
                                 Click to flip back
-                              </div>
+                              </p>
                             </div>
                           </div>
                         </div>
