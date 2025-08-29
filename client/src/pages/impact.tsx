@@ -300,174 +300,98 @@ const Impact = () => {
               </p>
             </div>
             
-            {/* BRAVE Feats - Animated Statistics Cards */}
+            {/* Impact Areas - Animated Statistics Cards */}
             <div className="mb-16">
-              <h4 className="text-4xl font-bold mb-12 font-montserrat text-brave-gray" style={{ letterSpacing: '2px' }}>
-                BRAVE FEATS...
-              </h4>
-              
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
-                {/* Card 1: Road Trips */}
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
+                {/* Card 1: Confidence */}
                 <div className="group">
                   <div 
-                    className="bg-gradient-to-br from-orange-400 to-orange-600 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
+                    className="bg-gradient-to-br from-brave-teal to-teal-600 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
                     style={{ transform: 'rotate(-1deg)' }}
                   >
                     <div className="absolute inset-0 bg-black bg-opacity-10"></div>
                     <div className="relative z-10 text-center">
-                      <div className="text-7xl font-black mb-4 animate-pulse" style={{ fontFamily: 'Impact, Arial Black, sans-serif', textShadow: '3px 3px 0px rgba(0,0,0,0.3)' }}>
-                        08
+                      <div className="text-6xl mb-4 animate-bounce">
+                        📈
                       </div>
                       <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
-                        ROAD
-                      </div>
-                      <div className="text-2xl font-bold" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
-                        TRIPS
+                        CONFIDENCE
                       </div>
                       <div className="text-sm mt-3 opacity-90 font-medium">
-                        EXPLORING BEYOND BOUNDARIES
+                        Building self-assurance and leadership skills
                       </div>
                     </div>
                   </div>
                 </div>
                 
-                {/* Card 2: Girls Trained */}
+                {/* Card 2: Academic Performance */}
                 <div className="group">
                   <div 
-                    className="bg-gradient-to-br from-gray-600 to-gray-800 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
+                    className="bg-gradient-to-br from-orange-400 to-orange-600 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
                     style={{ transform: 'rotate(1deg)' }}
                   >
                     <div className="absolute inset-0 bg-black bg-opacity-10"></div>
                     <div className="relative z-10 text-center">
-                      <div className="text-7xl font-black mb-4 animate-pulse" style={{ fontFamily: 'Impact, Arial Black, sans-serif', textShadow: '3px 3px 0px rgba(0,0,0,0.3)' }}>
-                        48
+                      <div className="text-6xl mb-4 animate-bounce">
+                        🎓
                       </div>
                       <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
-                        GIRLS
+                        ACADEMIC
                       </div>
-                      <div className="text-2xl font-bold" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
-                        TRAINED
+                      <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                        PERFORMANCE
                       </div>
-                      <div className="text-sm mt-3 opacity-90 font-medium bg-brave-teal px-3 py-1 rounded-full">
-                        AS JOURNALISTS
+                      <div className="text-sm mt-3 opacity-90 font-medium">
+                        Improving educational outcomes and achievement
                       </div>
                     </div>
                   </div>
                 </div>
                 
-                {/* Card 3: Safe Spaces */}
+                {/* Card 3: Self-Esteem */}
                 <div className="group">
                   <div 
-                    className="bg-gradient-to-br from-brave-teal to-teal-600 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
+                    className="bg-gradient-to-br from-pink-400 to-pink-600 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
                     style={{ transform: 'rotate(-0.5deg)' }}
                   >
                     <div className="absolute inset-0 bg-black bg-opacity-10"></div>
                     <div className="relative z-10 text-center">
-                      <div className="text-7xl font-black mb-4 animate-pulse" style={{ fontFamily: 'Impact, Arial Black, sans-serif', textShadow: '3px 3px 0px rgba(0,0,0,0.3)' }}>
-                        58
+                      <div className="text-6xl mb-4 animate-bounce">
+                        💪
                       </div>
                       <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
-                        SAFE
+                        SELF-ESTEEM
                       </div>
-                      <div className="text-2xl font-bold" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
-                        SPACES
-                      </div>
-                      <div className="text-sm mt-3 opacity-90 font-medium bg-orange-500 px-3 py-1 rounded-full">
-                        BENCHES
+                      <div className="text-sm mt-3 opacity-90 font-medium">
+                        Fostering positive self-image and worth
                       </div>
                     </div>
                   </div>
                 </div>
                 
-                {/* Card 4: Awards Given */}
-                <div className="group md:col-start-2 lg:col-start-2">
+                {/* Card 4: Relationships */}
+                <div className="group">
                   <div 
-                    className="bg-gradient-to-br from-pink-400 to-pink-600 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
+                    className="bg-gradient-to-br from-purple-500 to-purple-700 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
                     style={{ transform: 'rotate(0.8deg)' }}
                   >
                     <div className="absolute inset-0 bg-black bg-opacity-10"></div>
                     <div className="relative z-10 text-center">
-                      <div className="text-7xl font-black mb-4 animate-pulse" style={{ fontFamily: 'Impact, Arial Black, sans-serif', textShadow: '3px 3px 0px rgba(0,0,0,0.3)' }}>
-                        8
+                      <div className="text-6xl mb-4 animate-bounce">
+                        🤝
                       </div>
                       <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
-                        BRAVE
+                        RELATIONSHIPS
                       </div>
-                      <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
-                        AWARDS
-                      </div>
-                      <div className="text-2xl font-bold" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
-                        GIVEN
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                
-                {/* Card 5: Camp Participants */}
-                <div className="group">
-                  <div 
-                    className="bg-gradient-to-br from-brave-teal to-green-600 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden"
-                    style={{ transform: 'rotate(-0.8deg)' }}
-                  >
-                    <div className="absolute inset-0 bg-black bg-opacity-10"></div>
-                    <div className="relative z-10 text-center">
-                      <div className="text-7xl font-black mb-4 animate-pulse" style={{ fontFamily: 'Impact, Arial Black, sans-serif', textShadow: '3px 3px 0px rgba(0,0,0,0.3)' }}>
-                        500
-                      </div>
-                      <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
-                        GIRLS
-                      </div>
-                      <div className="text-sm mt-3 opacity-90 font-medium bg-orange-500 px-3 py-1 rounded-full">
-                        PARTICIPATED IN CAMPS
+                      <div className="text-sm mt-3 opacity-90 font-medium">
+                        Strengthening connections with family and peers
                       </div>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
-            
-            {/* Impact Areas Grid */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mt-12">
-              <div className="bg-brave-light-gray p-6 rounded-lg">
-                <div className="text-brave-teal text-3xl font-bold mb-3">
-                  📈
-                </div>
-                <h4 className="font-semibold text-brave-gray mb-2">Confidence</h4>
-                <p className="text-sm text-gray-600">
-                  Building self-assurance and leadership skills
-                </p>
-              </div>
-              
-              <div className="bg-brave-light-gray p-6 rounded-lg">
-                <div className="text-brave-teal text-3xl font-bold mb-3">
-                  🎓
-                </div>
-                <h4 className="font-semibold text-brave-gray mb-2">Academic Performance</h4>
-                <p className="text-sm text-gray-600">
-                  Improving educational outcomes and achievement
-                </p>
-              </div>
-              
-              <div className="bg-brave-light-gray p-6 rounded-lg">
-                <div className="text-brave-teal text-3xl font-bold mb-3">
-                  💪
-                </div>
-                <h4 className="font-semibold text-brave-gray mb-2">Self-Esteem</h4>
-                <p className="text-sm text-gray-600">
-                  Fostering positive self-image and worth
-                </p>
-              </div>
-              
-              <div className="bg-brave-light-gray p-6 rounded-lg">
-                <div className="text-brave-teal text-3xl font-bold mb-3">
-                  🤝
-                </div>
-                <h4 className="font-semibold text-brave-gray mb-2">Relationships</h4>
-                <p className="text-sm text-gray-600">
-                  Strengthening connections with family and peers
-                </p>
-              </div>
-            </div>
+
           </div>
         </div>
       </div>
