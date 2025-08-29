@@ -84,17 +84,17 @@ const PolaroidTimeline = () => {
     }
   ];
 
-  // Define positions for polaroid photos in a flowing path
+  // Define positions for polaroid photos in chronological flowing path
   const getPhotoPosition = (index: number) => {
     const positions = [
-      { x: 100, y: 80, rotation: -3 },
-      { x: 380, y: 120, rotation: 2 },
-      { x: 660, y: 80, rotation: -1 },
-      { x: 940, y: 140, rotation: 3 },
-      { x: 100, y: 320, rotation: 1 },
-      { x: 380, y: 280, rotation: -2 },
-      { x: 660, y: 320, rotation: 2 },
-      { x: 940, y: 260, rotation: -1 }
+      { x: 100, y: 80, rotation: -3 },    // 2022-2024
+      { x: 380, y: 120, rotation: 2 },    // 2019-2021
+      { x: 660, y: 80, rotation: -1 },    // 2018
+      { x: 940, y: 140, rotation: 3 },    // 2017
+      { x: 940, y: 280, rotation: -1 },   // 2016
+      { x: 660, y: 320, rotation: 2 },    // 2015
+      { x: 380, y: 280, rotation: -2 },   // 2012-2014
+      { x: 100, y: 320, rotation: 1 }     // 2011
     ];
     return positions[index] || { x: 100, y: 80, rotation: 0 };
   };
@@ -166,10 +166,10 @@ const PolaroidTimeline = () => {
               </filter>
             </defs>
             
-            {/* Main timeline path */}
+            {/* Main timeline path - follows chronological order */}
             <path
               className="timeline-path"
-              d="M 150 100 Q 300 60, 430 120 T 710 100 T 990 140 L 990 280 Q 850 240, 710 280 T 430 300 T 150 280 Z"
+              d="M 200 180 Q 300 150, 480 220 Q 600 160, 760 180 Q 900 200, 1040 240 Q 1040 300, 990 380 Q 850 400, 760 420 Q 600 400, 480 380 Q 300 350, 200 420"
               stroke="#f59e0b"
               strokeWidth="4"
               fill="none"
