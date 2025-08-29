@@ -300,7 +300,7 @@ const Impact = () => {
                 const rotations = ['-1deg', '1deg', '-0.5deg', '0.8deg'];
                 
                 return (
-                  <div key={key} className="relative flex justify-center h-80 perspective-1000 cursor-pointer" onClick={() => toggleCard(key)}>
+                  <div key={key} className="relative flex justify-center h-96 perspective-1000 cursor-pointer" onClick={() => toggleCard(key)}>
                     <div 
                       className={`relative w-full h-full transform-style-preserve-3d transition-transform duration-700 ${isFlipped ? 'rotate-y-180' : ''}`}
                       style={{ 
@@ -338,11 +338,11 @@ const Impact = () => {
                       
                       {/* Back side - Text only, completely clean */}
                       <div 
-                        className={`absolute inset-0 w-full h-full bg-gradient-to-br ${colors[key]} text-white rounded-2xl shadow-lg backface-hidden rotate-y-180 flex flex-col justify-center p-8`}
+                        className={`absolute inset-0 w-full h-full bg-gradient-to-br ${colors[key]} text-white rounded-2xl shadow-lg backface-hidden rotate-y-180 flex flex-col justify-start p-6`}
                       >
                         <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
-                        <div className="relative z-10 h-full flex flex-col justify-center">
-                          <div className="text-sm leading-relaxed space-y-4">
+                        <div className="relative z-10 h-full flex flex-col justify-start pt-4">
+                          <div className="flex-1 overflow-y-auto">
                             <div className="space-y-4">
                               {benefit.details.map((detail, idx) => (
                                 <p key={idx} className="text-sm leading-relaxed">
@@ -350,12 +350,12 @@ const Impact = () => {
                                 </p>
                               ))}
                             </div>
-                            
-                            <div className="mt-8 pt-4 border-t border-white border-opacity-30">
-                              <p className="text-center text-sm opacity-90 font-medium">
-                                Click to flip back
-                              </p>
-                            </div>
+                          </div>
+                          
+                          <div className="mt-4 pt-4 border-t border-white border-opacity-30 flex-shrink-0">
+                            <p className="text-center text-sm opacity-90 font-medium">
+                              Click to flip back
+                            </p>
                           </div>
                         </div>
                       </div>
