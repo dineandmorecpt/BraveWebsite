@@ -129,7 +129,7 @@ const PolaroidTimeline = () => {
       });
       
       gsap.to('.timeline-path', {
-        strokeDashoffset: pathLength * (1 - (currentStep + 1) / timelineEntries.length),
+        strokeDashoffset: pathLength * ((currentStep + 1) / timelineEntries.length),
         duration: 1,
         ease: 'power2.out'
       });
