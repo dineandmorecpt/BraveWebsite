@@ -16,8 +16,7 @@ import mentorshipMoment from "@assets/mentorship-session.jpg";
 const Impact = () => {
   const [selectedStory, setSelectedStory] = useState<string | null>(null);
   const [isStoryDialogOpen, setIsStoryDialogOpen] = useState(false);
-  const [selectedBenefit, setSelectedBenefit] = useState<string | null>(null);
-  const [isBenefitDialogOpen, setIsBenefitDialogOpen] = useState(false);
+  const [flippedCards, setFlippedCards] = useState<Set<string>>(new Set());
 
   const benefits = {
     resilience: {
@@ -142,9 +141,16 @@ const Impact = () => {
     setIsStoryDialogOpen(true);
   };
 
-  const openBenefit = (benefitKey: string) => {
-    setSelectedBenefit(benefitKey);
-    setIsBenefitDialogOpen(true);
+  const toggleCard = (cardKey: string) => {
+    setFlippedCards(prev => {
+      const newSet = new Set(prev);
+      if (newSet.has(cardKey)) {
+        newSet.delete(cardKey);
+      } else {
+        newSet.add(cardKey);
+      }
+      return newSet;
+    });
   };
 
   return (
@@ -239,26 +245,26 @@ const Impact = () => {
       {/* Story Dialog */}
       <Dialog open={isStoryDialogOpen} onOpenChange={setIsStoryDialogOpen}>
         <DialogContent className="max-w-4xl max-h-[80vh] overflow-y-auto">
-          {selectedStory && stories[selectedStory] && (
+          {selectedStory && stories[selectedStory as keyof typeof stories] && (
             <>
               <DialogHeader>
                 <DialogTitle className="text-2xl font-bold mb-4">
-                  {stories[selectedStory].name}
+                  {stories[selectedStory as keyof typeof stories].name}
                 </DialogTitle>
                 <p className="text-brave-teal font-medium mb-6">
-                  {stories[selectedStory].title}
+                  {stories[selectedStory as keyof typeof stories].title}
                 </p>
               </DialogHeader>
               <div className="w-full max-w-md mx-auto bg-gray-200 rounded-lg overflow-hidden mb-6">
                 <img 
-                  src={stories[selectedStory].photo} 
-                  alt={`${stories[selectedStory].name}, ${stories[selectedStory].title}`}
+                  src={stories[selectedStory as keyof typeof stories].photo} 
+                  alt={`${stories[selectedStory as keyof typeof stories].name}, ${stories[selectedStory as keyof typeof stories].title}`}
                   className="w-full h-auto object-cover object-top"
                 />
               </div>
               <DialogDescription className="text-base text-gray-700 leading-relaxed space-y-4">
-                {stories[selectedStory].fullStory.map((paragraph, index) => (
-                  <p key={index} className={index === stories[selectedStory].fullStory.length - 1 ? "text-brave-teal font-semibold" : ""}>
+                {stories[selectedStory as keyof typeof stories].fullStory.map((paragraph: string, index: number) => (
+                  <p key={index} className={index === stories[selectedStory as keyof typeof stories].fullStory.length - 1 ? "text-brave-teal font-semibold" : ""}>
                     {paragraph}
                   </p>
                 ))}
@@ -268,44 +274,7 @@ const Impact = () => {
         </DialogContent>
       </Dialog>
 
-      {/* Benefits Dialog */}
-      <Dialog open={isBenefitDialogOpen} onOpenChange={setIsBenefitDialogOpen}>
-        <DialogContent className="max-w-3xl max-h-[80vh] overflow-y-auto">
-          {selectedBenefit && benefits[selectedBenefit] && (
-            <>
-              <DialogHeader>
-                <DialogTitle className="text-3xl font-bold mb-4 text-center">
-                  <span className="text-4xl mr-3">{benefits[selectedBenefit].icon}</span>
-                  {benefits[selectedBenefit].title}
-                </DialogTitle>
-              </DialogHeader>
-              <DialogDescription className="text-base text-gray-700 leading-relaxed space-y-6">
-                <p className="text-lg font-medium text-brave-teal text-center">
-                  {benefits[selectedBenefit].description}
-                </p>
-                
-                <div className="mt-8">
-                  <h4 className="text-xl font-semibold text-brave-gray mb-4">How BRAVE Develops This Benefit:</h4>
-                  <ul className="space-y-3">
-                    {benefits[selectedBenefit].details.map((detail, index) => (
-                      <li key={index} className="flex items-start">
-                        <span className="text-brave-teal mr-3 mt-1 flex-shrink-0">•</span>
-                        <span>{detail}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                
-                <div className="mt-8 p-6 bg-brave-light-gray rounded-lg">
-                  <p className="text-center font-medium text-brave-gray">
-                    Through these comprehensive approaches, BRAVE ensures that every girl develops {benefits[selectedBenefit].title.toLowerCase()} as a foundational strength for her future success and wellbeing.
-                  </p>
-                </div>
-              </DialogDescription>
-            </>
-          )}
-        </DialogContent>
-      </Dialog>
+
 
       {/* Benefits of BRAVE Section */}
       <div className="py-16 bg-brave-light-gray">
@@ -320,93 +289,88 @@ const Impact = () => {
             <div className="w-24 h-1 bg-brave-teal mx-auto mb-12"></div>
             
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
-              {/* Card 1: Resilience */}
-              <div className="group">
-                <div 
-                  className="bg-gradient-to-br from-emerald-500 to-emerald-700 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden cursor-pointer"
-                  style={{ transform: 'rotate(-1deg)' }}
-                  onClick={() => openBenefit('resilience')}
-                >
-                  <div className="absolute inset-0 bg-black bg-opacity-10"></div>
-                  <div className="relative z-10 text-center">
-                    <div className="text-6xl mb-4 animate-bounce">
-                      🛡️
-                    </div>
-                    <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
-                      RESILIENCE
-                    </div>
-                    <div className="text-sm mt-3 opacity-90 font-medium">
-                      Building inner strength to overcome challenges and bounce back from setbacks with confidence
-                    </div>
-                  </div>
-                </div>
-              </div>
-              
-              {/* Card 2: Self-Confidence */}
-              <div className="group">
-                <div 
-                  className="bg-gradient-to-br from-yellow-400 to-amber-600 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden cursor-pointer"
-                  style={{ transform: 'rotate(1deg)' }}
-                  onClick={() => openBenefit('confidence')}
-                >
-                  <div className="absolute inset-0 bg-black bg-opacity-10"></div>
-                  <div className="relative z-10 text-center">
-                    <div className="text-6xl mb-4 animate-bounce">
-                      ⭐
-                    </div>
-                    <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
-                      SELF-CONFIDENCE
-                    </div>
-                    <div className="text-sm mt-3 opacity-90 font-medium">
-                      Developing belief in personal abilities and worth through supportive community engagement
-                    </div>
-                  </div>
-                </div>
-              </div>
-              
-              {/* Card 3: Safety */}
-              <div className="group">
-                <div 
-                  className="bg-gradient-to-br from-blue-500 to-blue-700 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden cursor-pointer"
-                  style={{ transform: 'rotate(-0.5deg)' }}
-                  onClick={() => openBenefit('safety')}
-                >
-                  <div className="absolute inset-0 bg-black bg-opacity-10"></div>
-                  <div className="relative z-10 text-center">
-                    <div className="text-6xl mb-4 animate-bounce">
-                      🏠
-                    </div>
-                    <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
-                      SAFETY
-                    </div>
-                    <div className="text-sm mt-3 opacity-90 font-medium">
-                      Creating secure spaces where girls can express themselves freely and build meaningful relationships
-                    </div>
-                  </div>
-                </div>
-              </div>
-              
-              {/* Card 4: Leadership */}
-              <div className="group">
-                <div 
-                  className="bg-gradient-to-br from-red-500 to-red-700 text-white p-8 rounded-2xl shadow-lg transform transition-all duration-300 hover:scale-105 hover:rotate-2 min-h-[280px] flex flex-col justify-center items-center relative overflow-hidden cursor-pointer"
-                  style={{ transform: 'rotate(0.8deg)' }}
-                  onClick={() => openBenefit('leadership')}
-                >
-                  <div className="absolute inset-0 bg-black bg-opacity-10"></div>
-                  <div className="relative z-10 text-center">
-                    <div className="text-6xl mb-4 animate-bounce">
-                      👑
-                    </div>
-                    <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
-                      LEADERSHIP
-                    </div>
-                    <div className="text-sm mt-3 opacity-90 font-medium">
-                      Developing skills to guide others and create positive change in communities and beyond
+              {Object.entries(benefits).map(([key, benefit], index) => {
+                const isFlipped = flippedCards.has(key);
+                const colors: Record<string, string> = {
+                  resilience: 'from-emerald-500 to-emerald-700',
+                  confidence: 'from-yellow-400 to-amber-600',
+                  safety: 'from-blue-500 to-blue-700',
+                  leadership: 'from-red-500 to-red-700'
+                };
+                const rotations = ['-1deg', '1deg', '-0.5deg', '0.8deg'];
+                
+                return (
+                  <div key={key} className="group perspective-1000" style={{ perspective: '1000px' }}>
+                    <div 
+                      className={`relative w-full min-h-[320px] cursor-pointer transition-transform duration-700 transform-style-preserve-3d ${
+                        isFlipped ? 'rotate-y-180' : ''
+                      }`}
+                      onClick={() => toggleCard(key)}
+                      style={{ 
+                        transformStyle: 'preserve-3d',
+                        transform: isFlipped ? 'rotateY(180deg)' : `rotate(${rotations[index]})`
+                      }}
+                    >
+                      {/* Front of card */}
+                      <div 
+                        className={`absolute inset-0 w-full h-full bg-gradient-to-br ${colors[key]} text-white p-8 rounded-2xl shadow-lg flex flex-col justify-center items-center backface-hidden`}
+                        style={{ backfaceVisibility: 'hidden' }}
+                      >
+                        <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
+                        <div className="relative z-10 text-center">
+                          <div className="text-6xl mb-4 animate-bounce">
+                            {benefit.icon}
+                          </div>
+                          <div className="text-2xl font-bold mb-2" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                            {benefit.title.toUpperCase()}
+                          </div>
+                          <div className="text-sm mt-3 opacity-90 font-medium">
+                            {benefit.description}
+                          </div>
+                          <div className="mt-4 text-xs opacity-80">
+                            Click to learn more
+                          </div>
+                        </div>
+                      </div>
+                      
+                      {/* Back of card */}
+                      <div 
+                        className={`absolute inset-0 w-full h-full bg-gradient-to-br ${colors[key]} text-white p-6 rounded-2xl shadow-lg backface-hidden overflow-y-auto`}
+                        style={{ 
+                          backfaceVisibility: 'hidden',
+                          transform: 'rotateY(180deg)'
+                        }}
+                      >
+                        <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
+                        <div className="relative z-10 h-full">
+                          <div className="text-center mb-4">
+                            <div className="text-3xl mb-2">{benefit.icon}</div>
+                            <div className="text-lg font-bold" style={{ textShadow: '1px 1px 0px rgba(0,0,0,0.3)' }}>
+                              {benefit.title}
+                            </div>
+                          </div>
+                          
+                          <div className="text-xs leading-relaxed space-y-2">
+                            <div className="font-semibold mb-2">How BRAVE develops this:</div>
+                            {benefit.details.slice(0, 3).map((detail, idx) => (
+                              <div key={idx} className="flex items-start">
+                                <span className="mr-2 mt-0.5 flex-shrink-0">•</span>
+                                <span className="text-xs">{detail}</span>
+                              </div>
+                            ))}
+                            
+                            <div className="mt-3 pt-2 border-t border-white border-opacity-30">
+                              <div className="text-center text-xs opacity-90 font-medium">
+                                Click to flip back
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
                     </div>
                   </div>
-                </div>
-              </div>
+                );
+              })}
             </div>
           </div>
         </div>
