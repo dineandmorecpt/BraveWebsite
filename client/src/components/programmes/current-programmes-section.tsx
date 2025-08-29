@@ -93,14 +93,15 @@ const CurrentProgrammesSection = () => {
         {/* Programs Header Image */}
         <div className="flex justify-center mb-8">
           <img 
-            src="/attached_assets/generated_images/cartoon_girl_with_computer_a04e3ae0.png" 
-            alt="BRAVE programmes illustration showing girl engaged in educational technology"
-            className="max-w-md w-full h-auto rounded-lg shadow-md animate-float"
+            src="/attached_assets/generated_images/Educational_empowerment_illustration_3afacf20.png" 
+            alt="BRAVE programmes illustration showing diverse young women engaged in educational activities and empowerment"
+            className="max-w-lg w-full h-auto rounded-lg shadow-md animate-float"
             style={{ 
               imageRendering: 'auto',
               filter: 'none',
               backfaceVisibility: 'hidden',
-              transform: 'translateZ(0)'
+              transform: 'translateZ(0)',
+              maxWidth: '500px'
             }}
           />
         </div>
