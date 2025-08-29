@@ -336,15 +336,14 @@ const Impact = () => {
                         </div>
                       </div>
                       
-                      {/* Back side - Text only, no title or icon */}
+                      {/* Back side - Text only, completely clean */}
                       <div 
-                        className={`absolute inset-0 w-full h-full bg-gradient-to-br ${colors[key]} text-white rounded-2xl shadow-lg backface-hidden rotate-y-180 flex flex-col justify-center p-6`}
+                        className={`absolute inset-0 w-full h-full bg-gradient-to-br ${colors[key]} text-white rounded-2xl shadow-lg backface-hidden rotate-y-180 flex flex-col justify-center p-8`}
                       >
                         <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
                         <div className="relative z-10 h-full flex flex-col justify-center">
-                          <div className="text-sm leading-relaxed space-y-3">
-                            <div className="font-semibold mb-4 text-center text-lg">How BRAVE develops {benefit.title.toLowerCase()}:</div>
-                            <div className="space-y-3">
+                          <div className="text-sm leading-relaxed space-y-4">
+                            <div className="space-y-4">
                               {benefit.details.map((detail, idx) => (
                                 <p key={idx} className="text-sm leading-relaxed">
                                   • {detail}
@@ -352,7 +351,7 @@ const Impact = () => {
                               ))}
                             </div>
                             
-                            <div className="mt-6 pt-4 border-t border-white border-opacity-30">
+                            <div className="mt-8 pt-4 border-t border-white border-opacity-30">
                               <p className="text-center text-sm opacity-90 font-medium">
                                 Click to flip back
                               </p>
