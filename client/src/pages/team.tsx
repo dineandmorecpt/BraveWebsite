@@ -140,7 +140,7 @@ const Team = () => {
                         <img 
                           src={auderyPhoto} 
                           alt="Audrey February, Fundraiser and Communications Officer" 
-                          className="w-full h-full object-cover object-top filter sepia-[0.05] contrast-105 brightness-95"
+                          className="w-full h-full object-cover object-center filter sepia-[0.05] contrast-105 brightness-95"
                         />
                         <div className="absolute inset-0 bg-gradient-to-br from-amber-200/5 to-yellow-400/3 mix-blend-multiply rounded-full"></div>
                       </div>
