@@ -315,9 +315,11 @@ const Impact = () => {
                 return (
                   <div key={key} className="flip-card-container h-96 cursor-pointer" onClick={() => toggleCard(key)}>
                     <div 
-                      className={`flip-card-inner ${isFlipped ? 'rotate-y-180' : ''}`}
+                      className="flip-card-inner"
                       style={{ 
-                        transform: `rotate(${rotations[index]}) ${isFlipped ? 'rotateY(180deg)' : ''}`,
+                        transform: isFlipped 
+                          ? `rotate(${rotations[index]}) rotateY(180deg)` 
+                          : `rotate(${rotations[index]})`,
                         transition: 'transform 0.7s',
                       }}
                     >
@@ -479,9 +481,11 @@ const Impact = () => {
                   return (
                     <div key={impact.key} className="flip-card-container h-80 cursor-pointer" onClick={() => toggleImpactCard(impact.key)}>
                       <div 
-                        className={`flip-card-inner ${isFlipped ? 'rotate-y-180' : ''}`}
+                        className="flip-card-inner"
                         style={{ 
-                          transform: `rotate(${impact.rotation}) ${isFlipped ? 'rotateY(180deg)' : ''}`,
+                          transform: isFlipped 
+                            ? `rotate(${impact.rotation}) rotateY(180deg)` 
+                            : `rotate(${impact.rotation})`,
                           transition: 'transform 0.7s',
                         }}
                       >
