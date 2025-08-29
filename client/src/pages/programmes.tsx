@@ -87,7 +87,11 @@ const Programmes = () => {
                       <img 
                         src={portrait1} 
                         alt="BRAVE participant radiating confidence and joy" 
-                        className="w-full h-72 object-cover retro-photo-filter"
+                        className="w-full h-72 retro-photo-filter"
+                        style={{ 
+                          objectFit: 'cover', 
+                          objectPosition: 'center top'
+                        }}
                       />
                       <div className="retro-photo-overlay"></div>
                       <div className="photo-caption">
