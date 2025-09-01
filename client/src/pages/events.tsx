@@ -303,85 +303,95 @@ const Events = () => {
       </div>
 
       {/* Upcoming Events Section */}
-      <div 
-        className="py-16 relative bg-cover bg-center bg-no-repeat"
-        style={{
-          backgroundImage: `url('/attached_assets/image_1756714598367.png')`,
-          backgroundSize: 'cover',
-          backgroundPosition: 'center'
-        }}
-      >
-        <div className="absolute inset-0 bg-white bg-opacity-50"></div>
-        <div className="container mx-auto px-4 relative z-10">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">Upcoming Events</h2>
-            <p className="text-lg max-w-3xl mx-auto">
-              Stay tuned for announcements about workshops, performances, and community events.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {/* Event Card 1 */}
-            <div className="bg-white rounded-lg shadow-lg p-6">
-              <div className="flex items-center mb-4">
-                <Calendar className="h-6 w-6 text-brave-teal mr-2" />
-                <span className="text-brave-teal font-semibold">Weekly Sessions</span>
-              </div>
-              <h3 className="text-xl font-bold mb-3 font-montserrat">Dance Club</h3>
-              <p className="text-gray-600 mb-4">
-                Join our regular dance sessions where girls learn choreography, build confidence, and express creativity.
+      <div className="py-16 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-7xl mx-auto items-center">
+            
+            {/* Text Content - Left Side */}
+            <div className="space-y-8">
+              <h2 className="text-3xl font-bold font-montserrat text-brave-gray">
+                Upcoming Events
+              </h2>
+              <p className="text-lg text-gray-700 leading-relaxed">
+                Stay tuned for announcements about workshops, performances, and community events.
               </p>
-              <div className="flex items-center text-sm text-gray-500 mb-2">
-                <Clock className="h-4 w-4 mr-1" />
-                <span>Saturdays, 2:00 PM - 4:00 PM</span>
-              </div>
-              <div className="flex items-center text-sm text-gray-500">
-                <MapPin className="h-4 w-4 mr-1" />
-                <span>BRAVE Community Center</span>
+              
+              <div className="space-y-6">
+                {/* Event Item 1 */}
+                <div className="bg-brave-light-gray p-6 rounded-lg border-l-4 border-brave-teal">
+                  <div className="flex items-center mb-3">
+                    <Calendar className="h-5 w-5 text-brave-teal mr-2" />
+                    <span className="text-brave-teal font-semibold text-sm">Weekly Sessions</span>
+                  </div>
+                  <h3 className="text-xl font-bold mb-2 font-montserrat text-brave-gray">Dance Club</h3>
+                  <p className="text-gray-600 mb-3">
+                    Join our regular dance sessions where girls learn choreography, build confidence, and express creativity.
+                  </p>
+                  <div className="flex items-center text-sm text-gray-500 mb-1">
+                    <Clock className="h-4 w-4 mr-1" />
+                    <span>Saturdays, 2:00 PM - 4:00 PM</span>
+                  </div>
+                  <div className="flex items-center text-sm text-gray-500">
+                    <MapPin className="h-4 w-4 mr-1" />
+                    <span>BRAVE Community Center</span>
+                  </div>
+                </div>
+
+                {/* Event Item 2 */}
+                <div className="bg-brave-light-gray p-6 rounded-lg border-l-4 border-brave-teal">
+                  <div className="flex items-center mb-3">
+                    <Calendar className="h-5 w-5 text-brave-teal mr-2" />
+                    <span className="text-brave-teal font-semibold text-sm">Seasonal</span>
+                  </div>
+                  <h3 className="text-xl font-bold mb-2 font-montserrat text-brave-gray">Microadventures</h3>
+                  <p className="text-gray-600 mb-3">
+                    Outdoor adventure activities like surfing, hiking, and nature exploration to build courage and resilience.
+                  </p>
+                  <div className="flex items-center text-sm text-gray-500 mb-1">
+                    <Clock className="h-4 w-4 mr-1" />
+                    <span>Seasonal outings</span>
+                  </div>
+                  <div className="flex items-center text-sm text-gray-500">
+                    <MapPin className="h-4 w-4 mr-1" />
+                    <span>Cape Town beaches & nature spots</span>
+                  </div>
+                </div>
+
+                {/* Event Item 3 */}
+                <div className="bg-brave-light-gray p-6 rounded-lg border-l-4 border-brave-teal">
+                  <div className="flex items-center mb-3">
+                    <Calendar className="h-5 w-5 text-brave-teal mr-2" />
+                    <span className="text-brave-teal font-semibold text-sm">Special Events</span>
+                  </div>
+                  <h3 className="text-xl font-bold mb-2 font-montserrat text-brave-gray">Community Performances</h3>
+                  <p className="text-gray-600 mb-3">
+                    Showcase events where our girls perform and share their stories with the broader community.
+                  </p>
+                  <div className="flex items-center text-sm text-gray-500 mb-1">
+                    <Clock className="h-4 w-4 mr-1" />
+                    <span>Quarterly events</span>
+                  </div>
+                  <div className="flex items-center text-sm text-gray-500">
+                    <MapPin className="h-4 w-4 mr-1" />
+                    <span>Community venues</span>
+                  </div>
+                </div>
               </div>
             </div>
 
-
-
-            {/* Event Card 3 */}
-            <div className="bg-white rounded-lg shadow-lg p-6">
-              <div className="flex items-center mb-4">
-                <Calendar className="h-6 w-6 text-brave-teal mr-2" />
-                <span className="text-brave-teal font-semibold">Seasonal</span>
-              </div>
-              <h3 className="text-xl font-bold mb-3 font-montserrat">Microadventures</h3>
-              <p className="text-gray-600 mb-4">
-                Outdoor adventure activities like surfing, hiking, and nature exploration to build courage and resilience.
-              </p>
-              <div className="flex items-center text-sm text-gray-500 mb-2">
-                <Clock className="h-4 w-4 mr-1" />
-                <span>Seasonal outings</span>
-              </div>
-              <div className="flex items-center text-sm text-gray-500">
-                <MapPin className="h-4 w-4 mr-1" />
-                <span>Cape Town beaches & nature spots</span>
+            {/* Background Image - Right Side */}
+            <div className="relative">
+              <div 
+                className="h-96 lg:h-[500px] bg-cover bg-center bg-no-repeat rounded-lg shadow-lg"
+                style={{
+                  backgroundImage: `url('/attached_assets/image_1756714598367.png')`,
+                  backgroundPosition: 'center 30%'
+                }}
+              >
+                <div className="absolute inset-0 bg-black bg-opacity-20 rounded-lg"></div>
               </div>
             </div>
 
-            {/* Event Card 4 */}
-            <div className="bg-white rounded-lg shadow-lg p-6 md:col-span-2 lg:col-span-1">
-              <div className="flex items-center mb-4">
-                <Calendar className="h-6 w-6 text-brave-teal mr-2" />
-                <span className="text-brave-teal font-semibold">Special Events</span>
-              </div>
-              <h3 className="text-xl font-bold mb-3 font-montserrat">Community Performances</h3>
-              <p className="text-gray-600 mb-4">
-                Showcase events where our girls perform and share their stories with the broader community.
-              </p>
-              <div className="flex items-center text-sm text-gray-500 mb-2">
-                <Clock className="h-4 w-4 mr-1" />
-                <span>Quarterly events</span>
-              </div>
-              <div className="flex items-center text-sm text-gray-500">
-                <MapPin className="h-4 w-4 mr-1" />
-                <span>Community venues</span>
-              </div>
-            </div>
           </div>
         </div>
       </div>
