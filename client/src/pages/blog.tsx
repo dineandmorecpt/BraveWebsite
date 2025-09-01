@@ -499,12 +499,15 @@ export default function Blog() {
                 WHY BRAVE
               </h2>
               <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed">
-                <p className="mb-6">
-                  BRAVE is a registered South African NPO and is awaiting approval as a 501(c)3 non-profit organization in the United States. BRAVE uses an innovative, unconventional model, taking girls living on the frontlines of some of the most violent and impoverished communities in Africa on life-changing road trips to empower and inspire them to become girl leaders and decision makers.
-                </p>
-                <p className="mb-6">
-                  Creating girl leaders who are educated, resilient, safe and empowered leads to lower birth rates, improved reproductive and maternal health and lowered HIV transmission, and increased economic opportunities for girls, and everyone. Your support will help us continue our work and expand our capacity to reach even more girls and their families.
-                </p>
+                {/* White box with the new text */}
+                <div className="bg-white p-8 rounded-lg shadow-lg border border-gray-200 mb-8">
+                  <p className="mb-4 text-gray-800 leading-relaxed">
+                    BRAVE is a registered South African NPO and is awaiting approval as a 501(c)3 non-profit organization in the United States. BRAVE uses an innovative, unconventional model, taking girls living on the frontlines of some of the most violent and impoverished communities in Africa on life-changing road trips to empower and inspire them to become girl leaders and decision makers.
+                  </p>
+                  <p className="text-gray-800 leading-relaxed">
+                    Creating girl leaders who are educated, resilient, safe and empowered leads to lower birth rates, improved reproductive and maternal health and lowered HIV transmission, and increased economic opportunities for girls, and everyone. Your support will help us continue our work and expand our capacity to reach even more girls and their families.
+                  </p>
+                </div>
                 <div className="bg-teal-50 p-6 rounded-lg">
                   <h3 className="text-xl font-semibold mb-4 text-teal-800">Help us raise funds for:</h3>
                   <ul className="space-y-2 text-gray-700">
