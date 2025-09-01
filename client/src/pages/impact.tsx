@@ -333,8 +333,8 @@ const Impact = () => {
                         <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
                         <div className="relative z-10 flex flex-col h-full">
                           {/* Header section */}
-                          <div className="text-center pt-6 px-6 pb-3">
-                            <div className="text-5xl mb-3 animate-bounce">
+                          <div className="text-center pt-12 px-6 pb-6">
+                            <div className="text-5xl mb-4 animate-bounce">
                               {benefit.icon}
                             </div>
                             <div className="text-xl font-bold font-montserrat" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
@@ -362,8 +362,8 @@ const Impact = () => {
                         <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
                         <div className="relative z-10 h-full flex flex-col">
                           {/* Header section - smaller version */}
-                          <div className="text-center pt-4 px-4 pb-2 flex-shrink-0">
-                            <div className="text-3xl mb-2">
+                          <div className="text-center pt-8 px-4 pb-4 flex-shrink-0">
+                            <div className="text-3xl mb-3">
                               {benefit.icon}
                             </div>
                             <div className="text-lg font-bold font-montserrat" style={{ textShadow: '1px 1px 0px rgba(0,0,0,0.3)' }}>
@@ -494,14 +494,14 @@ const Impact = () => {
                           style={{ transform: 'rotateY(0deg)' }}
                         >
                           <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
-                          <div className="relative z-10 text-center">
-                            <div className="text-6xl mb-4 animate-bounce">
+                          <div className="relative z-10 text-center mt-6">
+                            <div className="text-6xl mb-6 animate-bounce">
                               {impact.icon}
                             </div>
-                            <div className="text-xl font-bold mb-2 font-montserrat" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
+                            <div className="text-xl font-bold mb-3 font-montserrat" style={{ textShadow: '2px 2px 0px rgba(0,0,0,0.3)' }}>
                               {impact.title}
                             </div>
-                            <div className="text-sm mt-3 opacity-90 font-medium">
+                            <div className="text-sm mt-4 opacity-90 font-medium">
                               {impact.description}
                             </div>
                             <div className="text-xs mt-4 opacity-80">
@@ -518,8 +518,8 @@ const Impact = () => {
                           <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
                           <div className="relative z-10 h-full flex flex-col">
                             {/* Header section */}
-                            <div className="text-center pt-4 px-4 pb-2 flex-shrink-0">
-                              <div className="text-3xl mb-2">
+                            <div className="text-center pt-8 px-4 pb-4 flex-shrink-0">
+                              <div className="text-3xl mb-3">
                                 {impact.icon}
                               </div>
                               <div className="text-lg font-bold font-montserrat" style={{ textShadow: '1px 1px 0px rgba(0,0,0,0.3)' }}>
