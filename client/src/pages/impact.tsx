@@ -302,7 +302,7 @@ const Impact = () => {
             </h3>
             <div className="w-24 h-1 bg-brave-teal mx-auto mb-12"></div>
             
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
               {Object.entries(benefits).map(([key, benefit], index) => {
                 const isFlipped = flippedCards.has(key);
                 const colors: Record<string, string> = {
@@ -314,7 +314,7 @@ const Impact = () => {
                 const rotations = ['-1deg', '1deg', '-0.5deg', '0.8deg'];
                 
                 return (
-                  <div key={key} className="flip-card-container h-96 cursor-pointer" onClick={() => toggleCard(key)}>
+                  <div key={key} className="flip-card-container h-auto min-h-[500px] cursor-pointer" onClick={() => toggleCard(key)}>
                     <div 
                       className="flip-card-inner"
                       style={{ 
@@ -372,17 +372,17 @@ const Impact = () => {
                           </div>
                           
                           {/* Content section - detailed text below header */}
-                          <div className="flex-1 px-4 pb-4 overflow-y-auto">
-                            <div className="space-y-3">
+                          <div className="flex-1 px-4 pb-4">
+                            <div className="space-y-2">
                               {benefit.details.map((detail, idx) => (
-                                <p key={idx} className="text-sm leading-relaxed">
+                                <p key={idx} className="text-xs leading-relaxed">
                                   • {detail}
                                 </p>
                               ))}
                             </div>
                             
-                            <div className="mt-6 pt-3 border-t border-white border-opacity-30">
-                              <p className="text-center text-sm opacity-90 font-medium">
+                            <div className="mt-4 pt-3 border-t border-white border-opacity-30">
+                              <p className="text-center text-xs opacity-90 font-medium">
                                 Click to flip back
                               </p>
                             </div>
@@ -416,7 +416,7 @@ const Impact = () => {
             
             {/* Impact Areas - Flip Cards */}
             <div className="mb-16">
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
                 {[
                   {
                     key: 'confidence',
@@ -482,7 +482,7 @@ const Impact = () => {
                   const isFlipped = flippedImpactCards.has(impact.key);
                   
                   return (
-                    <div key={impact.key} className="flip-card-container h-80 cursor-pointer" onClick={() => toggleImpactCard(impact.key)}>
+                    <div key={impact.key} className="flip-card-container h-auto min-h-[500px] cursor-pointer" onClick={() => toggleImpactCard(impact.key)}>
                       <div 
                         className="flip-card-inner"
                         style={{ 
@@ -532,17 +532,17 @@ const Impact = () => {
                             </div>
                             
                             {/* Content section */}
-                            <div className="flex-1 px-4 pb-4 overflow-y-auto">
-                              <div className="space-y-3">
+                            <div className="flex-1 px-4 pb-4">
+                              <div className="space-y-2">
                                 {impact.details.map((detail, idx) => (
-                                  <p key={idx} className="text-sm leading-relaxed">
+                                  <p key={idx} className="text-xs leading-relaxed">
                                     • {detail}
                                   </p>
                                 ))}
                               </div>
                               
-                              <div className="mt-6 pt-3 border-t border-white border-opacity-30">
-                                <p className="text-center text-sm opacity-90 font-medium">
+                              <div className="mt-4 pt-3 border-t border-white border-opacity-30">
+                                <p className="text-center text-xs opacity-90 font-medium">
                                   Click to flip back
                                 </p>
                               </div>
