@@ -91,27 +91,12 @@ const PolaroidTimeline = () => {
     }
   ];
 
-  // Define positions for icons along curved S-path (chronological order) - full width
-  const getIconPosition = (index: number) => {
-    const positions = [
-      { x: 120, y: 100 },   // 2011 - start top left
-      { x: 320, y: 60 },    // 2012-2014 - top 
-      { x: 520, y: 110 },   // 2015 - top center-right
-      { x: 720, y: 70 },    // 2016 - top right
-      { x: 920, y: 140 },   // 2017 - far top right
-      { x: 920, y: 280 },   // 2018 - far bottom right
-      { x: 720, y: 320 },   // 2019-2021 - bottom right
-      { x: 520, y: 280 },   // 2022-2024 - bottom center-right
-    ];
-    return positions[index] || { x: 120, y: 100 };
-  };
-
   const navigateToStep = (step: number) => {
     if (step === currentStep || isTransitioning) return;
     setIsTransitioning(true);
     setCurrentStep(step);
     
-    setTimeout(() => setIsTransitioning(false), 600);
+    setTimeout(() => setIsTransitioning(false), 300);
   };
 
   const nextStep = () => {
@@ -126,156 +111,149 @@ const PolaroidTimeline = () => {
     }
   };
 
+  const handleKeyDown = (event: React.KeyboardEvent, index: number) => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      navigateToStep(index);
+    }
+  };
+
   return (
-    <div className="py-16 bg-white min-h-screen">
+    <div className="py-16 bg-gradient-to-b from-gray-50 to-white">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-4xl font-bold mb-6 font-montserrat">
+          <h2 className="text-3xl md:text-4xl font-bold mb-4 font-montserrat">
             Our BRAVE Journey
           </h2>
-          <p className="text-lg text-gray-700 max-w-3xl mx-auto">
+          <p className="text-lg text-gray-600 max-w-3xl mx-auto">
             Follow our journey through time - each photo tells a story of growth, empowerment, and community impact.
           </p>
         </div>
 
-        {/* Timeline Path Layout - Full Width */}
-        <div className="w-full relative px-8" style={{ height: '400px' }}>
-          {/* SVG Curved Path */}
-          <svg 
-            className="absolute inset-0 w-full h-full z-0 pointer-events-none"
-            viewBox="0 0 1200 400"
-          >            
-            {/* Extended Curved S-path */}
-            <path
-              d="M 170 150 Q 370 110, 570 160 Q 770 120, 970 190 Q 970 310, 770 370 Q 570 330, 370 340 Q 170 380, 170 380"
-              stroke="hsl(var(--brave-teal))"
-              strokeWidth="4"
-              fill="none"
-              strokeDasharray="8,8"
-              opacity="0.6"
-            />
+        {/* Mobile & Tablet: Vertical Timeline */}
+        <div className="lg:hidden max-w-2xl mx-auto">
+          <div className="relative">
+            {/* Vertical line */}
+            <div className="absolute left-8 top-0 bottom-0 w-0.5 bg-brave-teal opacity-30"></div>
             
-            {/* Connection points */}
-            {timelineEntries.map((_, index) => {
-              const pos = getIconPosition(index);
-              return (
-                <circle
-                  key={index}
-                  cx={pos.x}
-                  cy={pos.y}
-                  r="5"
-                  fill="hsl(var(--brave-teal))"
-                  stroke="#fff"
-                  strokeWidth="2"
-                  className="transition-all duration-500"
-                />
-              );
-            })}
-          </svg>
-
-          {/* Timeline Photos and Content */}
-          <div className="relative z-10 h-full">
-            {timelineEntries.map((entry, index) => {
-              const pos = getIconPosition(index);
-              const isAbovePath = index < 4; // First 4 items above the path
-              const isActive = index === currentStep;
-              
-              return (
-                <div
-                  key={entry.year}
-                  className="absolute transition-all duration-700 ease-out cursor-pointer hover:scale-105"
-                  style={{ 
-                    left: `${pos.x - 90}px`, 
-                    top: isAbovePath ? `${pos.y - 160}px` : `${pos.y + 40}px`,
-                    width: '180px'
-                  }}
-                  onClick={() => navigateToStep(index)}
-                >
-                  {/* Polaroid Photo */}
-                  <div className={`bg-white p-3 shadow-xl transition-all duration-500 border-2 ${
-                    isActive ? 'border-brave-teal shadow-2xl' : 'border-gray-200'
-                  }`}>
-                    {/* Photo */}
-                    <div className="relative">
-                      <img 
-                        src={entry.image}
-                        alt={entry.alt}
-                        className="w-full h-24 object-cover"
-                      />
-                      {/* Push pin */}
-                      <div className="absolute -top-2 -right-2 w-3 h-3 bg-red-500 rounded-full shadow-md border border-red-600"></div>
-                    </div>
-                    
-                    {/* Polaroid caption */}
-                    <div className="mt-2 text-center">
-                      <h3 className="text-xs font-bold text-brave-teal uppercase tracking-wider">
-                        {entry.caption}
-                      </h3>
-                      <p className="text-xs text-gray-600 mt-1">
-                        {entry.year}
-                      </p>
+            {timelineEntries.map((entry, index) => (
+              <div key={entry.year} className="relative flex items-start mb-12 last:mb-0">
+                {/* Timeline dot */}
+                <div className="flex-shrink-0 w-16 h-16 bg-brave-teal rounded-full flex items-center justify-center text-white font-bold text-sm z-10">
+                  {entry.year.split('-')[0]}
+                </div>
+                
+                {/* Content card */}
+                <div className="ml-6 flex-1">
+                  <div className="bg-white rounded-lg shadow-lg overflow-hidden border border-gray-200">
+                    <img 
+                      src={entry.image}
+                      alt={entry.alt}
+                      className="w-full h-48 object-cover"
+                    />
+                    <div className="p-4">
+                      <div className="flex items-center justify-between mb-2">
+                        <span className="text-sm font-semibold text-brave-teal bg-brave-teal bg-opacity-10 px-2 py-1 rounded">
+                          {entry.year}
+                        </span>
+                        <span className="text-xs font-bold text-gray-500 uppercase tracking-wider">
+                          {entry.caption}
+                        </span>
+                      </div>
+                      <h3 className="font-bold text-lg mb-2">{entry.title}</h3>
+                      <p className="text-gray-600 text-sm leading-relaxed">{entry.description}</p>
                     </div>
                   </div>
                 </div>
-              );
-            })}
-          </div>
-        </div>
-
-        {/* Interactive Details Section */}
-        <div className="max-w-6xl mx-auto mt-16 bg-gray-50 rounded-xl shadow-lg p-8 border border-gray-200">
-          <div className="text-center">
-            <h3 className="text-2xl font-bold mb-4">
-              {timelineEntries[currentStep].year} - {timelineEntries[currentStep].caption}
-            </h3>
-            <p className="text-gray-700 leading-relaxed text-lg max-w-4xl mx-auto">
-              {timelineEntries[currentStep].description}
-            </p>
-          </div>
-        </div>
-
-        {/* Navigation Controls */}
-        <div className="flex justify-center items-center space-x-6 mt-8">
-          <button
-            onClick={prevStep}
-            disabled={currentStep === 0 || isTransitioning}
-            className="bg-white hover:bg-gray-50 disabled:opacity-50 disabled:cursor-not-allowed rounded-full p-4 shadow-lg transition-all duration-200 border border-gray-200"
-          >
-            <ChevronLeft className="h-6 w-6 text-brave-teal" />
-          </button>
-
-          {/* Progress indicators */}
-          <div className="flex space-x-2 bg-white rounded-full px-6 py-3 shadow-md border border-gray-200">
-            {timelineEntries.map((_, index) => (
-              <button
-                key={index}
-                onClick={() => navigateToStep(index)}
-                disabled={isTransitioning}
-                className={`w-3 h-3 rounded-full transition-all duration-300 ${
-                  index === currentStep 
-                    ? 'bg-brave-teal shadow-md scale-125' 
-                    : index < currentStep
-                    ? 'bg-brave-teal opacity-50'
-                    : 'bg-gray-300 hover:bg-gray-400'
-                }`}
-              />
+              </div>
             ))}
           </div>
-
-          <button
-            onClick={nextStep}
-            disabled={currentStep === timelineEntries.length - 1 || isTransitioning}
-            className="bg-white hover:bg-gray-50 disabled:opacity-50 disabled:cursor-not-allowed rounded-full p-4 shadow-lg transition-all duration-200 border border-gray-200"
-          >
-            <ChevronRight className="h-6 w-6 text-brave-teal" />
-          </button>
         </div>
 
-        {/* Step counter */}
-        <div className="text-center mt-4">
-          <span className="text-sm text-gray-600 bg-white rounded-full px-4 py-2 shadow-md border border-gray-200">
-            Step {currentStep + 1} of {timelineEntries.length}
-          </span>
+        {/* Desktop: Horizontal Interactive Timeline */}
+        <div className="hidden lg:block">
+          {/* Timeline Navigation */}
+          <div className="flex justify-center items-center mb-8">
+            <div className="flex items-center space-x-2 bg-white rounded-full shadow-lg p-2 border border-gray-200">
+              {timelineEntries.map((_, index) => (
+                <button
+                  key={index}
+                  onClick={() => navigateToStep(index)}
+                  onKeyDown={(e) => handleKeyDown(e, index)}
+                  disabled={isTransitioning}
+                  className={`w-3 h-3 rounded-full transition-all duration-300 ${
+                    index === currentStep 
+                      ? 'bg-brave-teal shadow-md scale-125' 
+                      : index < currentStep 
+                      ? 'bg-brave-teal opacity-50'
+                      : 'bg-gray-300 hover:bg-gray-400'
+                  }`}
+                  aria-label={`Go to ${timelineEntries[index].year}`}
+                />
+              ))}
+            </div>
+          </div>
+
+          {/* Main Content Display */}
+          <div className="max-w-4xl mx-auto">
+            <div className="bg-white rounded-xl shadow-xl overflow-hidden border border-gray-200">
+              <div className="md:flex">
+                {/* Image */}
+                <div className="md:w-1/2">
+                  <img 
+                    src={timelineEntries[currentStep].image}
+                    alt={timelineEntries[currentStep].alt}
+                    className="w-full h-64 md:h-full object-cover"
+                  />
+                </div>
+                
+                {/* Content */}
+                <div className="md:w-1/2 p-8">
+                  <div className="flex items-center justify-between mb-4">
+                    <span className="text-2xl font-bold text-brave-teal">
+                      {timelineEntries[currentStep].year}
+                    </span>
+                    <span className="text-sm font-bold text-gray-500 uppercase tracking-wider">
+                      {timelineEntries[currentStep].caption}
+                    </span>
+                  </div>
+                  
+                  <h3 className="text-2xl font-bold mb-4">
+                    {timelineEntries[currentStep].title}
+                  </h3>
+                  
+                  <p className="text-gray-600 leading-relaxed mb-6">
+                    {timelineEntries[currentStep].description}
+                  </p>
+
+                  {/* Navigation Controls */}
+                  <div className="flex items-center justify-between">
+                    <button
+                      onClick={prevStep}
+                      disabled={currentStep === 0 || isTransitioning}
+                      className="flex items-center space-x-2 px-4 py-2 bg-gray-100 hover:bg-gray-200 disabled:opacity-50 disabled:cursor-not-allowed rounded-lg transition-all duration-200"
+                    >
+                      <ChevronLeft className="h-4 w-4" />
+                      <span className="text-sm font-medium">Previous</span>
+                    </button>
+
+                    <span className="text-sm text-gray-500 px-4 py-2 bg-gray-50 rounded-lg">
+                      {currentStep + 1} of {timelineEntries.length}
+                    </span>
+
+                    <button
+                      onClick={nextStep}
+                      disabled={currentStep === timelineEntries.length - 1 || isTransitioning}
+                      className="flex items-center space-x-2 px-4 py-2 bg-brave-teal text-white hover:bg-brave-teal-dark disabled:opacity-50 disabled:cursor-not-allowed rounded-lg transition-all duration-200"
+                    >
+                      <span className="text-sm font-medium">Next</span>
+                      <ChevronRight className="h-4 w-4" />
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
