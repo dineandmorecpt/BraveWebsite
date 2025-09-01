@@ -280,45 +280,7 @@ const Donate = () => {
               </div>
               
               {/* Payment Methods */}
-              <div className="bg-white border border-gray-200 p-6 rounded-lg mb-12">
-                <h4 className="text-xl font-bold mb-4 font-montserrat text-brave-teal">Different Payment Methods</h4>
-                <p className="mb-6">We accept various payment methods to make donating convenient for supporters worldwide:</p>
-                
-                <div className="grid md:grid-cols-3 gap-6">
-                  <div className="text-center">
-                    <div className="w-12 h-12 bg-brave-teal rounded-full flex items-center justify-center mx-auto mb-3">
-                      <span className="text-white font-bold">💳</span>
-                    </div>
-                    <h5 className="font-semibold mb-2">Credit/Debit Cards</h5>
-                    <p className="text-sm text-gray-600">Visa, Mastercard, American Express</p>
-                  </div>
-                  
-                  <div className="text-center">
-                    <div className="w-12 h-12 bg-brave-teal rounded-full flex items-center justify-center mx-auto mb-3">
-                      <span className="text-white font-bold">🏦</span>
-                    </div>
-                    <h5 className="font-semibold mb-2">Bank Transfer</h5>
-                    <p className="text-sm text-gray-600">Direct deposit to BRAVE account</p>
-                  </div>
-                  
-                  <div className="text-center">
-                    <div className="w-12 h-12 bg-brave-teal rounded-full flex items-center justify-center mx-auto mb-3">
-                      <span className="text-white font-bold">📱</span>
-                    </div>
-                    <h5 className="font-semibold mb-2">Mobile Payments</h5>
-                    <p className="text-sm text-gray-600">PayPal, mobile banking apps</p>
-                  </div>
-                </div>
-                
-                <div className="mt-6 text-center">
-                  <p className="text-sm text-gray-600 mb-4">
-                    All online payments are processed securely. We're currently setting up our online donation system.
-                  </p>
-                  <Button className="bg-brave-teal hover:bg-brave-teal-dark text-white font-bold py-3 px-8 rounded-full">
-                    Donate Now (Coming Soon)
-                  </Button>
-                </div>
-              </div>
+
               
               {/* Annual Reports Section */}
               <div className="bg-brave-light-gray p-6 rounded-lg">
