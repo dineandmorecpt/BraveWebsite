@@ -381,11 +381,7 @@ const Impact = () => {
                               ))}
                             </div>
                             
-                            <div className="mt-4 pt-3 border-t border-white border-opacity-30">
-                              <p className="text-center text-xs opacity-90 font-medium">
-                                Click to flip back
-                              </p>
-                            </div>
+
                           </div>
                         </div>
                       </div>
@@ -541,11 +537,7 @@ const Impact = () => {
                                 ))}
                               </div>
                               
-                              <div className="mt-4 pt-3 border-t border-white border-opacity-30">
-                                <p className="text-center text-xs opacity-90 font-medium">
-                                  Click to flip back
-                                </p>
-                              </div>
+
                             </div>
                           </div>
                         </div>
