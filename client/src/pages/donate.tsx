@@ -224,44 +224,17 @@ const Donate = () => {
             <div className="mb-16">
               <h3 className="text-2xl font-bold mb-8 font-montserrat text-center text-brave-gray">How to Support Us</h3>
               
-              {/* General vs Programme-Specific Donations */}
-              <div className="grid md:grid-cols-2 gap-8 mb-12">
-                <div className="bg-brave-light-gray p-6 rounded-lg">
-                  <h4 className="text-xl font-bold mb-4 font-montserrat text-brave-teal">General Donation</h4>
-                  <p className="mb-4">
-                    Support BRAVE's overall mission and allow us to allocate funds where they're needed most across all our programmes and activities.
-                  </p>
-                  <div className="space-y-2 text-sm">
-                    <p><strong>Suggested amounts:</strong></p>
-                    <p>• R500 / $30 - Monthly support</p>
-                    <p>• R1,200 / $75 - Quarterly support</p>
-                    <p>• R5,000 / $300 - Annual support</p>
-                  </div>
-                </div>
-                
-                <div className="bg-white border-2 border-brave-teal p-6 rounded-lg">
-                  <h4 className="text-xl font-bold mb-4 font-montserrat text-brave-teal">Programme-Specific Support</h4>
-                  <p className="mb-4">
-                    Choose to support specific programmes that resonate with you and see direct impact in those areas.
-                  </p>
-                  <div className="space-y-3">
-                    <div className="border-l-4 border-brave-teal pl-3">
-                      <p className="font-semibold">Radical Meet-Ups</p>
-                      <p className="text-sm">R2,000 / $120 - Sponsors one Friday session</p>
-                    </div>
-                    <div className="border-l-4 border-brave-teal pl-3">
-                      <p className="font-semibold">Daring Disa Conservation</p>
-                      <p className="text-sm">R8,000 / $500 - Sponsors one camp experience</p>
-                    </div>
-                    <div className="border-l-4 border-brave-teal pl-3">
-                      <p className="font-semibold">Care Packages</p>
-                      <p className="text-sm">R300 / $20 - Sponsors one girl's monthly supplies</p>
-                    </div>
-                    <div className="border-l-4 border-brave-teal pl-3">
-                      <p className="font-semibold">Mental Health Support</p>
-                      <p className="text-sm">R1,500 / $90 - Sponsors counselling sessions</p>
-                    </div>
-                  </div>
+              {/* General Donation */}
+              <div className="bg-brave-light-gray p-6 rounded-lg mb-8">
+                <h4 className="text-xl font-bold mb-4 font-montserrat text-brave-teal">General Donation</h4>
+                <p className="mb-4">
+                  Support BRAVE's overall mission and allow us to allocate funds where they're needed most across all our programmes and activities.
+                </p>
+                <div className="space-y-2 text-sm">
+                  <p><strong>Suggested amounts:</strong></p>
+                  <p>• R500 / $30 - Monthly support</p>
+                  <p>• R1,200 / $75 - Quarterly support</p>
+                  <p>• R5,000 / $300 - Annual support</p>
                 </div>
               </div>
               
