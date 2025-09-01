@@ -63,17 +63,17 @@ const PolaroidTimeline = () => {
     }
   ];
 
-  // Define positions for icons along curved S-path
+  // Define positions for icons along curved S-path (chronological order)
   const getIconPosition = (index: number) => {
     const positions = [
-      { x: 140, y: 100 },   // 2011 - top left
-      { x: 300, y: 70 },    // 2012-2014 - top
-      { x: 480, y: 110 },   // 2015 - top right  
+      { x: 140, y: 100 },   // 2011 - start top left
+      { x: 300, y: 70 },    // 2012-2014 - top 
+      { x: 480, y: 110 },   // 2015 - top right
       { x: 640, y: 80 },    // 2016 - far top right
-      { x: 640, y: 220 },   // 2017 - far bottom right
+      { x: 640, y: 220 },   // 2017 - far bottom right  
       { x: 480, y: 270 },   // 2018 - bottom right
       { x: 300, y: 240 },   // 2019-2021 - bottom
-      { x: 140, y: 300 }    // 2022-2024 - bottom left
+      { x: 140, y: 300 }    // 2022-2024 - end bottom left
     ];
     return positions[index] || { x: 140, y: 100 };
   };
