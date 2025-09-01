@@ -491,8 +491,16 @@ export default function Blog() {
         </section>
 
         {/* Why BRAVE Section */}
-        <section className="py-16 bg-white">
-          <div className="container mx-auto px-4">
+        <section 
+          className="py-16 relative bg-cover bg-center bg-no-repeat"
+          style={{
+            backgroundImage: `url('/attached_assets/image_1756718579586.png')`,
+            backgroundSize: 'cover',
+            backgroundPosition: 'center'
+          }}
+        >
+          <div className="absolute inset-0 bg-white bg-opacity-85"></div>
+          <div className="container mx-auto px-4 relative z-10">
             <div className="max-w-4xl mx-auto">
               <h2 className="text-3xl font-bold text-center mb-8 text-gray-800">
                 WHY BRAVE
