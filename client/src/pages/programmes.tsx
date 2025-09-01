@@ -3,7 +3,7 @@ import TheoryOfChangeSection from "@/components/programmes/theory-of-change-sect
 import CurrentProgrammesSection from "@/components/programmes/current-programmes-section";
 import InstagramFeedSection from "@/components/programmes/instagram-feed-section";
 import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
-import AnimatedIllustration from "@/components/common/animated-illustration";
+
 import { Helmet } from 'react-helmet';
 import portrait1 from "@assets/portrait-4.jpg";
 import portrait2 from "@assets/portrait-6.jpg";
@@ -33,33 +33,7 @@ const Programmes = () => {
         
         {/* Programme Impact Gallery */}
         <div className="py-16 bg-white relative">
-          {/* Additional floating BRAVE programme photos */}
-          <div className="absolute top-32 right-16 hidden xl:block">
-            <AnimatedIllustration 
-              src={portrait7} 
-              alt="BRAVE programme participant showing growth" 
-              size="md" 
-              animation="excited-bounce"
-            />
-          </div>
-          
-          <div className="absolute top-[120vh] left-8 hidden lg:block z-10">
-            <AnimatedIllustration 
-              src="/attached_assets/generated_images/cartoon_brave_girl_dancing_814b07f8.png" 
-              alt="Cartoon BRAVE girl expressing creativity through movement" 
-              size="sm" 
-              animation="dynamic-dance"
-            />
-          </div>
-          
-          <div className="absolute top-[200vh] right-4 hidden lg:block z-10">
-            <AnimatedIllustration 
-              src="/attached_assets/generated_images/cartoon_girl_reading_book_8c9a1102.png" 
-              alt="Cartoon BRAVE girl engaged in educational programming" 
-              size="md" 
-              animation="celebration"
-            />
-          </div>
+
           
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">

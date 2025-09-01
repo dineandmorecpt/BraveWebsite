@@ -1,7 +1,7 @@
 import { Helmet } from 'react-helmet';
 import { Calendar, MapPin, Clock } from 'lucide-react';
 import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
-import AnimatedIllustration from "@/components/common/animated-illustration";
+
 import eventsBgImage from "@assets/events-hero-bg-new.jpg";
 import danceClub1 from "@assets/dance-club-1.jpg";
 import danceClub2 from "@assets/dance-club-2.jpg";
@@ -60,32 +60,7 @@ const Events = () => {
       
       {/* Current Activities Section */}
       <div className="py-16 bg-white relative">
-        <div className="absolute top-20 left-12 hidden lg:block z-10">
-          <AnimatedIllustration 
-            src="/attached_assets/generated_images/cartoon_brave_girl_dancing_814b07f8.png" 
-            alt="Cartoon BRAVE girl celebrating through dance" 
-            size="md" 
-            animation="dynamic-dance"
-          />
-        </div>
-        
-        <div className="absolute top-[120vh] right-8 hidden lg:block z-10">
-          <AnimatedIllustration 
-            src="/attached_assets/generated_images/cartoon_superhero_girl_pose_c31a5d07.png" 
-            alt="Cartoon BRAVE girl showing strength and confidence" 
-            size="sm" 
-            animation="celebration"
-          />
-        </div>
-        
-        <div className="absolute top-[200vh] left-4 hidden lg:block z-10">
-          <AnimatedIllustration 
-            src="/attached_assets/generated_images/cartoon_girl_celebrating_victory_f01b0206.png" 
-            alt="Cartoon BRAVE girl achieving success" 
-            size="md" 
-            animation="excited-bounce"
-          />
-        </div>
+
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">Our Activities</h2>

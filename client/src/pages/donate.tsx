@@ -2,7 +2,7 @@ import { Helmet } from 'react-helmet';
 import { useState } from 'react';
 import { Button } from "@/components/ui/button";
 import { Heart, Gift, Users, Monitor, Wallet } from "lucide-react";
-import AnimatedIllustration from "@/components/common/animated-illustration";
+
 import donateBgImage from "@assets/donate-hero-bg.jpg";
 import portrait3 from "@assets/portrait-3.jpg";
 import portrait5 from "@assets/portrait-5.jpg";
@@ -55,23 +55,7 @@ const Donate = () => {
       <div className="py-16 bg-white relative">
 
         
-        <div className="absolute top-[150vh] right-8 hidden lg:block z-10">
-          <AnimatedIllustration 
-            src="/attached_assets/generated_images/cartoon_girl_celebrating_victory_f01b0206.png" 
-            alt="Cartoon BRAVE girl showing transformation through education" 
-            size="sm" 
-            animation="dynamic-dance"
-          />
-        </div>
-        
-        <div className="absolute top-[250vh] left-4 hidden lg:block z-10">
-          <AnimatedIllustration 
-            src="/attached_assets/generated_images/cartoon_superhero_girl_pose_c31a5d07.png" 
-            alt="Cartoon BRAVE girl empowered by community support" 
-            size="md" 
-            animation="excited-bounce"
-          />
-        </div>
+
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             {/* Donation Options Section */}

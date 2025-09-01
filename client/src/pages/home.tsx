@@ -7,7 +7,7 @@ import TestimonialsSection from "@/components/home/testimonials-section";
 import ImagePreloader from "@/components/ui/image-preloader";
 import GSAPSection from "@/components/ui/gsap-section";
 import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
-import AnimatedIllustration from "@/components/common/animated-illustration";
+
 import { Helmet } from 'react-helmet';
 
 // Import authentic BRAVE photos
@@ -41,18 +41,6 @@ const Home = () => {
       <div className="relative">
         <HeroSection />
         
-        {/* Animated BRAVE cartoon illustrations throughout the page */}
-        
-        <div className="absolute top-[100vh] right-8 hidden xl:block z-10">
-          <AnimatedIllustration 
-            src="/attached_assets/generated_images/cartoon_superhero_girl_pose_c31a5d07.png" 
-            alt="Cartoon BRAVE girl in empowering pose" 
-            size="md" 
-            animation="celebration"
-          />
-        </div>
-        
-
         
         <GSAPSection animationType="fadeUp" stagger={0.2}>
           <WhoWeServeSection />
@@ -66,23 +54,7 @@ const Home = () => {
           <ProgramsHighlightSection />
         </GSAPSection>
         
-        <div className="absolute top-[300vh] right-12 hidden lg:block z-10">
-          <AnimatedIllustration 
-            src="/attached_assets/generated_images/cartoon_brave_girl_dancing_814b07f8.png" 
-            alt="Cartoon BRAVE girl dancing with energy" 
-            size="sm" 
-            animation="dynamic-dance"
-          />
-        </div>
-        
-        <div className="absolute top-[350vh] left-4 hidden lg:block z-10">
-          <AnimatedIllustration 
-            src="/attached_assets/generated_images/cartoon_girl_with_computer_a04e3ae0.png" 
-            alt="Cartoon BRAVE girl learning with technology" 
-            size="md" 
-            animation="celebration"
-          />
-        </div>
+
         
         <GSAPSection animationType="fadeUp" stagger={0.1}>
           <AccomplishmentsSection />

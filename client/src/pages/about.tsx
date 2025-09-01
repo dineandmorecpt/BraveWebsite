@@ -4,7 +4,7 @@ import BraveTodaySection from "@/components/about/brave-today-section";
 import ValuesMandateSection from "@/components/about/values-mandate-section";
 import PolaroidTimeline from "@/components/about/polaroid-timeline";
 import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
-import AnimatedIllustration from "@/components/common/animated-illustration";
+
 import { Helmet } from 'react-helmet';
 
 // Authentic BRAVE photos
@@ -39,36 +39,13 @@ const About = () => {
           
           <OriginStorySection />
           
-          <div className="absolute top-[120vh] left-8 hidden lg:block z-10">
-            <AnimatedIllustration 
-              src="/attached_assets/generated_images/cartoon_superhero_girl_pose_c31a5d07.png" 
-              alt="Cartoon BRAVE girl in empowering leadership pose" 
-              size="md" 
-              animation="excited-bounce"
-            />
-          </div>
-          
-          <div className="absolute top-[160vh] right-4 hidden lg:block z-10">
-            <AnimatedIllustration 
-              src="/attached_assets/generated_images/cartoon_brave_girl_dancing_814b07f8.png" 
-              alt="Cartoon BRAVE girl expressing creativity through dance" 
-              size="sm" 
-              animation="dynamic-dance"
-            />
-          </div>
+
           
 
         
         {/* Our Foundation Section */}
         <div className="py-16 bg-brave-light-gray relative">
-          <div className="absolute top-16 right-16 hidden xl:block">
-            <AnimatedIllustration 
-              src={swimming} 
-              alt="BRAVE swimming activity promoting wellness" 
-              size="sm" 
-              animation="float"
-            />
-          </div>
+
           
 
           
@@ -149,14 +126,7 @@ const About = () => {
           </div>
         </div>
         
-        <div className="absolute top-[250vh] left-12 hidden xl:block">
-          <AnimatedIllustration 
-            src={leadershipMoment} 
-            alt="BRAVE leadership development in action" 
-            size="md" 
-            animation="dynamic-dance"
-          />
-        </div>
+
         
         <BraveTodaySection />
         <ValuesMandateSection />

@@ -2,7 +2,7 @@ import { Helmet } from 'react-helmet';
 import { useState } from 'react';
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
-import AnimatedIllustration from "@/components/common/animated-illustration";
+
 import impactBgImage from "@assets/impact-hero-bg.jpg";
 import amahnPhoto from "@assets/Amahn Heuvel Alumni jpg_1754034990616.jpg";
 import sunePhoto from "@assets/sune-gordon-intern.jpg";

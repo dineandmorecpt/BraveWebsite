@@ -3,7 +3,7 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { Badge } from "@/components/ui/badge";
 import { Helmet } from 'react-helmet';
 import { useState } from 'react';
-import AnimatedIllustration from "@/components/common/animated-illustration";
+
 
 // BRAVE storytelling photos
 import storytelling from "@assets/portrait-2.jpg";
@@ -212,35 +212,7 @@ export default function Blog() {
       </Helmet>
       
       <div className="min-h-screen bg-white relative">
-        {/* Floating BRAVE storytelling photos */}
-        <div className="absolute top-[100vh] right-8 hidden lg:block z-10">
-          <AnimatedIllustration 
-            src="/attached_assets/generated_images/cartoon_girl_reading_book_8c9a1102.png" 
-            alt="Cartoon BRAVE girl sharing stories and knowledge" 
-            size="md" 
-            animation="celebration"
-          />
-        </div>
-        
 
-        
-        <div className="absolute top-[150vh] left-12 hidden lg:block z-10">
-          <AnimatedIllustration 
-            src="/attached_assets/generated_images/cartoon_superhero_girl_pose_c31a5d07.png" 
-            alt="Cartoon BRAVE girl sharing her voice with confidence" 
-            size="md" 
-            animation="excited-bounce"
-          />
-        </div>
-        
-        <div className="absolute top-[200vh] right-8 hidden lg:block z-10">
-          <AnimatedIllustration 
-            src="/attached_assets/generated_images/cartoon_girl_celebrating_victory_f01b0206.png" 
-            alt="Cartoon BRAVE girl celebrating community achievements" 
-            size="sm" 
-            animation="celebration"
-          />
-        </div>
 
         {/* Hero Section */}
         <section 
