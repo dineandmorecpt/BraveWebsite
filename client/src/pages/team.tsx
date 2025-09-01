@@ -1,16 +1,10 @@
 import { Helmet } from 'react-helmet';
-import AnimatedIllustration from "@/components/common/animated-illustration";
 import auderyPhoto from "@assets/Audery_1754314130005.jpg";
 import kellyPhoto from "@assets/kelly-petersen.jpg";
 import leeAnnePhoto from "@assets/lee-anne-jenkins.jpg";
 import alexisPhoto from "@assets/alexis-brown.jpg";
 import katiaPhoto from "@assets/katia-stipinovich.jpg";
 import sunePhoto from "@assets/sune-gordon.jpg";
-// import lynnDavisPhoto from "@assets/Lynn Davis - Financial Manager_1756284033130.JPG";
-
-// BRAVE team spirit photos
-import teamSpirit from "@assets/group-portrait.jpg";
-import leadership from "@assets/portrait-1.jpg";
 
 const Team = () => {
   return (
@@ -38,35 +32,10 @@ const Team = () => {
         </div>
       </div>
 
-      {/* Floating BRAVE team photos */}
-      <div className="absolute top-[60vh] right-8 hidden lg:block z-10">
-        <AnimatedIllustration 
-          src="/attached_assets/generated_images/cartoon_superhero_girl_pose_c31a5d07.png" 
-          alt="Cartoon BRAVE team member showing strength and leadership" 
-          size="md" 
-          animation="celebration"
-        />
-      </div>
-      
-      <div className="absolute top-[150vh] left-4 hidden lg:block z-10">
-        <AnimatedIllustration 
-          src="/attached_assets/generated_images/cartoon_girl_with_computer_a04e3ae0.png" 
-          alt="Cartoon BRAVE team member focused on growth and learning" 
-          size="sm" 
-          animation="dynamic-dance"
-        />
-      </div>
+
 
       {/* Management Committee Section */}
-      <div className="py-16 bg-white relative">
-        <div className="absolute top-20 left-12 hidden xl:block">
-          <AnimatedIllustration 
-            src={leadership} 
-            alt="BRAVE leadership and empowerment in action" 
-            size="sm" 
-            animation="excited-bounce"
-          />
-        </div>
+      <div className="py-16 bg-white">{/* removed relative class since no absolute positioned content */}
         <div className="container mx-auto px-4">
           <div className="max-w-6xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 font-montserrat text-brave-gray">
