@@ -456,41 +456,51 @@ export default function Blog() {
         </section>
 
         {/* Why BRAVE Section */}
-        <section 
-          className="py-16 relative bg-cover bg-center bg-no-repeat"
-          style={{
-            backgroundImage: `url('/attached_assets/image_1756718579586.png')`,
-            backgroundSize: 'cover',
-            backgroundPosition: 'center'
-          }}
-        >
-          <div className="absolute inset-0 bg-white bg-opacity-60"></div>
-          <div className="container mx-auto px-4 relative z-10">
-            <div className="max-w-4xl mx-auto">
-              <h2 className="text-3xl font-bold text-center mb-8 text-gray-800">
-                WHY BRAVE
-              </h2>
-              <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed">
-                {/* White box with the new text */}
-                <div className="bg-white p-8 rounded-lg shadow-lg border border-gray-200 mb-8">
-                  <p className="mb-4 text-gray-800 leading-relaxed">
-                    BRAVE is a registered South African NPO and is awaiting approval as a 501(c)3 non-profit organization in the United States. BRAVE uses an innovative, unconventional model, taking girls living on the frontlines of some of the most violent and impoverished communities in Africa on life-changing road trips to empower and inspire them to become girl leaders and decision makers.
-                  </p>
-                  <p className="text-gray-800 leading-relaxed">
-                    Creating girl leaders who are educated, resilient, safe and empowered leads to lower birth rates, improved reproductive and maternal health and lowered HIV transmission, and increased economic opportunities for girls, and everyone. Your support will help us continue our work and expand our capacity to reach even more girls and their families.
-                  </p>
-                </div>
-                <div className="bg-teal-50 p-6 rounded-lg">
-                  <h3 className="text-xl font-semibold mb-4 text-teal-800">Help us raise funds for:</h3>
-                  <ul className="space-y-2 text-gray-700">
-                    <li>• Supplies, petrol, and equipment needed to go on our Road Trips</li>
-                    <li>• Training for girls as youth reporters, photographers, and journalists</li>
-                    <li>• Equipment to document and record girls' stories, including cameras, phones, printers, and computers</li>
-                    <li>• Hiring of full-time social worker to support our girls</li>
-                    <li>• Scholarships for continuing education</li>
-                  </ul>
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-7xl mx-auto items-center">
+              
+              {/* Text Content - Left Side */}
+              <div className="space-y-8">
+                <h2 className="text-3xl font-bold font-montserrat text-brave-gray">
+                  WHY BRAVE
+                </h2>
+                <div className="space-y-6">
+                  <div className="text-lg leading-relaxed text-gray-700 space-y-4">
+                    <p>
+                      BRAVE is a registered South African NPO and is awaiting approval as a 501(c)3 non-profit organization in the United States. BRAVE uses an innovative, unconventional model, taking girls living on the frontlines of some of the most violent and impoverished communities in Africa on life-changing road trips to empower and inspire them to become girl leaders and decision makers.
+                    </p>
+                    <p>
+                      Creating girl leaders who are educated, resilient, safe and empowered leads to lower birth rates, improved reproductive and maternal health and lowered HIV transmission, and increased economic opportunities for girls, and everyone. Your support will help us continue our work and expand our capacity to reach even more girls and their families.
+                    </p>
+                  </div>
+                  
+                  <div className="bg-teal-50 p-6 rounded-lg border-l-4 border-brave-teal">
+                    <h3 className="text-xl font-semibold mb-4 text-brave-teal font-montserrat">Help us raise funds for:</h3>
+                    <ul className="space-y-2 text-gray-700">
+                      <li>• Supplies, petrol, and equipment needed to go on our Road Trips</li>
+                      <li>• Training for girls as youth reporters, photographers, and journalists</li>
+                      <li>• Equipment to document and record girls' stories, including cameras, phones, printers, and computers</li>
+                      <li>• Hiring of full-time social worker to support our girls</li>
+                      <li>• Scholarships for continuing education</li>
+                    </ul>
+                  </div>
                 </div>
               </div>
+
+              {/* Background Image - Right Side */}
+              <div className="relative">
+                <div 
+                  className="h-96 lg:h-[500px] bg-cover bg-center bg-no-repeat rounded-lg shadow-lg"
+                  style={{
+                    backgroundImage: `url('/attached_assets/image_1756718579586.png')`,
+                    backgroundPosition: 'center 30%'
+                  }}
+                >
+                  <div className="absolute inset-0 bg-black bg-opacity-20 rounded-lg"></div>
+                </div>
+              </div>
+
             </div>
           </div>
         </section>
