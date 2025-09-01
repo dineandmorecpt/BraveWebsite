@@ -68,7 +68,7 @@ const Events = () => {
       
       {/* Current Activities Section */}
       <div className="py-16 bg-white relative">
-        <div className="absolute top-20 left-12 hidden lg:block z-10">
+        <div className="absolute top-20 right-12 hidden lg:block z-10">
           <AnimatedIllustration 
             src="/attached_assets/generated_images/cartoon_brave_girl_dancing_814b07f8.png" 
             alt="Cartoon BRAVE girl celebrating through dance" 
