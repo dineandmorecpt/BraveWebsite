@@ -145,8 +145,16 @@ const About = () => {
         <PolaroidTimeline />
         
         {/* Becoming Girl-Led Section */}
-        <div className="py-16 bg-white">
-          <div className="container mx-auto px-4">
+        <div 
+          className="py-16 relative bg-cover bg-center bg-no-repeat"
+          style={{
+            backgroundImage: `url('/attached_assets/image_1756714179314.png')`,
+            backgroundSize: 'cover',
+            backgroundPosition: 'center'
+          }}
+        >
+          <div className="absolute inset-0 bg-white bg-opacity-75"></div>
+          <div className="container mx-auto px-4 relative z-10">
             <div className="max-w-4xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-bold mb-8 text-center font-montserrat text-brave-gray">Becoming Girl-Led</h2>
               <p className="text-lg leading-relaxed">
