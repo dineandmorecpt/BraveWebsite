@@ -94,30 +94,13 @@ const Events = () => {
             animation="excited-bounce"
           />
         </div>
-        <div className="container mx-auto px-4 relative">
+        <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">Our Activities</h2>
             <p className="text-lg max-w-3xl mx-auto">
               BRAVE offers various programs and activities designed to empower girls through 
               movement, creativity, and community building.
             </p>
-          </div>
-
-          {/* Moved "Learning Together" photo to right side of activities section */}
-          <div className="absolute top-16 right-8 hidden lg:block z-10 w-80">
-            <div className="rounded-lg overflow-hidden shadow-lg">
-              <img 
-                src={websiteSurfing} 
-                alt="BRAVE Microadventure - Group surf lesson with professional instruction" 
-                className="w-full h-64 object-cover"
-              />
-              <div className="p-4 bg-brave-light-gray">
-                <h4 className="font-semibold mb-2">Learning Together</h4>
-                <p className="text-sm">
-                  Professional instruction ensures safe, fun learning experiences for all skill levels.
-                </p>
-              </div>
-            </div>
           </div>
 
           {/* Dance Club Feature */}
@@ -252,8 +235,22 @@ const Events = () => {
               </div>
             </div>
 
-            {/* Additional Activity Photos - now with 2 columns after moving "Learning Together" */}
-            <div className="grid md:grid-cols-2 gap-6 mb-8">
+            {/* Additional Activity Photos */}
+            <div className="grid md:grid-cols-3 gap-6 mb-8">
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <img 
+                  src={websiteSurfing} 
+                  alt="BRAVE Microadventure - Group surf lesson with professional instruction" 
+                  className="w-full h-64 object-cover"
+                />
+                <div className="p-4 bg-brave-light-gray">
+                  <h4 className="font-semibold mb-2">Learning Together</h4>
+                  <p className="text-sm">
+                    Professional instruction ensures safe, fun learning experiences for all skill levels.
+                  </p>
+                </div>
+              </div>
+              
               <div className="rounded-lg overflow-hidden shadow-lg">
                 <img 
                   src={microadventure3} 
