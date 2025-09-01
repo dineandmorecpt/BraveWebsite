@@ -153,7 +153,7 @@ const About = () => {
             backgroundPosition: 'center'
           }}
         >
-          <div className="absolute inset-0 bg-white bg-opacity-75"></div>
+          <div className="absolute inset-0 bg-white bg-opacity-50"></div>
           <div className="container mx-auto px-4 relative z-10">
             <div className="max-w-4xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-bold mb-8 text-center font-montserrat text-brave-gray">Becoming Girl-Led</h2>
