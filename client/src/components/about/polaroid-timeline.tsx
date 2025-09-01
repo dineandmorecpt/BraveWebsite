@@ -91,19 +91,19 @@ const PolaroidTimeline = () => {
     }
   ];
 
-  // Define positions for icons along curved S-path (chronological order)
+  // Define positions for icons along curved S-path (chronological order) - full width
   const getIconPosition = (index: number) => {
     const positions = [
-      { x: 140, y: 100 },   // 2011 - start top left
-      { x: 300, y: 70 },    // 2012-2014 - top 
-      { x: 480, y: 110 },   // 2015 - top right
-      { x: 640, y: 80 },    // 2016 - far top right
-      { x: 640, y: 220 },   // 2017 - far bottom right  
-      { x: 480, y: 270 },   // 2018 - bottom right
-      { x: 300, y: 240 },   // 2019-2021 - bottom
-      { x: 140, y: 300 }    // 2022-2024 - end bottom left
+      { x: 120, y: 100 },   // 2011 - start top left
+      { x: 320, y: 60 },    // 2012-2014 - top 
+      { x: 520, y: 110 },   // 2015 - top center-right
+      { x: 720, y: 70 },    // 2016 - top right
+      { x: 920, y: 140 },   // 2017 - far top right
+      { x: 920, y: 280 },   // 2018 - far bottom right
+      { x: 720, y: 320 },   // 2019-2021 - bottom right
+      { x: 520, y: 280 },   // 2022-2024 - bottom center-right
     ];
-    return positions[index] || { x: 140, y: 100 };
+    return positions[index] || { x: 120, y: 100 };
   };
 
   const navigateToStep = (step: number) => {
@@ -138,16 +138,16 @@ const PolaroidTimeline = () => {
           </p>
         </div>
 
-        {/* Timeline Path Layout */}
-        <div className="max-w-4xl mx-auto relative" style={{ height: '400px' }}>
+        {/* Timeline Path Layout - Full Width */}
+        <div className="w-full relative px-8" style={{ height: '400px' }}>
           {/* SVG Curved Path */}
           <svg 
             className="absolute inset-0 w-full h-full z-0 pointer-events-none"
-            viewBox="0 0 800 400"
+            viewBox="0 0 1200 400"
           >            
-            {/* Curved S-path */}
+            {/* Extended Curved S-path */}
             <path
-              d="M 190 150 Q 350 120, 530 160 Q 690 130, 690 270 Q 530 320, 350 290 Q 190 350, 190 350"
+              d="M 170 150 Q 370 110, 570 160 Q 770 120, 970 190 Q 970 310, 770 370 Q 570 330, 370 340 Q 170 380, 170 380"
               stroke="hsl(var(--brave-teal))"
               strokeWidth="4"
               fill="none"
@@ -223,12 +223,12 @@ const PolaroidTimeline = () => {
         </div>
 
         {/* Interactive Details Section */}
-        <div className="max-w-4xl mx-auto mt-16 bg-gray-50 rounded-xl shadow-lg p-8 border border-gray-200">
+        <div className="max-w-6xl mx-auto mt-16 bg-gray-50 rounded-xl shadow-lg p-8 border border-gray-200">
           <div className="text-center">
             <h3 className="text-2xl font-bold mb-4">
               {timelineEntries[currentStep].year} - {timelineEntries[currentStep].caption}
             </h3>
-            <p className="text-gray-700 leading-relaxed text-lg max-w-3xl mx-auto">
+            <p className="text-gray-700 leading-relaxed text-lg max-w-4xl mx-auto">
               {timelineEntries[currentStep].description}
             </p>
           </div>
