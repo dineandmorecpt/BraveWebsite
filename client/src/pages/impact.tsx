@@ -567,7 +567,7 @@ const Impact = () => {
           backgroundPosition: 'center'
         }}
       >
-        <div className="absolute inset-0 bg-white bg-opacity-70"></div>
+        <div className="absolute inset-0 bg-white bg-opacity-50"></div>
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <h3 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">
