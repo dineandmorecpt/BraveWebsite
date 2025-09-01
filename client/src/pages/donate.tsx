@@ -265,6 +265,57 @@ const Donate = () => {
                 </div>
               </div>
               
+              {/* Sponsorship Opportunities */}
+              <div className="bg-white border-2 border-brave-teal p-8 rounded-lg mb-8">
+                <h4 className="text-2xl font-bold mb-6 font-montserrat text-brave-teal text-center">Sponsorship Opportunities</h4>
+                
+                <div className="space-y-6">
+                  {/* Monthly/Annual Sponsorship */}
+                  <div className="bg-brave-light-gray p-6 rounded-lg">
+                    <h5 className="text-xl font-bold mb-3 text-brave-gray">
+                      For $100 a month / $1,200 a year, you can mentor and sponsor a girl.
+                    </h5>
+                  </div>
+                  
+                  {/* Specific Sponsorship Options */}
+                  <div className="grid md:grid-cols-2 gap-4">
+                    <div className="border border-brave-teal rounded-lg p-4">
+                      <h6 className="font-bold text-brave-teal mb-2">Leadership Training Sponsorship</h6>
+                      <p className="text-gray-700">
+                        <strong>$1500</strong> sponsors a girl to participate in BRAVE leadership training for a year.
+                      </p>
+                    </div>
+                    
+                    <div className="border border-brave-teal rounded-lg p-4">
+                      <h6 className="font-bold text-brave-teal mb-2">Micro-Adventure Sponsorship</h6>
+                      <p className="text-gray-700">
+                        <strong>$1500</strong> Sponsor a micro-adventure [Day trips] for 90 girls.
+                      </p>
+                    </div>
+                    
+                    <div className="border border-brave-teal rounded-lg p-4">
+                      <h6 className="font-bold text-brave-teal mb-2">COVID Wellness Sponsorship</h6>
+                      <p className="text-gray-700">
+                        <strong>$2000</strong> Sponsor COVID Wellness parcels to Junior Girls and their families
+                      </p>
+                    </div>
+                    
+                    <div className="border border-brave-teal rounded-lg p-4">
+                      <h6 className="font-bold text-brave-teal mb-2">Conservation Scholarship</h6>
+                      <p className="text-gray-700">
+                        <strong>$20,000</strong> to sponsor a scholarship for a girl to pursue a career in conservation.
+                      </p>
+                    </div>
+                  </div>
+                  
+                  <div className="bg-brave-teal bg-opacity-10 p-4 rounded-lg">
+                    <p className="text-center text-brave-gray font-medium">
+                      Contact us at <span className="text-brave-teal font-bold">info@bravesa.org.za</span> to discuss sponsorship opportunities and create a personalized giving plan.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              
               {/* Payment Methods */}
 
               
