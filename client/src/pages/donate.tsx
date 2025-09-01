@@ -322,10 +322,10 @@ const Donate = () => {
               </div>
             </div>
             
-            {/* Meet Our Impact Section */}
+            {/* The Impact of Your Donation Section */}
             <div className="py-16 bg-white">
               <div className="text-center mb-12">
-                <h2 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">Meet Our Impact</h2>
+                <h2 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">The Impact of Your Donation</h2>
                 <p className="text-lg max-w-3xl mx-auto">
                   Your donations support real girls with real dreams. See the confidence and 
                   leadership your contributions help build in our community.
