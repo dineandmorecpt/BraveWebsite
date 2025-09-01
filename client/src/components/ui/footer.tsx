@@ -22,7 +22,7 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="text-white py-8" style={{ backgroundColor: 'hsl(174, 55%, 65%)' }}>
+    <footer className="text-white py-8" style={{ backgroundColor: 'hsl(174, 81%, 39%)' }}>
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-4 gap-6">
           {/* Logo and description */}
