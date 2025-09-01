@@ -559,7 +559,15 @@ const Impact = () => {
       </div>
 
       {/* BRAVE Network Section */}
-      <div className="py-16 bg-white">
+      <div className="py-16 bg-white relative">
+        <div className="absolute top-16 right-8 hidden lg:block z-10">
+          <AnimatedIllustration 
+            src="/attached_assets/image_1756713175272.png" 
+            alt="Cartoon BRAVE girl celebrating voice and empowerment" 
+            size="lg" 
+            animation="voice-empowerment"
+          />
+        </div>
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
             <h3 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">

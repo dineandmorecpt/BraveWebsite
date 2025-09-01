@@ -5,7 +5,7 @@ interface AnimatedIllustrationProps {
   src: string;
   alt: string;
   size?: 'sm' | 'md' | 'lg';
-  animation?: 'float' | 'bounce' | 'pulse' | 'gentle-sway' | 'dynamic-dance' | 'celebration' | 'excited-bounce';
+  animation?: 'float' | 'bounce' | 'pulse' | 'gentle-sway' | 'dynamic-dance' | 'celebration' | 'excited-bounce' | 'voice-empowerment';
   className?: string;
 }
 
@@ -160,6 +160,41 @@ const AnimatedIllustration = ({
           repeat: -1,
           repeatDelay: 0.2
         });
+        break;
+
+      case 'voice-empowerment':
+        // Empowering voice animation - confident and strong
+        const voiceTimeline = gsap.timeline({ repeat: -1 });
+        voiceTimeline
+          .to(element, {
+            scale: 1.15,
+            rotation: 3,
+            y: -10,
+            duration: 0.8,
+            ease: "power2.out"
+          })
+          .to(element, {
+            scale: 1.25,
+            rotation: -2,
+            y: -18,
+            duration: 0.6,
+            ease: "back.out(1.5)"
+          })
+          .to(element, {
+            scale: 1.1,
+            rotation: 1,
+            y: -8,
+            duration: 0.7,
+            ease: "elastic.out(1, 0.4)"
+          })
+          .to(element, {
+            scale: 1,
+            rotation: 0,
+            y: 0,
+            duration: 1.2,
+            ease: "power2.inOut"
+          });
+        animationInstance = voiceTimeline;
         break;
     }
 
