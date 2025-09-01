@@ -35,15 +35,7 @@ const About = () => {
         <div className="relative">
           <AboutHeroSection />
           
-          {/* Floating BRAVE cartoon illustrations throughout About page */}
-          <div className="absolute top-[80vh] right-8 hidden lg:block z-10">
-            <AnimatedIllustration 
-              src="/attached_assets/generated_images/cartoon_girl_celebrating_victory_f01b0206.png" 
-              alt="Cartoon BRAVE girl celebrating achievements" 
-              size="md" 
-              animation="celebration"
-            />
-          </div>
+
           
           <OriginStorySection />
           
@@ -78,14 +70,7 @@ const About = () => {
             />
           </div>
           
-          <div className="absolute top-20 left-16 hidden lg:block z-10">
-            <AnimatedIllustration 
-              src="/attached_assets/generated_images/cartoon_girl_reading_book_8c9a1102.png" 
-              alt="Cartoon BRAVE girl focused on learning and growth" 
-              size="md" 
-              animation="celebration"
-            />
-          </div>
+
           
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto">

@@ -49,25 +49,11 @@ const Donate = () => {
       </div>
       
       {/* Floating BRAVE impact photos */}
-      <div className="absolute top-[60vh] right-8 hidden xl:block">
-        <AnimatedIllustration 
-          src={impactStory} 
-          alt="BRAVE girl showcasing transformation through education" 
-          size="sm" 
-          animation="float"
-        />
-      </div>
+
       
       {/* Main Content */}
       <div className="py-16 bg-white relative">
-        <div className="absolute top-32 left-12 hidden lg:block z-10">
-          <AnimatedIllustration 
-            src="/attached_assets/generated_images/cartoon_girl_with_computer_a04e3ae0.png" 
-            alt="Cartoon BRAVE girl learning and growing" 
-            size="md" 
-            animation="celebration"
-          />
-        </div>
+
         
         <div className="absolute top-[150vh] right-8 hidden lg:block z-10">
           <AnimatedIllustration 

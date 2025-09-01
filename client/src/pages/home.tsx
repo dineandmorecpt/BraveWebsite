@@ -52,14 +52,7 @@ const Home = () => {
           />
         </div>
         
-        <div className="absolute top-[65vh] right-8 hidden lg:block z-10">
-          <AnimatedIllustration 
-            src="/attached_assets/generated_images/cartoon_brave_girl_dancing_814b07f8.png" 
-            alt="Cartoon BRAVE girl dancing with joy and confidence" 
-            size="md" 
-            animation="dynamic-dance"
-          />
-        </div>
+
         
         <GSAPSection animationType="fadeUp" stagger={0.2}>
           <WhoWeServeSection />

@@ -56,15 +56,7 @@ const Events = () => {
         </div>
       </div>
 
-      {/* Floating BRAVE activity photos */}
-      <div className="absolute top-[80vh] right-8 hidden xl:block">
-        <AnimatedIllustration 
-          src={groupCelebration} 
-          alt="BRAVE community celebrating together" 
-          size="sm" 
-          animation="float"
-        />
-      </div>
+
       
       {/* Current Activities Section */}
       <div className="py-16 bg-white relative">
