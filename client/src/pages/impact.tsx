@@ -560,41 +560,51 @@ const Impact = () => {
       </div>
 
       {/* BRAVE Network Section */}
-      <div 
-        className="py-16 relative bg-cover bg-center bg-no-repeat"
-        style={{
-          backgroundImage: `url('/attached_assets/image_1756713841008.png')`,
-          backgroundSize: 'cover',
-          backgroundPosition: 'center'
-        }}
-      >
-        <div className="absolute inset-0 bg-white bg-opacity-50"></div>
-        <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-4xl mx-auto text-center">
-            <h3 className="text-3xl font-bold mb-8 font-montserrat text-brave-gray">
-              JOIN THE BRAVE NETWORK
-            </h3>
-            <div className="text-2xl font-bold text-brave-teal mb-8 font-montserrat">
-              #BeBrave
-            </div>
-            <div className="text-lg leading-relaxed space-y-6 text-gray-700">
-              <p className="max-w-3xl mx-auto">
-                BRAVE connects with women who are leading the way in government, conservation, adventure, sports, health, business, law, art and design, fashion, media and education to meet with girls to share their stories and inspire girls to reach their dreams.
-              </p>
-              <p className="max-w-3xl mx-auto">
-                Our BRAVE network members use their influence to impact policies, services, and infrastructure to help girls lead, and to reduce violence against girls and women.
-              </p>
+      <div className="py-16 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-7xl mx-auto items-center">
+            
+            {/* Text Content - Left Side */}
+            <div className="space-y-8">
+              <h3 className="text-3xl font-bold font-montserrat text-brave-gray">
+                JOIN THE BRAVE NETWORK
+              </h3>
+              <div className="text-2xl font-bold text-brave-teal font-montserrat">
+                #BeBrave
+              </div>
+              <div className="text-lg leading-relaxed space-y-6 text-gray-700">
+                <p>
+                  BRAVE connects with women who are leading the way in government, conservation, adventure, sports, health, business, law, art and design, fashion, media and education to meet with girls to share their stories and inspire girls to reach their dreams.
+                </p>
+                <p>
+                  Our BRAVE network members use their influence to impact policies, services, and infrastructure to help girls lead, and to reduce violence against girls and women.
+                </p>
+              </div>
+
+              {/* BRAVE Networks Subsection */}
+              <div className="pt-8 border-t border-gray-200">
+                <h4 className="text-2xl font-bold mb-4 font-montserrat text-brave-gray">
+                  BRAVE NETWORKS
+                </h4>
+                <p className="text-lg text-gray-700">
+                  BRAVE provides opportunities for girls and women to connect in person and virtually to build a sisterhood committed to creating girl leaders.
+                </p>
+              </div>
             </div>
 
-            {/* BRAVE Networks Subsection */}
-            <div className="mt-12 pt-8 border-t border-gray-200">
-              <h4 className="text-2xl font-bold mb-6 font-montserrat text-brave-gray">
-                BRAVE NETWORKS
-              </h4>
-              <p className="text-lg text-gray-700 max-w-3xl mx-auto">
-                BRAVE provides opportunities for girls and women to connect in person and virtually to build a sisterhood committed to creating girl leaders.
-              </p>
+            {/* Background Image - Right Side */}
+            <div className="relative">
+              <div 
+                className="h-96 lg:h-[500px] bg-cover bg-center bg-no-repeat rounded-lg shadow-lg"
+                style={{
+                  backgroundImage: `url('/attached_assets/image_1756713841008.png')`,
+                  backgroundPosition: 'center 30%'
+                }}
+              >
+                <div className="absolute inset-0 bg-black bg-opacity-20 rounded-lg"></div>
+              </div>
             </div>
+
           </div>
         </div>
       </div>
