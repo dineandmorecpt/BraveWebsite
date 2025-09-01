@@ -333,7 +333,7 @@ const Impact = () => {
                         <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
                         <div className="relative z-10 flex flex-col h-full">
                           {/* Header section */}
-                          <div className="text-center pt-12 px-6 pb-6">
+                          <div className="text-center pt-20 px-6 pb-8">
                             <div className="text-5xl mb-4 animate-bounce">
                               {benefit.icon}
                             </div>
@@ -362,7 +362,7 @@ const Impact = () => {
                         <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
                         <div className="relative z-10 h-full flex flex-col">
                           {/* Header section - smaller version */}
-                          <div className="text-center pt-8 px-4 pb-4 flex-shrink-0">
+                          <div className="text-center pt-12 px-4 pb-6 flex-shrink-0">
                             <div className="text-3xl mb-3">
                               {benefit.icon}
                             </div>
@@ -494,7 +494,7 @@ const Impact = () => {
                           style={{ transform: 'rotateY(0deg)' }}
                         >
                           <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
-                          <div className="relative z-10 text-center mt-6">
+                          <div className="relative z-10 text-center mt-12">
                             <div className="text-6xl mb-6 animate-bounce">
                               {impact.icon}
                             </div>
@@ -518,7 +518,7 @@ const Impact = () => {
                           <div className="absolute inset-0 bg-black bg-opacity-10 rounded-2xl"></div>
                           <div className="relative z-10 h-full flex flex-col">
                             {/* Header section */}
-                            <div className="text-center pt-8 px-4 pb-4 flex-shrink-0">
+                            <div className="text-center pt-12 px-4 pb-6 flex-shrink-0">
                               <div className="text-3xl mb-3">
                                 {impact.icon}
                               </div>
