@@ -336,8 +336,16 @@ const Events = () => {
       </div>
 
       {/* Upcoming Events Section */}
-      <div className="py-16 bg-brave-light-gray">
-        <div className="container mx-auto px-4">
+      <div 
+        className="py-16 relative bg-cover bg-center bg-no-repeat"
+        style={{
+          backgroundImage: `url('/attached_assets/image_1756714598367.png')`,
+          backgroundSize: 'cover',
+          backgroundPosition: 'center'
+        }}
+      >
+        <div className="absolute inset-0 bg-white bg-opacity-80"></div>
+        <div className="container mx-auto px-4 relative z-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold mb-6 font-montserrat text-brave-gray">Upcoming Events</h2>
             <p className="text-lg max-w-3xl mx-auto">
