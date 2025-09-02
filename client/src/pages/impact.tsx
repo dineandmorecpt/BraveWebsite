@@ -314,7 +314,7 @@ const Impact = () => {
                 const rotations = ['-1deg', '1deg', '-0.5deg', '0.8deg'];
                 
                 return (
-                  <div key={key} className="flip-card-container h-auto min-h-[500px] cursor-pointer" onClick={() => toggleCard(key)}>
+                  <div key={key} className="flip-card-container h-auto min-h-[650px] cursor-pointer" onClick={() => toggleCard(key)}>
                     <div 
                       className="flip-card-inner"
                       style={{ 
@@ -478,7 +478,7 @@ const Impact = () => {
                   const isFlipped = flippedImpactCards.has(impact.key);
                   
                   return (
-                    <div key={impact.key} className="flip-card-container h-auto min-h-[500px] cursor-pointer" onClick={() => toggleImpactCard(impact.key)}>
+                    <div key={impact.key} className="flip-card-container h-auto min-h-[650px] cursor-pointer" onClick={() => toggleImpactCard(impact.key)}>
                       <div 
                         className="flip-card-inner"
                         style={{ 
