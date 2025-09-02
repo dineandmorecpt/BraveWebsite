@@ -373,9 +373,9 @@ const Impact = () => {
                           
                           {/* Content section - detailed text below header */}
                           <div className="flex-1 px-4 pb-4">
-                            <div className="space-y-2">
+                            <div className="space-y-3">
                               {benefit.details.map((detail, idx) => (
-                                <p key={idx} className="text-sm leading-relaxed">
+                                <p key={idx} className="text-xl leading-relaxed">
                                   • {detail}
                                 </p>
                               ))}
@@ -529,9 +529,9 @@ const Impact = () => {
                             
                             {/* Content section */}
                             <div className="flex-1 px-4 pb-4">
-                              <div className="space-y-2">
+                              <div className="space-y-3">
                                 {impact.details.map((detail, idx) => (
-                                  <p key={idx} className="text-sm leading-relaxed">
+                                  <p key={idx} className="text-xl leading-relaxed">
                                     • {detail}
                                   </p>
                                 ))}
