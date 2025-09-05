@@ -5,7 +5,8 @@ import leeAnnePhoto from "@assets/lee-anne-jenkins.jpg";
 import alexisPhoto from "@assets/alexis-brown.jpg";
 import katiaPhoto from "@assets/katia-stipinovich.jpg";
 import tiffanyPhoto from "@assets/Tiffany _1757061184456.jpg";
-import nadiaPhoto from "@assets/Nadia-1_1757061322276.JPG";
+// import nadiaPhoto from "@assets/Nadia-1_1757061322276.JPG"; // Using public path due to uppercase JPG extension
+const nadiaPhoto = "/attached_assets/Nadia-1_1757061322276.JPG";
 import sunePhoto from "@assets/sune-gordon.jpg";
 
 const Team = () => {
