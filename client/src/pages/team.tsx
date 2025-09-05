@@ -332,7 +332,7 @@ const Team = () => {
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 max-w-5xl mx-auto">
               {[
                 { type: 'image', content: '/attached_assets/12750328_560565650791730_29972288_a_1757066520432.jpg', alt: 'Charlize Theron Africa Outreach Project Logo' },
-                { type: 'text', content: 'Empower' },
+                { type: 'image', content: '/attached_assets/52179410_2327492737524674_2353930755844866048_n_1757073896229.jpg', alt: 'Empower Logo' },
                 { type: 'image', content: '/attached_assets/evenground_logo_dark_retina_1757073719351.png', alt: 'Even Ground Logo' },
                 { type: 'image', content: '/attached_assets/52944436_2072731386180975_1102095896713101312_n_1757065925354.jpg', alt: 'Table Mountain Fund Logo' },
                 { type: 'image', content: '/attached_assets/481582417_644181591534660_1033934820774541324_n_1757066725095.jpg', alt: 'Uthando SA Logo' },
@@ -361,6 +361,7 @@ const Team = () => {
                          funder.alt === 'Uthando SA Logo' ? 'Uthando SA' :
                          funder.alt === 'Escape+Explore Logo' ? 'Escape+Explore' :
                          funder.alt === 'Even Ground Logo' ? 'Even Ground' :
+                         funder.alt === 'Empower Logo' ? 'Empower' :
                          funder.alt === 'Rockefeller Philanthropy Advisors Logo' ? 'Rockefeller Philanthropy Advisors' :
                          'Charlize Theron Africa Outreach Project'}
                       </h3>
