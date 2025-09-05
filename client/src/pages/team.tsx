@@ -331,20 +331,30 @@ const Team = () => {
             
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 max-w-5xl mx-auto">
               {[
-                'Charlize Theron Africa Outreach Project',
-                'Empower',
-                'Even Ground',
-                'Table Mountain Fund',
-                'Uthando SA',
-                'Escape+Explore',
-                'Ubuntu Beanies',
-                'Individual Donors',
-                'Rockefeller Philanthropy Advisors'
+                { type: 'text', content: 'Charlize Theron Africa Outreach Project' },
+                { type: 'text', content: 'Empower' },
+                { type: 'text', content: 'Even Ground' },
+                { type: 'text', content: 'Table Mountain Fund' },
+                { type: 'text', content: 'Uthando SA' },
+                { type: 'text', content: 'Escape+Explore' },
+                { type: 'image', content: '/attached_assets/375526752_993152325164200_4502773232752433677_n_1757064622713.jpg', alt: 'Ubuntu Beanies Logo' },
+                { type: 'text', content: 'Individual Donors' },
+                { type: 'text', content: 'Rockefeller Philanthropy Advisors' }
               ].map((funder, index) => (
                 <div key={index} className="bg-white p-6 rounded-lg shadow-md border border-gray-100 text-center hover:shadow-lg transition-shadow">
-                  <h3 className="text-sm md:text-base font-semibold text-brave-gray leading-tight">
-                    {funder}
-                  </h3>
+                  {funder.type === 'text' ? (
+                    <h3 className="text-sm md:text-base font-semibold text-brave-gray leading-tight">
+                      {funder.content}
+                    </h3>
+                  ) : (
+                    <div className="flex items-center justify-center h-16">
+                      <img 
+                        src={funder.content} 
+                        alt={funder.alt} 
+                        className="max-h-full max-w-full object-contain"
+                      />
+                    </div>
+                  )}
                 </div>
               ))}
             </div>
