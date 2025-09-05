@@ -4,6 +4,7 @@ import kellyPhoto from "@assets/kelly-petersen.jpg";
 import leeAnnePhoto from "@assets/lee-anne-jenkins.jpg";
 import alexisPhoto from "@assets/alexis-brown.jpg";
 import katiaPhoto from "@assets/katia-stipinovich.jpg";
+import tiffanyPhoto from "@assets/Tiffany _1757061184456.jpg";
 import sunePhoto from "@assets/sune-gordon.jpg";
 
 const Team = () => {
@@ -215,9 +216,11 @@ const Team = () => {
               {/* Tiffany Patterson */}
               <div className="bg-white p-8 rounded-lg shadow-lg">
                 <div className="text-center mb-6">
-                  <div className="w-48 h-48 mx-auto mb-4 bg-brave-teal rounded-full flex items-center justify-center shadow-lg">
-                    <span className="text-white font-bold text-4xl">TP</span>
-                  </div>
+                  <img 
+                    src={tiffanyPhoto} 
+                    alt="Tiffany Patterson, Social Worker" 
+                    className="w-48 h-48 object-cover object-top rounded-full mx-auto mb-4 shadow-lg"
+                  />
                   <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Tiffany Patterson</h3>
                   <p className="text-lg font-semibold text-brave-teal">Social Worker</p>
                 </div>
