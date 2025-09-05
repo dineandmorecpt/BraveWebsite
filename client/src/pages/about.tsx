@@ -15,6 +15,7 @@ import leadershipMoment from "@assets/portrait-3.jpg";
 
 // Image imports
 import groupPortrait from "@assets/group-portrait.jpg";
+import wellnessPopupImg from "@assets/wellness-popup.jpg";
 import portrait1 from "@assets/portrait-1.jpg";
 import portrait2 from "@assets/portrait-2.jpg";
 
@@ -76,7 +77,7 @@ const About = () => {
                 
                 <div className="text-center md:col-span-1">
                   <img 
-                    src={groupPortrait} 
+                    src={wellnessPopupImg} 
                     alt="BRAVE community group showing unity and joy" 
                     className="w-full h-80 object-cover rounded-lg shadow-lg mb-4"
                   />

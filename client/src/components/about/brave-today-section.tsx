@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import wellnessPopupImg from "@assets/wellness-popup.jpg";
+import groupPortrait from "@assets/group-portrait.jpg";
 
 const BraveTodaySection = () => {
   return (
@@ -39,7 +39,7 @@ const BraveTodaySection = () => {
             
             <div className="lg:order-first">
               <img 
-                src={wellnessPopupImg} 
+                src={groupPortrait} 
                 alt="BRAVE community members at a wellness popup event showing unity and community engagement" 
                 className="w-full h-96 object-cover rounded-lg shadow-xl"
               />
