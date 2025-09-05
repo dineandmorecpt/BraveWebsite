@@ -43,13 +43,13 @@ const PhotoAlbumTimeline = () => {
     },
     {
       year: "2016",
-      image: "/attached_assets/Radical Meet Up_1754040596418.JPG",
+      image: "/attached_assets/microadventure-2.jpg",
       alt: "BRAVE Mobile Studio 2016",
       description: "BRAVE Rock Girl wins With and For Girls Award, one of only 20 girl-led organisations across the world to receive this honour. First BRAVE Awards dinner hosted by GUILD helps purchase our BRAVE mobile studio. Third Road Trip to North West Province and fourth to Cederberg. BRAVE advocacy leads to construction of brand new school for 800 students."
     },
     {
       year: "2015",
-      image: "/attached_assets/microadventure-2.jpg",
+      image: "/attached_assets/Radical Meet Up_1754040596418.JPG",
       alt: "BRAVE Road Trip 2015",
       description: "First BRAVE Rock Girl Road Trip rescues 18 girls from gang war and takes them thousands of kilometres to Eastern Cape to document lives of girls. BRAVE Rock Girl partners with Open Society Foundation & Children's Radio Foundation to create radio programming advocating for safer communities for girls, & everyone."
     },
