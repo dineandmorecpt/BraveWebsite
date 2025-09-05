@@ -72,74 +72,99 @@ const AccomplishmentsSection = () => {
           <div className="absolute -bottom-3 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-gradient-to-r from-brave-teal via-brave-orange to-brave-teal rounded-full"></div>
         </h2>
         
-        {/* Zigzag Timeline Layout */}
-        <div className="relative max-w-7xl mx-auto min-h-[900px] py-8">
-          {/* SVG Curved Connecting Lines */}
-          <svg className="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 1400 700" preserveAspectRatio="xMidYMid meet">
-            {/* Curved lines connecting accomplishments with better spacing */}
-            <path d="M200,100 Q400,60 600,100" stroke="#FF8C42" strokeWidth="3" fill="none" opacity="0.6"/>
-            <path d="M600,100 Q800,140 1000,100" stroke="#FF8C42" strokeWidth="3" fill="none" opacity="0.6"/>
-            <path d="M1000,100 Q900,240 800,340" stroke="#FF8C42" strokeWidth="3" fill="none" opacity="0.6"/>
-            <path d="M800,340 Q650,380 500,340" stroke="#FF8C42" strokeWidth="3" fill="none" opacity="0.6"/>
-            <path d="M500,340 Q350,450 200,560" stroke="#FF8C42" strokeWidth="3" fill="none" opacity="0.6"/>
-            <path d="M200,560 Q400,580 600,600" stroke="#FF8C42" strokeWidth="3" fill="none" opacity="0.6"/>
-          </svg>
-
-          {/* Accomplishment Items in Clean Zigzag Pattern */}
-          <div className="relative z-10 h-full">
-            {accomplishments.map((item, index) => {
-              // Define well-spaced positions for zigzag layout
-              const positions = [
-                { top: '40px', left: '100px' },      // Top left - increased spacing
-                { top: '20px', left: '50%', transform: 'translateX(-50%)' }, // Top center 
-                { top: '40px', right: '100px' },     // Top right - increased spacing
-                { top: '280px', right: '140px' },    // Mid right - much more spacing
-                { top: '320px', left: '140px' },     // Mid left - much more spacing  
-                { top: '540px', left: '50%', transform: 'translateX(-50%)' } // Bottom center - much more spacing
-              ];
-              
-              const position = positions[index] || positions[0];
-              
-              return (
-                <div
-                  key={index}
-                  className={`absolute transform ${
-                    currentSlide === index ? 'scale-105 z-20' : 'scale-100 z-10'
-                  } transition-all duration-1000 ${
-                    currentSlide === index ? 'opacity-100' : 'opacity-75'
-                  }`}
-                  style={position}
-                >
-                  {/* Accomplishment Card */}
-                  <div className={`relative bg-white rounded-lg shadow-lg border-3 ${
-                    currentSlide === index ? 'border-brave-orange shadow-xl' : 'border-gray-200'
-                  } transition-all duration-500 hover:shadow-xl group cursor-pointer w-56`}>
-                    
-                    {/* Red dot indicator */}
-                    <div className={`absolute -top-2 -right-2 w-4 h-4 bg-red-500 rounded-full border-2 border-white ${
-                      currentSlide === index ? 'animate-pulse' : ''
-                    }`}></div>
-                    
-                    <div className="p-5 text-center">
-                      {/* Icon */}
-                      <div className={`w-14 h-14 mx-auto mb-3 bg-gradient-to-br ${item.bgGradient} rounded-full flex items-center justify-center shadow-md`}>
-                        <div className="text-xl">{item.icon}</div>
-                      </div>
-                      
-                      {/* Stats */}
-                      <div className="text-2xl font-bold bg-gradient-to-r from-brave-teal to-brave-teal-dark bg-clip-text text-transparent mb-2 font-montserrat">
-                        {item.number}
-                      </div>
-                      
-                      {/* Title */}
-                      <h3 className="text-sm font-bold font-montserrat text-brave-gray group-hover:text-brave-teal transition-colors leading-tight">
-                        {item.title}
-                      </h3>
+        {/* Grid Layout - 2 Rows of 3 Cards */}
+        <div className="max-w-6xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+            {accomplishments.slice(0, 3).map((item, index) => (
+              <div
+                key={index}
+                className={`transform ${
+                  currentSlide === index ? 'scale-105 z-20' : 'scale-100 z-10'
+                } transition-all duration-1000 ${
+                  currentSlide === index ? 'opacity-100' : 'opacity-75'
+                }`}
+              >
+                {/* Accomplishment Card */}
+                <div className={`relative bg-white rounded-lg shadow-lg border-3 ${
+                  currentSlide === index ? 'border-brave-orange shadow-xl' : 'border-gray-200'
+                } transition-all duration-500 hover:shadow-xl group cursor-pointer w-full max-w-xs mx-auto`}>
+                  
+                  {/* Red dot indicator */}
+                  <div className={`absolute -top-2 -right-2 w-4 h-4 bg-red-500 rounded-full border-2 border-white ${
+                    currentSlide === index ? 'animate-pulse' : ''
+                  }`}></div>
+                  
+                  <div className="p-6 text-center">
+                    {/* Icon */}
+                    <div className={`w-16 h-16 mx-auto mb-4 bg-gradient-to-br ${item.bgGradient} rounded-full flex items-center justify-center shadow-md`}>
+                      <div className="text-2xl">{item.icon}</div>
                     </div>
+                    
+                    {/* Stats */}
+                    <div className="text-3xl font-bold bg-gradient-to-r from-brave-teal to-brave-teal-dark bg-clip-text text-transparent mb-3 font-montserrat">
+                      {item.number}
+                    </div>
+                    
+                    {/* Title */}
+                    <h3 className="text-base font-bold font-montserrat text-brave-gray group-hover:text-brave-teal transition-colors leading-tight mb-2">
+                      {item.title}
+                    </h3>
+                    
+                    {/* Description */}
+                    <p className="text-sm text-gray-600 leading-relaxed">
+                      {item.description}
+                    </p>
                   </div>
                 </div>
-              );
-            })}
+              </div>
+            ))}
+          </div>
+          
+          {/* Second Row */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {accomplishments.slice(3, 6).map((item, index) => (
+              <div
+                key={index + 3}
+                className={`transform ${
+                  currentSlide === index + 3 ? 'scale-105 z-20' : 'scale-100 z-10'
+                } transition-all duration-1000 ${
+                  currentSlide === index + 3 ? 'opacity-100' : 'opacity-75'
+                }`}
+              >
+                {/* Accomplishment Card */}
+                <div className={`relative bg-white rounded-lg shadow-lg border-3 ${
+                  currentSlide === index + 3 ? 'border-brave-orange shadow-xl' : 'border-gray-200'
+                } transition-all duration-500 hover:shadow-xl group cursor-pointer w-full max-w-xs mx-auto`}>
+                  
+                  {/* Red dot indicator */}
+                  <div className={`absolute -top-2 -right-2 w-4 h-4 bg-red-500 rounded-full border-2 border-white ${
+                    currentSlide === index + 3 ? 'animate-pulse' : ''
+                  }`}></div>
+                  
+                  <div className="p-6 text-center">
+                    {/* Icon */}
+                    <div className={`w-16 h-16 mx-auto mb-4 bg-gradient-to-br ${item.bgGradient} rounded-full flex items-center justify-center shadow-md`}>
+                      <div className="text-2xl">{item.icon}</div>
+                    </div>
+                    
+                    {/* Stats */}
+                    <div className="text-3xl font-bold bg-gradient-to-r from-brave-teal to-brave-teal-dark bg-clip-text text-transparent mb-3 font-montserrat">
+                      {item.number}
+                    </div>
+                    
+                    {/* Title */}
+                    <h3 className="text-base font-bold font-montserrat text-brave-gray group-hover:text-brave-teal transition-colors leading-tight mb-2">
+                      {item.title}
+                    </h3>
+                    
+                    {/* Description */}
+                    <p className="text-sm text-gray-600 leading-relaxed">
+                      {item.description}
+                    </p>
+                  </div>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </div>
