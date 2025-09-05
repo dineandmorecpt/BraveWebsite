@@ -29,7 +29,7 @@ const WhyGirlsSection = () => {
                 </div>
                 
                 {/* Back side - Text content */}
-                <div className="absolute inset-0 w-full h-full backface-hidden rotate-y-180 bg-gradient-to-br from-brave-teal to-brave-teal-dark rounded-lg flex flex-col justify-center p-6 text-white shadow-xl">
+                <div className="absolute inset-0 w-full h-full backface-hidden rotate-y-180 bg-gradient-to-br from-brave-orange to-brave-teal rounded-lg flex flex-col justify-center p-6 text-white shadow-xl">
                   <h3 className="text-xl font-bold mb-4 font-montserrat text-center">
                     Why Focus on Girls?
                   </h3>
