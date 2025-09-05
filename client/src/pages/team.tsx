@@ -347,12 +347,17 @@ const Team = () => {
                       {funder.content}
                     </h3>
                   ) : (
-                    <div className="flex items-center justify-center h-16">
-                      <img 
-                        src={funder.content} 
-                        alt={funder.alt} 
-                        className="max-h-full max-w-full object-contain"
-                      />
+                    <div className="flex flex-col items-center justify-center">
+                      <div className="flex items-center justify-center h-16 mb-2">
+                        <img 
+                          src={funder.content} 
+                          alt={funder.alt} 
+                          className="max-h-full max-w-full object-contain"
+                        />
+                      </div>
+                      <h3 className="text-sm md:text-base font-semibold text-brave-gray leading-tight">
+                        Ubuntu Beanies
+                      </h3>
                     </div>
                   )}
                 </div>
