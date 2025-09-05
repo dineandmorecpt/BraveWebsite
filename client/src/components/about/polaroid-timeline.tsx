@@ -6,8 +6,8 @@ const journey2022 = "/attached_assets/IMG_1476_1754904869466.JPG";
 const journey2019 = "/attached_assets/Awards Day-2_1754914116103.jpg";
 const journey2016 = "/attached_assets/microadventure-1.jpg";
 const journey2014 = "/attached_assets/Awards Day_1754042182630.jpg";
-const journey2012 = "/attached_assets/microadventure-2.jpg";
-const journey2011b = "/attached_assets/Radical Meet Up_1754040596418.JPG";
+const journey2012 = "/attached_assets/Radical Meet Up_1754040596418.JPG";
+const journey2011b = "/attached_assets/microadventure-2.jpg";
 const journey2011 = "/attached_assets/group-portrait.jpg";
 const journeyToday = "/attached_assets/portrait-featured.jpg";
 
