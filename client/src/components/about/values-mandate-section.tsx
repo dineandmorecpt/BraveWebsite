@@ -78,7 +78,7 @@ const ValuesMandateSection = () => {
 
         {/* Mandate Section */}
         <div className="mb-16">
-          <h2 className="text-3xl font-bold mb-8 text-center font-montserrat text-brave-gray">Mandate</h2>
+          <h2 className="text-3xl font-bold mb-8 text-center font-montserrat text-brave-gray">Our Pledge</h2>
           <div className="max-w-4xl mx-auto bg-brave-light-gray p-8 rounded-lg">
             <p className="text-lg leading-relaxed mb-6">
               To empower girls and young women to speak up for themselves and others, to lead and create safe spaces in their communities that will allow them to fight intergenerational cycles of violence and poverty. This shall be achieved through, inter alia:
