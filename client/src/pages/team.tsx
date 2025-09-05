@@ -339,7 +339,7 @@ const Team = () => {
                 { type: 'image', content: '/attached_assets/255234121_314693153820184_2193348130674173449_n_1757066888060.jpg', alt: 'Escape+Explore Logo' },
                 { type: 'image', content: '/attached_assets/375526752_993152325164200_4502773232752433677_n_1757064622713.jpg', alt: 'Ubuntu Beanies Logo' },
                 { type: 'text', content: 'Individual Donors' },
-                { type: 'text', content: 'Rockefeller Philanthropy Advisors' }
+                { type: 'image', content: '/attached_assets/399705299_3771475453085244_1460324122443236543_n_1757067078571.jpg', alt: 'Rockefeller Philanthropy Advisors Logo' }
               ].map((funder, index) => (
                 <div key={index} className="bg-white p-6 rounded-lg shadow-md border border-gray-100 text-center hover:shadow-lg transition-shadow">
                   {funder.type === 'text' ? (
@@ -360,6 +360,7 @@ const Team = () => {
                          funder.alt === 'Table Mountain Fund Logo' ? 'Table Mountain Fund' : 
                          funder.alt === 'Uthando SA Logo' ? 'Uthando SA' :
                          funder.alt === 'Escape+Explore Logo' ? 'Escape+Explore' :
+                         funder.alt === 'Rockefeller Philanthropy Advisors Logo' ? 'Rockefeller Philanthropy Advisors' :
                          'Charlize Theron Africa Outreach Project'}
                       </h3>
                     </div>
