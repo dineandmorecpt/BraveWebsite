@@ -73,16 +73,16 @@ const AccomplishmentsSection = () => {
         </h2>
         
         {/* Zigzag Timeline Layout */}
-        <div className="relative max-w-7xl mx-auto min-h-[700px] py-8">
+        <div className="relative max-w-7xl mx-auto min-h-[900px] py-8">
           {/* SVG Curved Connecting Lines */}
           <svg className="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 1400 700" preserveAspectRatio="xMidYMid meet">
             {/* Curved lines connecting accomplishments with better spacing */}
-            <path d="M200,120 Q400,80 600,120" stroke="#FF8C42" strokeWidth="3" fill="none" opacity="0.6"/>
-            <path d="M600,120 Q800,160 1000,120" stroke="#FF8C42" strokeWidth="3" fill="none" opacity="0.6"/>
-            <path d="M1000,120 Q900,220 800,280" stroke="#FF8C42" strokeWidth="3" fill="none" opacity="0.6"/>
-            <path d="M800,280 Q650,320 500,280" stroke="#FF8C42" strokeWidth="3" fill="none" opacity="0.6"/>
-            <path d="M500,280 Q350,330 200,380" stroke="#FF8C42" strokeWidth="3" fill="none" opacity="0.6"/>
-            <path d="M200,380 Q400,420 600,440" stroke="#FF8C42" strokeWidth="3" fill="none" opacity="0.6"/>
+            <path d="M200,100 Q400,60 600,100" stroke="#FF8C42" strokeWidth="3" fill="none" opacity="0.6"/>
+            <path d="M600,100 Q800,140 1000,100" stroke="#FF8C42" strokeWidth="3" fill="none" opacity="0.6"/>
+            <path d="M1000,100 Q900,240 800,340" stroke="#FF8C42" strokeWidth="3" fill="none" opacity="0.6"/>
+            <path d="M800,340 Q650,380 500,340" stroke="#FF8C42" strokeWidth="3" fill="none" opacity="0.6"/>
+            <path d="M500,340 Q350,450 200,560" stroke="#FF8C42" strokeWidth="3" fill="none" opacity="0.6"/>
+            <path d="M200,560 Q400,580 600,600" stroke="#FF8C42" strokeWidth="3" fill="none" opacity="0.6"/>
           </svg>
 
           {/* Accomplishment Items in Clean Zigzag Pattern */}
@@ -90,12 +90,12 @@ const AccomplishmentsSection = () => {
             {accomplishments.map((item, index) => {
               // Define well-spaced positions for zigzag layout
               const positions = [
-                { top: '80px', left: '120px' },      // Top left - good spacing
-                { top: '60px', left: '50%', transform: 'translateX(-50%)' }, // Top center 
-                { top: '80px', right: '120px' },     // Top right - good spacing
-                { top: '220px', right: '160px' },    // Mid right - more spacing
-                { top: '260px', left: '160px' },     // Mid left - more spacing  
-                { top: '380px', left: '50%', transform: 'translateX(-50%)' } // Bottom center - more spacing
+                { top: '40px', left: '100px' },      // Top left - increased spacing
+                { top: '20px', left: '50%', transform: 'translateX(-50%)' }, // Top center 
+                { top: '40px', right: '100px' },     // Top right - increased spacing
+                { top: '280px', right: '140px' },    // Mid right - much more spacing
+                { top: '320px', left: '140px' },     // Mid left - much more spacing  
+                { top: '540px', left: '50%', transform: 'translateX(-50%)' } // Bottom center - much more spacing
               ];
               
               const position = positions[index] || positions[0];
