@@ -331,7 +331,7 @@ const Team = () => {
             
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 max-w-5xl mx-auto">
               {[
-                { type: 'text', content: 'Charlize Theron Africa Outreach Project' },
+                { type: 'image', content: '/attached_assets/12750328_560565650791730_29972288_a_1757066520432.jpg', alt: 'Charlize Theron Africa Outreach Project Logo' },
                 { type: 'text', content: 'Empower' },
                 { type: 'text', content: 'Even Ground' },
                 { type: 'image', content: '/attached_assets/52944436_2072731386180975_1102095896713101312_n_1757065925354.jpg', alt: 'Table Mountain Fund Logo' },
@@ -356,7 +356,9 @@ const Team = () => {
                         />
                       </div>
                       <h3 className="text-sm md:text-base font-semibold text-brave-gray leading-tight">
-                        {funder.alt === 'Ubuntu Beanies Logo' ? 'Ubuntu Beanies' : 'Table Mountain Fund'}
+                        {funder.alt === 'Ubuntu Beanies Logo' ? 'Ubuntu Beanies' : 
+                         funder.alt === 'Table Mountain Fund Logo' ? 'Table Mountain Fund' : 
+                         'Charlize Theron Africa Outreach Project'}
                       </h3>
                     </div>
                   )}
