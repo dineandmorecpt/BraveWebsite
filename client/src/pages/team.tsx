@@ -334,7 +334,7 @@ const Team = () => {
                 { type: 'text', content: 'Charlize Theron Africa Outreach Project' },
                 { type: 'text', content: 'Empower' },
                 { type: 'text', content: 'Even Ground' },
-                { type: 'text', content: 'Table Mountain Fund' },
+                { type: 'image', content: '/attached_assets/52944436_2072731386180975_1102095896713101312_n_1757065925354.jpg', alt: 'Table Mountain Fund Logo' },
                 { type: 'text', content: 'Uthando SA' },
                 { type: 'text', content: 'Escape+Explore' },
                 { type: 'image', content: '/attached_assets/375526752_993152325164200_4502773232752433677_n_1757064622713.jpg', alt: 'Ubuntu Beanies Logo' },
@@ -356,7 +356,7 @@ const Team = () => {
                         />
                       </div>
                       <h3 className="text-sm md:text-base font-semibold text-brave-gray leading-tight">
-                        Ubuntu Beanies
+                        {funder.alt === 'Ubuntu Beanies Logo' ? 'Ubuntu Beanies' : 'Table Mountain Fund'}
                       </h3>
                     </div>
                   )}
