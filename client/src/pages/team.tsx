@@ -336,7 +336,7 @@ const Team = () => {
                 { type: 'text', content: 'Even Ground' },
                 { type: 'image', content: '/attached_assets/52944436_2072731386180975_1102095896713101312_n_1757065925354.jpg', alt: 'Table Mountain Fund Logo' },
                 { type: 'image', content: '/attached_assets/481582417_644181591534660_1033934820774541324_n_1757066725095.jpg', alt: 'Uthando SA Logo' },
-                { type: 'text', content: 'Escape+Explore' },
+                { type: 'image', content: '/attached_assets/255234121_314693153820184_2193348130674173449_n_1757066888060.jpg', alt: 'Escape+Explore Logo' },
                 { type: 'image', content: '/attached_assets/375526752_993152325164200_4502773232752433677_n_1757064622713.jpg', alt: 'Ubuntu Beanies Logo' },
                 { type: 'text', content: 'Individual Donors' },
                 { type: 'text', content: 'Rockefeller Philanthropy Advisors' }
@@ -359,6 +359,7 @@ const Team = () => {
                         {funder.alt === 'Ubuntu Beanies Logo' ? 'Ubuntu Beanies' : 
                          funder.alt === 'Table Mountain Fund Logo' ? 'Table Mountain Fund' : 
                          funder.alt === 'Uthando SA Logo' ? 'Uthando SA' :
+                         funder.alt === 'Escape+Explore Logo' ? 'Escape+Explore' :
                          'Charlize Theron Africa Outreach Project'}
                       </h3>
                     </div>
