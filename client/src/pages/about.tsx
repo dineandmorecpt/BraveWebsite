@@ -92,15 +92,26 @@ const About = () => {
         </div>
         
         {/* Road Trips Section */}
-        <div className="py-16 bg-cover bg-center bg-no-repeat relative" style={{ backgroundImage: `url('/attached_assets/Screenshot 2025-10-14 at 10.06.13_1760429354384.png')` }}>
-          <div className="absolute inset-0 bg-black/40"></div>
-          <div className="container mx-auto px-4 relative z-10">
-            <div className="max-w-4xl mx-auto text-center">
+        <div className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-7xl mx-auto items-center">
+              
+              {/* Text Content - Left Side */}
+              <div className="space-y-6">
+                <h2 className="text-3xl md:text-4xl font-bold font-montserrat text-brave-gray">Road Trips</h2>
+                <p className="text-lg leading-relaxed text-gray-700">
+                  BRAVE conducted eight road trips between 2015 and 2019 across South Africa, Kenya, Tanzania and the United States. The road trips were designed to connect girls across borders, inspire political participation and advocate for girls and the conditions girls face around the world.
+                </p>
+              </div>
 
-              <h2 className="text-3xl md:text-4xl font-bold mb-8 font-montserrat text-white">Road Trips</h2>
-              <p className="text-lg leading-relaxed text-white">
-                BRAVE conducted eight road trips between 2015 and 2019 across South Africa, Kenya, Tanzania and the United States. The road trips were designed to connect girls across borders, inspire political participation and advocate for girls and the conditions girls face around the world.
-              </p>
+              {/* Image - Right Side */}
+              <div className="relative">
+                <img 
+                  src="/attached_assets/Screenshot 2025-10-14 at 10.06.13_1760429354384.png" 
+                  alt="BRAVE girls on road trip bus" 
+                  className="w-full h-auto rounded-lg shadow-lg"
+                />
+              </div>
             </div>
           </div>
         </div>
