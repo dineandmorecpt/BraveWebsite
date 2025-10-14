@@ -92,12 +92,13 @@ const About = () => {
         </div>
         
         {/* Road Trips Section */}
-        <div className="py-16 bg-white">
-          <div className="container mx-auto px-4">
+        <div className="py-16 bg-cover bg-center bg-no-repeat relative" style={{ backgroundImage: `url('/attached_assets/Screenshot 2025-10-14 at 10.06.13_1760429354384.png')` }}>
+          <div className="absolute inset-0 bg-black/40"></div>
+          <div className="container mx-auto px-4 relative z-10">
             <div className="max-w-4xl mx-auto text-center">
 
-              <h2 className="text-3xl md:text-4xl font-bold mb-8 font-montserrat text-brave-gray">Road Trips</h2>
-              <p className="text-lg leading-relaxed">
+              <h2 className="text-3xl md:text-4xl font-bold mb-8 font-montserrat text-white">Road Trips</h2>
+              <p className="text-lg leading-relaxed text-white">
                 BRAVE conducted eight road trips between 2015 and 2019 across South Africa, Kenya, Tanzania and the United States. The road trips were designed to connect girls across borders, inspire political participation and advocate for girls and the conditions girls face around the world.
               </p>
             </div>
