@@ -113,6 +113,20 @@ const About = () => {
                 />
               </div>
             </div>
+            
+            {/* Video Section */}
+            <div className="mt-12 max-w-5xl mx-auto">
+              <div className="relative w-full" style={{ paddingBottom: '56.25%' }}>
+                <iframe 
+                  src="https://player.vimeo.com/video/274092052?app_id=122963" 
+                  className="absolute top-0 left-0 w-full h-full rounded-lg shadow-lg"
+                  frameBorder="0" 
+                  title="BRAVE Road Trips Montage 2017" 
+                  allow="autoplay; fullscreen; picture-in-picture"
+                  allowFullScreen
+                />
+              </div>
+            </div>
           </div>
         </div>
         
