@@ -4,6 +4,7 @@ import BraveTodaySection from "@/components/about/brave-today-section";
 import ValuesMandateSection from "@/components/about/values-mandate-section";
 import PolaroidTimeline from "@/components/about/polaroid-timeline";
 import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
+import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 
 import { Helmet } from 'react-helmet';
 
@@ -114,18 +115,33 @@ const About = () => {
               </div>
             </div>
             
-            {/* Video Section */}
-            <div className="mt-12 max-w-5xl mx-auto">
-              <div className="relative w-full" style={{ paddingBottom: '56.25%' }}>
-                <iframe 
-                  src="https://player.vimeo.com/video/274092052?app_id=122963" 
-                  className="absolute top-0 left-0 w-full h-full rounded-lg shadow-lg"
-                  frameBorder="0" 
-                  title="BRAVE Road Trips Montage 2017" 
-                  allow="autoplay; fullscreen; picture-in-picture"
-                  allowFullScreen
-                />
-              </div>
+            {/* Video Button */}
+            <div className="mt-12 text-center">
+              <Dialog>
+                <DialogTrigger asChild>
+                  <button className="inline-flex items-center gap-2 px-8 py-4 bg-brave-teal hover:bg-brave-teal/90 text-white font-semibold rounded-lg transition-colors shadow-lg">
+                    <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M8 5v14l11-7z"/>
+                    </svg>
+                    Watch 2017 Road Trip Video
+                  </button>
+                </DialogTrigger>
+                <DialogContent className="max-w-5xl w-full">
+                  <DialogHeader>
+                    <DialogTitle>BRAVE Road Trips Montage 2017</DialogTitle>
+                  </DialogHeader>
+                  <div className="relative w-full" style={{ paddingBottom: '56.25%' }}>
+                    <iframe 
+                      src="https://player.vimeo.com/video/274092052?app_id=122963" 
+                      className="absolute top-0 left-0 w-full h-full rounded-lg"
+                      frameBorder="0" 
+                      title="BRAVE Road Trips Montage 2017" 
+                      allow="autoplay; fullscreen; picture-in-picture"
+                      allowFullScreen
+                    />
+                  </div>
+                </DialogContent>
+              </Dialog>
             </div>
           </div>
         </div>
