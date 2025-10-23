@@ -57,9 +57,15 @@ const Team = () => {
                 </div>
                 <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">India Baird</h3>
                 <p className="text-lg font-semibold mb-4 text-brave-teal">Founder, Human Rights Lawyer and Activist</p>
-                <div className="bg-white p-4 rounded-lg">
-                  <p className="text-gray-600 italic">
-                    Bio information would be provided here. Please share your bio to complete this section.
+                <div className="bg-white p-4 rounded-lg text-left">
+                  <p className="text-gray-700 leading-relaxed mb-4">
+                    India Baird is a human rights lawyer, social entrepreneur, and founder of BRAVE Rock Girl, an award-winning organization empowering young women and girls to lead change in their communities. Her career spans over three decades advocating for children's and women's rights across Africa, South America, and the United States.
+                  </p>
+                  <p className="text-gray-700 leading-relaxed mb-4">
+                    A graduate of the University of Mississippi and Emory Law School, following a brief stint as a corporate lawyer, India found her passion at the University of the Western Cape alongside members of South Africa's Constitutional Committee, leading a campaign that freed over 3,000 children from adult prisons and helping youth write the Children's Charter. She later co-founded the Children's Rights Division at Human Rights Watch and established the Bureau of Justice Assistance (BJA), a partnership between the South African Ministry of Justice and the Vera Institute of Justice, working alongside ministers and community members to reform the criminal justice system in post-apartheid South Africa. India and her team at BJA designed South Africa's Thuthuzela Care Centres for survivors of gender-based violence that has been adopted by countries across Africa. India has consulted to numerous international organizations, including Open Society Justice Initiative, Open Society Foundation, USAID, and others.
+                  </p>
+                  <p className="text-gray-700 leading-relaxed">
+                    India has served on numerous boards, including the Children's Radio Foundation, Grassroot Soccer, Cape Leopard Trust, and the Beaverkill Mountain Club. A passionate ultra-trail runner, she co-created the Serengeti Girls Run in partnership with Singita and continues to build lasting partnerships for BRAVE with leaders in the design, art, business, conservation and tourism industries. India has been married to Peter Baird for 31 years and they raised two children, Zola and Tallulah in South Africa. India now splits her time between South Africa, the United States and Europe.
                   </p>
                 </div>
               </div>
