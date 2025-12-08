@@ -81,9 +81,21 @@ const Team = () => {
                 </div>
                 <h3 className="text-2xl font-bold mb-2 font-montserrat text-brave-gray">Lynn Davis</h3>
                 <p className="text-lg font-semibold mb-4 text-brave-teal">CA(SA) Financial Director</p>
-                <div className="bg-white p-4 rounded-lg">
-                  <p className="text-gray-600 italic">
-                    Bio information would be provided here. Please share your bio to complete this section.
+                <div className="bg-white p-4 rounded-lg text-left">
+                  <p className="text-gray-700 leading-relaxed mb-4">
+                    Lynn is a registered Chartered Accountant (CA(SA)) with the South African Institute of Chartered Accountants and completed her articles at EY. She has over three decades of extensive experience in the finance sector.
+                  </p>
+                  <p className="text-gray-700 leading-relaxed mb-4">
+                    After qualifying, Lynn joined Oceana Fishing Group's Internal Audit Division before advancing to the role of Group Accountant. She subsequently moved to Santam Limited as Head of Internal Audit, where she led the implementation of risk-based audit processes for six and a half years. During her tenure at Santam, she was also elected Trustee of the Santam Pension Fund and served as Chairman of the Transformation Committee.
+                  </p>
+                  <p className="text-gray-700 leading-relaxed mb-4">
+                    In November 2007, Lynn was recruited by Dubai World Africa (UAE) to establish their Finance Department overseeing investments across South Africa and East Africa. Her responsibilities included managing finance and internal audit for investments spanning retail, hospitality, and game reserves, as well as playing a key role during major restructurings and exits.
+                  </p>
+                  <p className="text-gray-700 leading-relaxed mb-4">
+                    <span className="font-semibold">Current governance roles include:</span> Brave Rock Girl Financial Director, Inchcape Fishing Non-Executive Director, National Sea Rescue of SA (NSRI) Board Member and Chair of Audit & Risk Committee, Mitomeni River Lodge Board Director, Paediatric-Adolescent Treatment Africa (PATA) Board Director, Bishops Diocesan College Council Member and Finance Committee Member, Western Province Athletics Board Member & Financial Officer, and Atlantic Athletics Running Club Committee Member and Treasurer.
+                  </p>
+                  <p className="text-gray-700 leading-relaxed">
+                    An accomplished runner, Lynn remains an active competitive runner, often securing podium finishes in her age category. Her achievements feature four complete Comrades Marathons, eleven Two Oceans Ultra Marathons, and numerous additional races. Lynn is married and has two children.
                   </p>
                 </div>
               </div>
