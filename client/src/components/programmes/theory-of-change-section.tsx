@@ -57,62 +57,70 @@ const TheoryOfChangeSection = () => {
             Daring Disa: Girls in Conservation
           </h3>
           
-          <div className="mb-12 text-center">
-            <div className="bg-white/90 border-2 border-brave-teal p-8 rounded-lg">
-              <h4 className="text-xl font-bold mb-4 font-montserrat text-brave-teal">Impact</h4>
-              <p className="text-lg leading-relaxed">
-                Young girls from the Cape Flats are exposed to the wonders of nature and educated around the value of conservation and Fynbos and equipped with the skills needed to advocate for climate justice.
+          <div className="grid md:grid-cols-2 gap-8 mb-8">
+            <div className="flex items-stretch">
+              <img 
+                src={tableMountainImg} 
+                alt="Hikers on Table Mountain overlooking Cape Town coastline" 
+                className="w-full h-full object-cover rounded-lg shadow-lg"
+              />
+            </div>
+
+            <div>
+              <div className="bg-white/90 border-2 border-brave-teal p-6 rounded-lg mb-6">
+                <h4 className="text-xl font-bold mb-3 font-montserrat text-brave-teal">Impact</h4>
+                <p className="text-lg leading-relaxed">
+                  Young girls from the Cape Flats are exposed to the wonders of nature and educated around the value of conservation and Fynbos and equipped with the skills needed to advocate for climate justice.
+                </p>
+              </div>
+
+              <p className="text-lg leading-relaxed mb-6">
+                BRAVE Rock Girl continues this work that started in 2021 as our Daring Disa – Girls in Conservation Programme. Three cohorts, a total of 75 girls, have participated in this programme and we have started with the 4th cohort of 20-25 girls. The work evolves to place greater emphasis on advocacy for climate justice and actions that give effect to girls' rights and conservation.
               </p>
+              
+              <h4 className="text-xl font-bold mb-4 font-montserrat text-brave-teal">Key Outcomes:</h4>
+              <div className="space-y-3 mb-6">
+                <div className="flex items-start space-x-3">
+                  <div className="w-6 h-6 rounded-full bg-brave-teal flex items-center justify-center text-white font-bold text-sm flex-shrink-0">
+                    1
+                  </div>
+                  <p>Young girls advocate for climate justice</p>
+                </div>
+                <div className="flex items-start space-x-3">
+                  <div className="w-6 h-6 rounded-full bg-brave-teal flex items-center justify-center text-white font-bold text-sm flex-shrink-0">
+                    2
+                  </div>
+                  <p>Youth and community members have an appreciation for conservation and Fynbos, and understand the link between conservation and girls' rights</p>
+                </div>
+              </div>
             </div>
           </div>
-          
-          <div className="mb-8">
-            <p className="text-lg leading-relaxed mb-6">
-              BRAVE Rock Girl continues this work that started in 2021 as our Daring Disa – Girls in Conservation Programme. Three cohorts, a total of 75 girls, have participated in this programme and we have started with the 4th cohort of 20-25 girls. The work evolves to place greater emphasis on advocacy for climate justice and actions that give effect to girls' rights and conservation.
-            </p>
             
-            <h4 className="text-xl font-bold mb-4 font-montserrat text-brave-teal">Key Outcomes:</h4>
-            <div className="grid md:grid-cols-2 gap-4 mb-8">
-              <div className="flex items-start space-x-3">
-                <div className="w-6 h-6 rounded-full bg-brave-teal flex items-center justify-center text-white font-bold text-sm flex-shrink-0">
-                  1
-                </div>
-                <p>Young girls advocate for climate justice</p>
-              </div>
-              <div className="flex items-start space-x-3">
-                <div className="w-6 h-6 rounded-full bg-brave-teal flex items-center justify-center text-white font-bold text-sm flex-shrink-0">
-                  2
-                </div>
-                <p>Youth and community members have an appreciation for conservation and Fynbos, and understand the link between conservation and girls' rights</p>
-              </div>
+          <h4 className="text-xl font-bold mb-4 font-montserrat text-brave-teal">Programme Activities:</h4>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div className="bg-brave-light-gray/90 p-4 rounded-lg">
+              <h5 className="font-semibold mb-2">Environmental Education</h5>
+              <p className="text-sm">Workshops at Edith Stephens Nature Reserve and Princess Vlei Provincial Heritage Site</p>
             </div>
-            
-            <h4 className="text-xl font-bold mb-4 font-montserrat text-brave-teal">Programme Activities:</h4>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-              <div className="bg-brave-light-gray/90 p-4 rounded-lg">
-                <h5 className="font-semibold mb-2">Environmental Education</h5>
-                <p className="text-sm">Workshops at Edith Stephens Nature Reserve and Princess Vlei Provincial Heritage Site</p>
-              </div>
-              <div className="bg-brave-light-gray/90 p-4 rounded-lg">
-                <h5 className="font-semibold mb-2">Conservation Camps</h5>
-                <p className="text-sm">3-day environmental education camp in the Cederberg with Cape Leopard Trust</p>
-              </div>
-              <div className="bg-brave-light-gray/90 p-4 rounded-lg">
-                <h5 className="font-semibold mb-2">Career Exposure</h5>
-                <p className="text-sm">Exposure to women in conservation-based careers</p>
-              </div>
-              <div className="bg-brave-light-gray/90 p-4 rounded-lg">
-                <h5 className="font-semibold mb-2">Filmmaking Training</h5>
-                <p className="text-sm">Production of short films on girls and conservation</p>
-              </div>
-              <div className="bg-brave-light-gray/90 p-4 rounded-lg">
-                <h5 className="font-semibold mb-2">Advocacy & Research</h5>
-                <p className="text-sm">Research to guide climate justice advocacy work</p>
-              </div>
-              <div className="bg-brave-light-gray/90 p-4 rounded-lg">
-                <h5 className="font-semibold mb-2">Fynbos Gardens</h5>
-                <p className="text-sm">Creation of Fynbos gardens and recycled Safe Space Benches</p>
-              </div>
+            <div className="bg-brave-light-gray/90 p-4 rounded-lg">
+              <h5 className="font-semibold mb-2">Conservation Camps</h5>
+              <p className="text-sm">3-day environmental education camp in the Cederberg with Cape Leopard Trust</p>
+            </div>
+            <div className="bg-brave-light-gray/90 p-4 rounded-lg">
+              <h5 className="font-semibold mb-2">Career Exposure</h5>
+              <p className="text-sm">Exposure to women in conservation-based careers</p>
+            </div>
+            <div className="bg-brave-light-gray/90 p-4 rounded-lg">
+              <h5 className="font-semibold mb-2">Filmmaking Training</h5>
+              <p className="text-sm">Production of short films on girls and conservation</p>
+            </div>
+            <div className="bg-brave-light-gray/90 p-4 rounded-lg">
+              <h5 className="font-semibold mb-2">Advocacy & Research</h5>
+              <p className="text-sm">Research to guide climate justice advocacy work</p>
+            </div>
+            <div className="bg-brave-light-gray/90 p-4 rounded-lg">
+              <h5 className="font-semibold mb-2">Fynbos Gardens</h5>
+              <p className="text-sm">Creation of Fynbos gardens and recycled Safe Space Benches</p>
             </div>
           </div>
           </div>
