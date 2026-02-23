@@ -1,3 +1,5 @@
+import tableMountainImg from "@assets/table-mountain-hikers-786x516_1771856454718.jpg";
+
 const TheoryOfChangeSection = () => {
   const outcomes = [
     "Girls have increased emotional intelligence (resilience, self-awareness, confidence, self-esteem)",
@@ -44,13 +46,19 @@ const TheoryOfChangeSection = () => {
         </div>
         
         {/* Daring Disa Section */}
-        <div className="mt-16 pt-16 border-t border-gray-200">
+        <div className="mt-16 pt-16 border-t border-gray-200 relative rounded-xl overflow-hidden">
+          <div 
+            className="absolute inset-0 bg-cover bg-center"
+            style={{ backgroundImage: `url('${tableMountainImg}')` }}
+          />
+          <div className="absolute inset-0 bg-white/85" />
+          <div className="relative z-10 p-8">
           <h3 className="text-2xl md:text-3xl font-bold mb-8 text-center font-montserrat text-brave-gray">
             Daring Disa: Girls in Conservation
           </h3>
           
           <div className="mb-12 text-center">
-            <div className="bg-white border-2 border-brave-teal p-8 rounded-lg">
+            <div className="bg-white/90 border-2 border-brave-teal p-8 rounded-lg">
               <h4 className="text-xl font-bold mb-4 font-montserrat text-brave-teal">Impact</h4>
               <p className="text-lg leading-relaxed">
                 Young girls from the Cape Flats are exposed to the wonders of nature and educated around the value of conservation and Fynbos and equipped with the skills needed to advocate for climate justice.
@@ -81,31 +89,32 @@ const TheoryOfChangeSection = () => {
             
             <h4 className="text-xl font-bold mb-4 font-montserrat text-brave-teal">Programme Activities:</h4>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-              <div className="bg-brave-light-gray p-4 rounded-lg">
+              <div className="bg-brave-light-gray/90 p-4 rounded-lg">
                 <h5 className="font-semibold mb-2">Environmental Education</h5>
                 <p className="text-sm">Workshops at Edith Stephens Nature Reserve and Princess Vlei Provincial Heritage Site</p>
               </div>
-              <div className="bg-brave-light-gray p-4 rounded-lg">
+              <div className="bg-brave-light-gray/90 p-4 rounded-lg">
                 <h5 className="font-semibold mb-2">Conservation Camps</h5>
                 <p className="text-sm">3-day environmental education camp in the Cederberg with Cape Leopard Trust</p>
               </div>
-              <div className="bg-brave-light-gray p-4 rounded-lg">
+              <div className="bg-brave-light-gray/90 p-4 rounded-lg">
                 <h5 className="font-semibold mb-2">Career Exposure</h5>
                 <p className="text-sm">Exposure to women in conservation-based careers</p>
               </div>
-              <div className="bg-brave-light-gray p-4 rounded-lg">
+              <div className="bg-brave-light-gray/90 p-4 rounded-lg">
                 <h5 className="font-semibold mb-2">Filmmaking Training</h5>
                 <p className="text-sm">Production of short films on girls and conservation</p>
               </div>
-              <div className="bg-brave-light-gray p-4 rounded-lg">
+              <div className="bg-brave-light-gray/90 p-4 rounded-lg">
                 <h5 className="font-semibold mb-2">Advocacy & Research</h5>
                 <p className="text-sm">Research to guide climate justice advocacy work</p>
               </div>
-              <div className="bg-brave-light-gray p-4 rounded-lg">
+              <div className="bg-brave-light-gray/90 p-4 rounded-lg">
                 <h5 className="font-semibold mb-2">Fynbos Gardens</h5>
                 <p className="text-sm">Creation of Fynbos gardens and recycled Safe Space Benches</p>
               </div>
             </div>
+          </div>
           </div>
         </div>
       </div>
