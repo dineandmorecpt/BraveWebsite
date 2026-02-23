@@ -75,7 +75,7 @@ const HeroSection = () => {
         }`}
         style={{ 
           backgroundImage: imageLoaded ? `url('${homeBgImage}')` : 'none', 
-          backgroundPosition: "center"
+          backgroundPosition: "center top"
         }}
       >
         <div className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
