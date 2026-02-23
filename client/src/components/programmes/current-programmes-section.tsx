@@ -117,7 +117,7 @@ const CurrentProgrammesSection = () => {
               <img 
                 src={programme.image}
                 alt={programme.altText}
-                className="w-full h-60 object-cover"
+                className="w-full h-60 object-cover object-top"
               />
               <div className="p-6">
                 <h3 className="text-2xl font-bold mb-4 font-montserrat text-brave-gray">{programme.title}</h3>
@@ -178,7 +178,7 @@ const CurrentProgrammesSection = () => {
               <img 
                 src={radicalMeetup1} 
                 alt="BRAVE girls producing social media content" 
-                className="w-full h-48 object-cover"
+                className="w-full h-48 object-cover object-top"
               />
               <div className="p-4 bg-brave-light-gray">
                 <h4 className="font-semibold mb-2">Voice & Expression</h4>
@@ -192,7 +192,7 @@ const CurrentProgrammesSection = () => {
               <img 
                 src={radicalMeetup2} 
                 alt="BRAVE girls developing knowledge and skills" 
-                className="w-full h-48 object-cover"
+                className="w-full h-48 object-cover object-top"
               />
               <div className="p-4 bg-brave-light-gray">
                 <h4 className="font-semibold mb-2">Knowledge & Skills</h4>
@@ -206,7 +206,7 @@ const CurrentProgrammesSection = () => {
               <img 
                 src={radicalMeetup3} 
                 alt="BRAVE girls accessing new opportunities" 
-                className="w-full h-48 object-cover"
+                className="w-full h-48 object-cover object-top"
               />
               <div className="p-4 bg-brave-light-gray">
                 <h4 className="font-semibold mb-2">New Opportunities</h4>
@@ -220,7 +220,7 @@ const CurrentProgrammesSection = () => {
               <img 
                 src={radicalMeetup4} 
                 alt="BRAVE girls in supportive sisterhood" 
-                className="w-full h-48 object-cover"
+                className="w-full h-48 object-cover object-top"
               />
               <div className="p-4 bg-brave-light-gray">
                 <h4 className="font-semibold mb-2">Sisterhood & Support</h4>
