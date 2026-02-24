@@ -241,6 +241,42 @@ const PolaroidTimeline = () => {
             ))}
           </div>
         </div>
+
+        {/* Vertical Timeline Below */}
+        <div className="mt-20 max-w-4xl mx-auto">
+          <div className="relative">
+            <div className="absolute left-1/2 top-0 bottom-0 w-0.5 bg-brave-teal/30 -translate-x-1/2" />
+
+            {timelineEntries.map((entry, index) => {
+              const isLeft = index % 2 === 0;
+              return (
+                <div key={`timeline-${entry.year}`} className="relative mb-16 last:mb-0">
+                  <div className="absolute left-1/2 -translate-x-1/2 w-5 h-5 rounded-full bg-brave-teal border-4 border-white shadow-md z-10" />
+
+                  <div className={`flex items-start ${isLeft ? 'flex-row-reverse' : ''}`}>
+                    <div className="w-1/2" />
+                    <div className={`w-1/2 ${isLeft ? 'pr-12 text-right' : 'pl-12'}`}>
+                      <div className="bg-white rounded-lg shadow-lg overflow-hidden border border-gray-200 inline-block w-full max-w-sm">
+                        <img
+                          src={entry.image}
+                          alt={entry.alt}
+                          className="w-full h-48 object-cover"
+                        />
+                        <div className="p-4">
+                          <span className="inline-block text-sm font-bold text-white bg-brave-teal px-3 py-1 rounded-full mb-2">
+                            {entry.year}
+                          </span>
+                          <h3 className="font-bold text-lg text-brave-gray mb-1">{entry.title}</h3>
+                          <p className="text-xs font-semibold text-gray-400 uppercase tracking-wider">{entry.caption}</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
       </div>
     </div>
   );
