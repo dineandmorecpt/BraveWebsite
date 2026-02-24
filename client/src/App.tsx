@@ -17,6 +17,22 @@ import Blog from "@/pages/blog";
 import Team from "@/pages/team";
 import NotFound from "@/pages/not-found";
 
+import homeBgImage from "@assets/about-hero-bg.jpg";
+import aboutBgImage from "@assets/home-hero-bg.jpg";
+import programmesBgImage from "@assets/programmes-hero-bg.jpg";
+import donateBgImage from "@assets/donate-hero-bg.jpg";
+import eventsBgImage from "@assets/events-hero-bg-new.jpg";
+import impactBgImage from "@assets/impact-hero-bg.jpg";
+
+const preloadImages = [
+  homeBgImage,
+  aboutBgImage,
+  programmesBgImage,
+  donateBgImage,
+  eventsBgImage,
+  impactBgImage,
+  "/attached_assets/IMG_1476_1754904869466.JPG",
+];
 
 function App() {
   const [location] = useLocation();
@@ -24,12 +40,19 @@ function App() {
   const [displayLocation, setDisplayLocation] = useState(location);
 
   useEffect(() => {
+    preloadImages.forEach((src) => {
+      const img = new Image();
+      img.src = src;
+    });
+  }, []);
+
+  useEffect(() => {
     if (location !== displayLocation) {
       setIsTransitioning(true);
       const timer = setTimeout(() => {
         setDisplayLocation(location);
         setIsTransitioning(false);
-      }, 200); // Half of transition duration
+      }, 200);
       return () => clearTimeout(timer);
     }
   }, [location, displayLocation]);
