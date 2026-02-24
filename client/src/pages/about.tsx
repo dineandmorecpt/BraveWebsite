@@ -115,8 +115,8 @@ const About = () => {
               </div>
             </div>
             
-            {/* Video Button */}
-            <div className="mt-12 text-center">
+            {/* Video Buttons */}
+            <div className="mt-12 flex flex-wrap justify-center gap-4">
               <Dialog>
                 <DialogTrigger asChild>
                   <button className="inline-flex items-center gap-2 px-8 py-4 bg-brave-teal hover:bg-brave-teal/90 text-white font-semibold rounded-lg transition-colors shadow-lg">
@@ -136,6 +136,32 @@ const About = () => {
                       className="absolute top-0 left-0 w-full h-full rounded-lg"
                       frameBorder="0" 
                       title="BRAVE Road Trips Montage 2017" 
+                      allow="autoplay; fullscreen; picture-in-picture"
+                      allowFullScreen
+                    />
+                  </div>
+                </DialogContent>
+              </Dialog>
+
+              <Dialog>
+                <DialogTrigger asChild>
+                  <button className="inline-flex items-center gap-2 px-8 py-4 bg-brave-teal hover:bg-brave-teal/90 text-white font-semibold rounded-lg transition-colors shadow-lg">
+                    <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M8 5v14l11-7z"/>
+                    </svg>
+                    Watch 2018 Road Trip Video
+                  </button>
+                </DialogTrigger>
+                <DialogContent className="max-w-5xl w-full">
+                  <DialogHeader>
+                    <DialogTitle>BRAVE Road Trip 2018</DialogTitle>
+                  </DialogHeader>
+                  <div className="relative w-full" style={{ paddingBottom: '56.25%' }}>
+                    <iframe 
+                      src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fweb.facebook.com%2Fwatch%2F%3Fv%3D2451719784900900&show_text=0" 
+                      className="absolute top-0 left-0 w-full h-full rounded-lg"
+                      frameBorder="0" 
+                      title="BRAVE Road Trip 2018" 
                       allow="autoplay; fullscreen; picture-in-picture"
                       allowFullScreen
                     />
