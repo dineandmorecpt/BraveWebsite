@@ -143,31 +143,17 @@ const About = () => {
                 </DialogContent>
               </Dialog>
 
-              <Dialog>
-                <DialogTrigger asChild>
-                  <button className="inline-flex items-center gap-2 px-8 py-4 bg-brave-teal hover:bg-brave-teal/90 text-white font-semibold rounded-lg transition-colors shadow-lg">
-                    <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                      <path d="M8 5v14l11-7z"/>
-                    </svg>
-                    Watch 2018 Road Trip Video
-                  </button>
-                </DialogTrigger>
-                <DialogContent className="max-w-5xl w-full">
-                  <DialogHeader>
-                    <DialogTitle>BRAVE Road Trip 2018</DialogTitle>
-                  </DialogHeader>
-                  <div className="relative w-full" style={{ paddingBottom: '56.25%' }}>
-                    <iframe 
-                      src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Ffacebook%2Fvideos%2F2451719784900900%2F&show_text=false&width=734" 
-                      className="absolute top-0 left-0 w-full h-full rounded-lg"
-                      frameBorder="0" 
-                      title="BRAVE Road Trip 2018" 
-                      allow="autoplay; fullscreen; picture-in-picture"
-                      allowFullScreen
-                    />
-                  </div>
-                </DialogContent>
-              </Dialog>
+              <a 
+                href="https://www.facebook.com/watch/?v=2451719784900900" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-8 py-4 bg-brave-teal hover:bg-brave-teal/90 text-white font-semibold rounded-lg transition-colors shadow-lg"
+              >
+                <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M8 5v14l11-7z"/>
+                </svg>
+                Watch 2018 Road Trip Video
+              </a>
             </div>
           </div>
         </div>
