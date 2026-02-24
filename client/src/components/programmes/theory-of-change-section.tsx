@@ -5,6 +5,7 @@ import earthDayFlowerImg from "@assets/Earth_Day__1771943515273.jpeg";
 import earthDayCaterpillarImg from "@assets/Earth_Day_7_1771943522759.jpeg";
 import earthDayFynbosImg from "@assets/Earth_Day_1771943532925.jpeg";
 import tableMountainHikersImg from "@assets/table-mountain-hikers-786x516_1771943550495.jpg";
+import fynbosGardensImg from "@assets/table-mountain-hikers-786x516_1771943955970.jpg";
 
 const TheoryOfChangeSection = () => {
   const outcomes = [
@@ -137,6 +138,13 @@ const TheoryOfChangeSection = () => {
               <div className="p-4">
                 <h5 className="font-semibold mb-2">Advocacy & Research</h5>
                 <p className="text-sm">Research to guide climate justice advocacy work</p>
+              </div>
+            </div>
+            <div className="bg-white/90 rounded-lg overflow-hidden shadow-md">
+              <img src={fynbosGardensImg} alt="Fynbos vegetation on Table Mountain with coastal views" className="w-full h-48 object-cover" />
+              <div className="p-4">
+                <h5 className="font-semibold mb-2">Fynbos Gardens</h5>
+                <p className="text-sm">Creation of Fynbos gardens and recycled Safe Space Benches</p>
               </div>
             </div>
           </div>
