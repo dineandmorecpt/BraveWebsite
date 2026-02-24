@@ -1,4 +1,5 @@
 import tableMountainImg from "@assets/table-mountain-hikers-786x516_1771856454718.jpg";
+import earthDayImg from "@assets/Earth_Day__1771943333551.jpeg";
 
 const TheoryOfChangeSection = () => {
   const outcomes = [
@@ -60,8 +61,8 @@ const TheoryOfChangeSection = () => {
           <div className="grid md:grid-cols-2 gap-8 mb-8">
             <div className="flex items-stretch">
               <img 
-                src={tableMountainImg} 
-                alt="Hikers on Table Mountain overlooking Cape Town coastline" 
+                src={earthDayImg} 
+                alt="BRAVE girl smelling a Fynbos flower on Earth Day" 
                 className="w-full h-full object-cover rounded-lg shadow-lg"
               />
             </div>
