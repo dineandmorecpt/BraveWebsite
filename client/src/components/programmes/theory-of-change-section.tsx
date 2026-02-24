@@ -1,5 +1,10 @@
 import tableMountainImg from "@assets/table-mountain-hikers-786x516_1771856454718.jpg";
 import earthDayImg from "@assets/Earth_Day__1771943333551.jpeg";
+import microscopeImg from "@assets/_20220627_121130_1771943503010.jpeg";
+import earthDayFlowerImg from "@assets/Earth_Day__1771943515273.jpeg";
+import earthDayCaterpillarImg from "@assets/Earth_Day_7_1771943522759.jpeg";
+import earthDayFynbosImg from "@assets/Earth_Day_1771943532925.jpeg";
+import tableMountainHikersImg from "@assets/table-mountain-hikers-786x516_1771943550495.jpg";
 
 const TheoryOfChangeSection = () => {
   const outcomes = [
@@ -98,30 +103,41 @@ const TheoryOfChangeSection = () => {
           </div>
             
           <h4 className="text-xl font-bold mb-4 font-montserrat text-brave-teal">Programme Activities:</h4>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-            <div className="bg-brave-light-gray/90 p-4 rounded-lg">
-              <h5 className="font-semibold mb-2">Environmental Education</h5>
-              <p className="text-sm">Workshops at Edith Stephens Nature Reserve and Princess Vlei Provincial Heritage Site</p>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="bg-white/90 rounded-lg overflow-hidden shadow-md">
+              <img src={microscopeImg} alt="BRAVE girl using a microscope during environmental education workshop" className="w-full h-48 object-cover object-top" />
+              <div className="p-4">
+                <h5 className="font-semibold mb-2">Environmental Education</h5>
+                <p className="text-sm">Workshops at Edith Stephens Nature Reserve and Princess Vlei Provincial Heritage Site</p>
+              </div>
             </div>
-            <div className="bg-brave-light-gray/90 p-4 rounded-lg">
-              <h5 className="font-semibold mb-2">Conservation Camps</h5>
-              <p className="text-sm">3-day environmental education camp in the Cederberg with Cape Leopard Trust</p>
+            <div className="bg-white/90 rounded-lg overflow-hidden shadow-md">
+              <img src={tableMountainHikersImg} alt="Hikers on Table Mountain overlooking Cape Town" className="w-full h-48 object-cover" />
+              <div className="p-4">
+                <h5 className="font-semibold mb-2">Conservation Camps</h5>
+                <p className="text-sm">3-day environmental education camp in the Cederberg with Cape Leopard Trust</p>
+              </div>
             </div>
-            <div className="bg-brave-light-gray/90 p-4 rounded-lg">
-              <h5 className="font-semibold mb-2">Career Exposure</h5>
-              <p className="text-sm">Exposure to women in conservation-based careers</p>
+            <div className="bg-white/90 rounded-lg overflow-hidden shadow-md">
+              <img src={earthDayCaterpillarImg} alt="BRAVE girls exploring nature and observing a caterpillar" className="w-full h-48 object-cover" />
+              <div className="p-4">
+                <h5 className="font-semibold mb-2">Career Exposure</h5>
+                <p className="text-sm">Exposure to women in conservation-based careers</p>
+              </div>
             </div>
-            <div className="bg-brave-light-gray/90 p-4 rounded-lg">
-              <h5 className="font-semibold mb-2">Filmmaking Training</h5>
-              <p className="text-sm">Production of short films on girls and conservation</p>
+            <div className="bg-white/90 rounded-lg overflow-hidden shadow-md">
+              <img src={earthDayFlowerImg} alt="BRAVE girl smelling a Fynbos flower" className="w-full h-48 object-cover" />
+              <div className="p-4">
+                <h5 className="font-semibold mb-2">Filmmaking Training</h5>
+                <p className="text-sm">Production of short films on girls and conservation</p>
+              </div>
             </div>
-            <div className="bg-brave-light-gray/90 p-4 rounded-lg">
-              <h5 className="font-semibold mb-2">Advocacy & Research</h5>
-              <p className="text-sm">Research to guide climate justice advocacy work</p>
-            </div>
-            <div className="bg-brave-light-gray/90 p-4 rounded-lg">
-              <h5 className="font-semibold mb-2">Fynbos Gardens</h5>
-              <p className="text-sm">Creation of Fynbos gardens and recycled Safe Space Benches</p>
+            <div className="bg-white/90 rounded-lg overflow-hidden shadow-md">
+              <img src={earthDayFynbosImg} alt="BRAVE girl studying Fynbos plants up close" className="w-full h-48 object-cover" />
+              <div className="p-4">
+                <h5 className="font-semibold mb-2">Advocacy & Research</h5>
+                <p className="text-sm">Research to guide climate justice advocacy work</p>
+              </div>
             </div>
           </div>
           </div>
