@@ -216,9 +216,10 @@ export default function Blog() {
 
         {/* Hero Section */}
         <section 
-          className="relative text-white py-20 bg-cover bg-center bg-no-repeat"
+          className="relative text-white py-20 bg-cover bg-no-repeat"
           style={{
-            backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('/attached_assets/IMG_1476_1754904869466.JPG')`
+            backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('/attached_assets/IMG_1476_1754904869466.JPG')`,
+            backgroundPosition: "center top"
           }}
         >
           <div className="container mx-auto px-4">

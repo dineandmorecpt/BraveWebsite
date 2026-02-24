@@ -32,9 +32,10 @@ const Donate = () => {
       {/* Hero Section */}
       <div className="relative bg-brave-light-gray">
         <div 
-          className="h-[40vh] bg-cover bg-center" 
+          className="h-[40vh] bg-cover" 
           style={{ 
-            backgroundImage: `url('${donateBgImage}')` 
+            backgroundImage: `url('${donateBgImage}')`,
+            backgroundPosition: "center top"
           }}
         >
           <div className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
