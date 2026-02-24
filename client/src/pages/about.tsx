@@ -60,7 +60,7 @@ const About = () => {
                   <img 
                     src={portrait1} 
                     alt="BRAVE girl showing strength and determination" 
-                    className="w-full h-[28rem] object-cover object-top rounded-lg shadow-lg mb-4"
+                    className="w-full h-80 object-cover object-top rounded-lg shadow-lg mb-4"
                   />
                   <h3 className="font-semibold text-lg">Empowerment</h3>
                   <p className="text-gray-600">Building confidence and leadership skills in every young woman we serve.</p>
@@ -70,7 +70,7 @@ const About = () => {
                   <img 
                     src={portrait2} 
                     alt="BRAVE participant demonstrating leadership and growth" 
-                    className="w-full h-[28rem] object-cover object-top rounded-lg shadow-lg mb-4"
+                    className="w-full h-80 object-cover object-top rounded-lg shadow-lg mb-4"
                   />
                   <h3 className="font-semibold text-lg">Positive Mindset</h3>
                   <p className="text-gray-600">Focus on the good - a motto that guides our community.</p>
@@ -80,7 +80,7 @@ const About = () => {
                   <img 
                     src={wellnessPopupImg} 
                     alt="BRAVE community group showing unity and joy" 
-                    className="w-full h-[28rem] object-cover rounded-lg shadow-lg mb-4"
+                    className="w-full h-80 object-cover object-top rounded-lg shadow-lg mb-4"
                   />
                   <h3 className="font-semibold text-lg">Sisterhood</h3>
                   <p className="text-gray-600">Together we are stronger - building lasting friendships and support.</p>
