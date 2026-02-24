@@ -335,7 +335,7 @@ const Donate = () => {
                   <img 
                     src={portrait5} 
                     alt="BRAVE participant showing confident leadership" 
-                    className="w-full h-80 object-cover rounded-lg shadow-lg mb-4"
+                    className="w-full h-80 object-cover object-top rounded-lg shadow-lg mb-4"
                   />
                   <h3 className="font-semibold text-lg mb-2">Confident Leaders</h3>
                   <p className="text-gray-600">
