@@ -158,7 +158,7 @@ const About = () => {
                   </DialogHeader>
                   <div className="relative w-full" style={{ paddingBottom: '56.25%' }}>
                     <iframe 
-                      src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fweb.facebook.com%2Fwatch%2F%3Fv%3D2451719784900900&show_text=0" 
+                      src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Ffacebook%2Fvideos%2F2451719784900900%2F&show_text=false&width=734" 
                       className="absolute top-0 left-0 w-full h-full rounded-lg"
                       frameBorder="0" 
                       title="BRAVE Road Trip 2018" 
