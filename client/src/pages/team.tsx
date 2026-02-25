@@ -8,6 +8,7 @@ import tiffanyPhoto from "@assets/Tiffany _1757061184456.jpg";
 // import nadiaPhoto from "@assets/Nadia-1_1757061322276.JPG"; // Using public path due to uppercase JPG extension
 const nadiaPhoto = "/attached_assets/Nadia-1_1757061322276.JPG";
 import sunePhoto from "@assets/sune-gordon.jpg";
+import teamBgImg from "@assets/table-mountain-hikers-786x516_1772005306452.jpg";
 
 const Team = () => {
   return (
@@ -25,10 +26,11 @@ const Team = () => {
       </Helmet>
       <div className="relative">
       {/* Hero Section */}
-      <div className="bg-brave-light-gray py-16">
-        <div className="container mx-auto px-4 text-center">
-          <h1 className="text-4xl md:text-6xl font-bold text-brave-gray mb-6 font-montserrat">Our Team</h1>
-          <p className="text-xl max-w-3xl mx-auto">
+      <div className="relative py-24" style={{ backgroundImage: `url(${teamBgImg})`, backgroundSize: 'cover', backgroundPosition: 'center top' }}>
+        <div className="absolute inset-0 bg-black/50"></div>
+        <div className="container mx-auto px-4 text-center relative z-10">
+          <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 font-montserrat">Our Team</h1>
+          <p className="text-xl text-white/90 max-w-3xl mx-auto">
             Meet the dedicated individuals who make BRAVE's mission possible through leadership, 
             expertise, and unwavering commitment to empowering girls.
           </p>
