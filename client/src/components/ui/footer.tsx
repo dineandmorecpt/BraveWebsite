@@ -28,7 +28,7 @@ const Footer = () => {
           {/* Logo and description */}
           <div>
             <Link href="/">
-              <img src={braveLogo} alt="BRAVE Foundation Logo" className="h-16 w-auto mb-4 cursor-pointer" />
+              <img src={braveLogo} alt="BRAVE Foundation Logo" className="h-16 w-auto mb-4 cursor-pointer" style={{ filter: 'brightness(0) invert(1)' }} />
             </Link>
             <p className="text-sm">
               BRAVE Foundation is committed to empowering girls through education, mentorship, and community engagement.

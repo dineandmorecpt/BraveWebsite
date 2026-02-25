@@ -93,6 +93,7 @@ const Navbar = () => {
               src={braveLogo} 
               alt="BRAVE Foundation Logo" 
               className="h-16 md:h-20 w-auto cursor-pointer"
+              style={{ filter: 'brightness(0) invert(1)' }}
             />
           </Link>
         </div>
