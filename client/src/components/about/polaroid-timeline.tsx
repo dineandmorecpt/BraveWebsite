@@ -242,39 +242,42 @@ const PolaroidTimeline = () => {
           </div>
         </div>
 
-        {/* Vertical Timeline Below */}
-        <div className="mt-20 max-w-4xl mx-auto">
+        {/* Horizontal Timeline Below */}
+        <div className="mt-20">
           <div className="relative">
-            <div className="absolute left-1/2 top-0 bottom-0 w-0.5 bg-brave-teal/30 -translate-x-1/2" />
+            <div className="overflow-x-auto pb-8 scrollbar-thin">
+              <div className="inline-flex items-start min-w-max px-8 relative">
+                <div className="absolute left-0 right-0 top-[90px] h-0.5 bg-brave-teal/30" />
 
-            {timelineEntries.map((entry, index) => {
-              const isLeft = index % 2 === 0;
-              return (
-                <div key={`timeline-${entry.year}`} className="relative mb-16 last:mb-0">
-                  <div className="absolute left-1/2 -translate-x-1/2 w-5 h-5 rounded-full bg-brave-teal border-4 border-white shadow-md z-10" />
+                {timelineEntries.map((entry, index) => (
+                  <div key={`htimeline-${entry.year}`} className="flex flex-col items-center mx-4" style={{ width: '180px' }}>
+                    <div className="rounded-lg overflow-hidden shadow-lg border border-gray-200 w-full bg-white">
+                      <img
+                        src={entry.image}
+                        alt={entry.alt}
+                        className="w-full h-28 object-cover"
+                      />
+                    </div>
 
-                  <div className={`flex items-start ${isLeft ? 'flex-row-reverse' : ''}`}>
-                    <div className="w-1/2" />
-                    <div className={`w-1/2 ${isLeft ? 'pr-12 text-right' : 'pl-12'}`}>
-                      <div className="bg-white rounded-lg shadow-lg overflow-hidden border border-gray-200 inline-block w-full max-w-sm">
-                        <img
-                          src={entry.image}
-                          alt={entry.alt}
-                          className="w-full h-48 object-cover"
-                        />
-                        <div className="p-4">
-                          <span className="inline-block text-sm font-bold text-white bg-brave-teal px-3 py-1 rounded-full mb-2">
-                            {entry.year}
-                          </span>
-                          <h3 className="font-bold text-lg text-brave-gray mb-1">{entry.title}</h3>
-                          <p className="text-xs font-semibold text-gray-400 uppercase tracking-wider">{entry.caption}</p>
-                        </div>
+                    <div className="flex flex-col items-center mt-2">
+                      <div className="w-0.5 h-6 bg-brave-teal/40" />
+                      <div className="w-4 h-4 rounded-full bg-brave-teal border-3 border-white shadow-md z-10 flex items-center justify-center">
+                        <div className="w-2 h-2 rounded-full bg-white" />
                       </div>
+                      <div className="w-0.5 h-6 bg-brave-teal/40" />
+                    </div>
+
+                    <div className="text-center mt-1">
+                      <span className="inline-block text-xs font-bold text-white bg-brave-teal px-3 py-1 rounded-full">
+                        {entry.year}
+                      </span>
+                      <h3 className="font-bold text-sm text-brave-gray mt-2 leading-tight">{entry.title}</h3>
+                      <p className="text-[10px] font-semibold text-gray-400 uppercase tracking-wider mt-1">{entry.caption}</p>
                     </div>
                   </div>
-                </div>
-              );
-            })}
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </div>
