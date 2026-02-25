@@ -172,7 +172,7 @@ const PolaroidTimeline = () => {
 
         {/* Desktop: Horizontal Interactive Timeline */}
         <div className="hidden lg:block">
-          {/* Timeline Navigation */}
+          {/* Timeline Navigation Dots */}
           <div className="flex justify-center items-center mb-8">
             <div className="flex items-center space-x-2 bg-white rounded-full shadow-lg p-2 border border-gray-200">
               {timelineEntries.map((_, index) => (
@@ -194,20 +194,18 @@ const PolaroidTimeline = () => {
             </div>
           </div>
 
-          {/* Main Content Display */}
+          {/* Main Content Display - Current Entry */}
           <div className="max-w-4xl mx-auto">
             <div className="bg-white rounded-xl shadow-xl overflow-hidden border border-gray-200">
               <div className="md:flex">
-                {/* Image */}
                 <div className="md:w-1/2">
                   <img 
                     src={timelineEntries[currentStep].image}
                     alt={timelineEntries[currentStep].alt}
-                    className="w-full h-64 md:h-full object-cover"
+                    className="w-full h-64 md:h-full object-cover object-top"
                   />
                 </div>
                 
-                {/* Content */}
                 <div className="md:w-1/2 p-8">
                   <div className="flex items-center justify-between mb-4">
                     <span className="text-2xl font-bold text-brave-teal">
@@ -226,7 +224,6 @@ const PolaroidTimeline = () => {
                     {timelineEntries[currentStep].description}
                   </p>
 
-                  {/* Navigation Controls */}
                   <div className="flex items-center justify-between">
                     <button
                       onClick={prevStep}
@@ -254,6 +251,34 @@ const PolaroidTimeline = () => {
               </div>
             </div>
           </div>
+
+          {/* Horizontal Timeline of Previously Viewed Entries */}
+          {currentStep > 0 && (
+            <div className="max-w-6xl mx-auto mt-8">
+              <div className="relative">
+                <div className="absolute top-1/2 left-0 right-0 h-0.5 bg-brave-teal opacity-20 -translate-y-1/2"></div>
+                <div className="flex gap-4 overflow-x-auto pb-4 px-2" style={{ scrollbarWidth: 'thin' }}>
+                  {timelineEntries.slice(0, currentStep).map((entry, index) => (
+                    <button
+                      key={entry.year}
+                      onClick={() => navigateToStep(index)}
+                      className="flex-shrink-0 bg-white rounded-lg shadow-md overflow-hidden border border-gray-200 hover:shadow-lg hover:border-brave-teal transition-all duration-200 w-44 text-left"
+                    >
+                      <img 
+                        src={entry.image}
+                        alt={entry.alt}
+                        className="w-full h-28 object-cover object-top"
+                      />
+                      <div className="p-2">
+                        <span className="text-xs font-bold text-brave-teal">{entry.year}</span>
+                        <h4 className="text-xs font-semibold text-gray-800 leading-tight mt-1">{entry.title}</h4>
+                      </div>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            </div>
+          )}
         </div>
       </div>
     </div>
