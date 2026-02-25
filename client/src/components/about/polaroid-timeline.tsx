@@ -252,30 +252,43 @@ const PolaroidTimeline = () => {
             </div>
           </div>
 
-          {/* Horizontal Timeline of Previously Viewed Entries */}
+          {/* Horizontal Timeline of Previously Viewed Entries - Two Rows */}
           {currentStep > 0 && (
             <div className="max-w-6xl mx-auto mt-8">
-              <div className="relative">
-                <div className="absolute top-1/2 left-0 right-0 h-0.5 bg-brave-teal opacity-20 -translate-y-1/2"></div>
-                <div className="flex gap-4 overflow-x-auto pb-4 px-2" style={{ scrollbarWidth: 'thin' }}>
-                  {timelineEntries.slice(0, currentStep).map((entry, index) => (
-                    <button
-                      key={entry.year}
-                      onClick={() => navigateToStep(index)}
-                      className="flex-shrink-0 bg-white rounded-lg shadow-md overflow-hidden border border-gray-200 hover:shadow-lg hover:border-brave-teal transition-all duration-200 w-44 text-left"
-                    >
-                      <img 
-                        src={entry.image}
-                        alt={entry.alt}
-                        className="w-full h-28 object-cover object-top"
-                      />
-                      <div className="p-2">
-                        <span className="text-xs font-bold text-brave-teal">{entry.year}</span>
-                        <h4 className="text-xs font-semibold text-gray-800 leading-tight mt-1">{entry.title}</h4>
+              <div className="grid grid-rows-2 gap-4">
+                {[0, 1].map((row) => {
+                  const previousEntries = timelineEntries.slice(0, currentStep);
+                  const half = Math.ceil(previousEntries.length / 2);
+                  const rowEntries = row === 0 
+                    ? previousEntries.slice(0, half) 
+                    : previousEntries.slice(half);
+                  const indexOffset = row === 0 ? 0 : half;
+                  if (rowEntries.length === 0) return null;
+                  return (
+                    <div key={row} className="relative">
+                      <div className="absolute top-1/2 left-0 right-0 h-0.5 bg-brave-teal opacity-20 -translate-y-1/2"></div>
+                      <div className="flex gap-4 justify-center px-2">
+                        {rowEntries.map((entry, i) => (
+                          <button
+                            key={entry.year}
+                            onClick={() => navigateToStep(indexOffset + i)}
+                            className="flex-shrink-0 bg-white rounded-lg shadow-md overflow-hidden border border-gray-200 hover:shadow-lg hover:border-brave-teal transition-all duration-200 w-44 text-left"
+                          >
+                            <img 
+                              src={entry.image}
+                              alt={entry.alt}
+                              className="w-full h-28 object-cover object-top"
+                            />
+                            <div className="p-2">
+                              <span className="text-xs font-bold text-brave-teal">{entry.year}</span>
+                              <h4 className="text-xs font-semibold text-gray-800 leading-tight mt-1">{entry.title}</h4>
+                            </div>
+                          </button>
+                        ))}
                       </div>
-                    </button>
-                  ))}
-                </div>
+                    </div>
+                  );
+                })}
               </div>
             </div>
           )}
