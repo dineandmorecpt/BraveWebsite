@@ -1,5 +1,7 @@
 import { useState } from 'react';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
 
+// Original BRAVE journey images using direct paths
 const journey2022 = "/attached_assets/IMG_1476_1754904869466.JPG";
 const journey2019 = "/attached_assets/Awards Day-2_1754914116103.jpg";
 const journey2016 = "/attached_assets/microadventure-1.jpg";
@@ -18,78 +20,102 @@ interface TimelineEntry {
   caption: string;
 }
 
-const timelineEntries: TimelineEntry[] = [
-  {
-    year: '2011',
-    image: journeyToday,
-    alt: 'BRAVE Founded 2011',
-    title: 'BRAVE Rock Girl founded',
-    description: 'BRAVE Rock Girl founded at Red River Primary School by 10 year old girls who want to make their school & community safer. First Safe Space bench designed and installed at the school & showcased at Design Indaba Expo 2011.',
-    caption: 'THE BEGINNING'
-  },
-  {
-    year: '2012-2014',
-    image: journey2011,
-    alt: 'BRAVE Family Portrait Day',
-    title: '500+ girls reached',
-    description: 'BRAVE reaches 500+ girls through Rock Girl workshops, holiday camps & weekend programs. Safe Spaces Campaign installs 58 public benches around South Africa. BRAVE hosts first-ever Family Portrait Day in Manenberg.',
-    caption: '500+ GIRLS REACHED'
-  },
-  {
-    year: '2015',
-    image: journey2011b,
-    alt: 'BRAVE Road Trip 2015',
-    title: 'First Road Trip',
-    description: 'First BRAVE Rock Girl Road Trip rescues 18 girls from gang war and takes them thousands of kilometres to Eastern Cape to document lives of girls. BRAVE Rock Girl partners with Open Society Foundation & Children\'s Radio Foundation.',
-    caption: 'RESCUE MISSION'
-  },
-  {
-    year: '2016',
-    image: journey2012,
-    alt: 'BRAVE Mobile Studio 2016',
-    title: 'Global Recognition',
-    description: 'BRAVE Rock Girl wins With and For Girls Award, one of only 20 girl-led organisations across the world to receive this honour. First BRAVE Awards dinner hosted by GUILD helps purchase our BRAVE mobile studio.',
-    caption: 'WINNERS'
-  },
-  {
-    year: '2017',
-    image: journey2014,
-    alt: 'BRAVE Awards 2017',
-    title: 'First Graduates',
-    description: 'First BRAVE girls graduate high school! BRAVE writes weekly column for the Cape Times. BRAVE speaks at Cons Lab in Cape Town, challenging conservationists to provide more opportunities for girls.',
-    caption: 'FIRST GRADUATES'
-  },
-  {
-    year: '2018',
-    image: journey2016,
-    alt: 'BRAVE Road Trip 2018',
-    title: 'Cross-Border Trips',
-    description: 'First BRAVE Road Trips across borders & oceans, connecting girls from South Africa, Tanzania, and the US to inspire political participation and advocate for girls. BRAVE partners with Singita to host first-ever all-woman run across Serengeti.',
-    caption: 'ROAD TRIPS'
-  },
-  {
-    year: '2019-2021',
-    image: journey2019,
-    alt: 'BRAVE Awards Day celebration 2019-2021',
-    title: 'Girl-Led Transition',
-    description: 'BRAVE\'s seventh road trip took place in Kenya, partnering with Samburu Girls Foundation. We transitioned to become truly girl-led, with co-founder India Baird stepping down as director. During COVID, we provided care packages for families.',
-    caption: 'STAYING BRAVE'
-  },
-  {
-    year: '2022-2024',
-    image: journey2022,
-    alt: 'BRAVE Global Representation 2022-2024',
-    title: 'Global Impact',
-    description: 'Our Senior Leaders represented BRAVE internationally, from Sierra Leone to Los Angeles. We expanded our scholarship programs and welcomed new interns. India Baird ran 646km to raise funds for BRAVE, showcasing our continued commitment to empowering girls.',
-    caption: 'CROSSING BORDERS!'
-  }
-];
-
 const PolaroidTimeline = () => {
-  const [activeIndex, setActiveIndex] = useState<number | null>(null);
+  const [currentStep, setCurrentStep] = useState(0);
+  const [isTransitioning, setIsTransitioning] = useState(false);
 
-  const handleImageClick = (index: number) => {
-    setActiveIndex(activeIndex === index ? null : index);
+  const timelineEntries: TimelineEntry[] = [
+    {
+      year: '2011',
+      image: journeyToday,
+      alt: 'BRAVE Founded 2011',
+      title: 'BRAVE Rock Girl founded',
+      description: 'BRAVE Rock Girl founded at Red River Primary School by 10 year old girls who want to make their school & community safer. First Safe Space bench designed and installed at the school & showcased at Design Indaba Expo 2011.',
+      caption: 'THE BEGINNING'
+    },
+    {
+      year: '2012-2014',
+      image: journey2011,
+      alt: 'BRAVE Family Portrait Day',
+      title: '500+ girls reached',
+      description: 'BRAVE reaches 500+ girls through Rock Girl workshops, holiday camps & weekend programs. Safe Spaces Campaign installs 58 public benches around South Africa. BRAVE hosts first-ever Family Portrait Day in Manenberg.',
+      caption: '500+ GIRLS REACHED'
+    },
+    {
+      year: '2015',
+      image: journey2011b,
+      alt: 'BRAVE Road Trip 2015',
+      title: 'First Road Trip',
+      description: 'First BRAVE Rock Girl Road Trip rescues 18 girls from gang war and takes them thousands of kilometres to Eastern Cape to document lives of girls. BRAVE Rock Girl partners with Open Society Foundation & Children\'s Radio Foundation.',
+      caption: 'RESCUE MISSION'
+    },
+    {
+      year: '2016',
+      image: journey2012,
+      alt: 'BRAVE Mobile Studio 2016',
+      title: 'Global Recognition',
+      description: 'BRAVE Rock Girl wins With and For Girls Award, one of only 20 girl-led organisations across the world to receive this honour. First BRAVE Awards dinner hosted by GUILD helps purchase our BRAVE mobile studio.',
+      caption: 'WINNERS'
+    },
+    {
+      year: '2017',
+      image: journey2014,
+      alt: 'BRAVE Awards 2017',
+      title: 'First Graduates',
+      description: 'First BRAVE girls graduate high school! BRAVE writes weekly column for the Cape Times. BRAVE speaks at Cons Lab in Cape Town, challenging conservationists to provide more opportunities for girls.',
+      caption: 'FIRST GRADUATES'
+    },
+    {
+      year: '2018',
+      image: journey2016,
+      alt: 'BRAVE Road Trip 2018',
+      title: 'Cross-Border Trips',
+      description: 'First BRAVE Road Trips across borders & oceans, connecting girls from South Africa, Tanzania, and the US to inspire political participation and advocate for girls. BRAVE partners with Singita to host first-ever all-woman run across Serengeti.',
+      caption: 'ROAD TRIPS'
+    },
+    {
+      year: '2019-2021',
+      image: journey2019,
+      alt: 'BRAVE Awards Day celebration 2019-2021',
+      title: 'Girl-Led Transition',
+      description: 'BRAVE\'s seventh road trip took place in Kenya, partnering with Samburu Girls Foundation. We transitioned to become truly girl-led, with co-founder India Baird stepping down as director. During COVID, we provided care packages for families.',
+      caption: 'STAYING BRAVE'
+    },
+    {
+      year: '2022-2024',
+      image: journey2022,
+      alt: 'BRAVE Global Representation 2022-2024',
+      title: 'Global Impact',
+      description: 'Our Senior Leaders represented BRAVE internationally, from Sierra Leone to Los Angeles. We expanded our scholarship programs and welcomed new interns. India Baird ran 646km to raise funds for BRAVE, showcasing our continued commitment to empowering girls.',
+      caption: 'CROSSING BORDERS!'
+    }
+  ];
+
+  const navigateToStep = (step: number) => {
+    if (step === currentStep || isTransitioning) return;
+    setIsTransitioning(true);
+    setCurrentStep(step);
+    
+    setTimeout(() => setIsTransitioning(false), 300);
+  };
+
+  const nextStep = () => {
+    if (currentStep < timelineEntries.length - 1) {
+      navigateToStep(currentStep + 1);
+    }
+  };
+
+  const prevStep = () => {
+    if (currentStep > 0) {
+      navigateToStep(currentStep - 1);
+    }
+  };
+
+  const handleKeyDown = (event: React.KeyboardEvent, index: number) => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      navigateToStep(index);
+    }
   };
 
   return (
@@ -100,141 +126,43 @@ const PolaroidTimeline = () => {
             Our BRAVE Journey
           </h2>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            Click on each photo to reveal its story - follow our journey through time.
+            Follow our journey through time - each photo tells a story of growth, empowerment, and community impact.
           </p>
         </div>
 
-        {/* Mobile: Vertical layout */}
-        <div className="md:hidden space-y-6 max-w-sm mx-auto">
-          {timelineEntries.map((entry, index) => (
-            <div key={entry.year} className="flex flex-col items-center">
-              <button
-                onClick={() => handleImageClick(index)}
-                className="relative w-full group focus:outline-none"
-              >
-                <div className={`rounded-lg overflow-hidden shadow-lg border-4 transition-all duration-300 ${
-                  activeIndex === index ? 'border-brave-teal scale-[1.02]' : 'border-white hover:border-brave-teal/50'
-                }`}>
-                  <img
-                    src={entry.image}
-                    alt={entry.alt}
-                    className="w-full h-48 object-cover"
-                  />
-                  <div className="bg-white px-3 py-2 text-center">
-                    <span className="font-bold text-brave-teal text-sm">{entry.year}</span>
-                    <span className="mx-2 text-gray-300">|</span>
-                    <span className="text-xs font-semibold text-gray-500 uppercase tracking-wider">{entry.caption}</span>
-                  </div>
-                </div>
-                <div className="absolute top-2 right-2 bg-brave-teal text-white text-xs px-2 py-1 rounded-full opacity-80">
-                  Tap to reveal
-                </div>
-              </button>
-
-              <div
-                className="flex flex-col items-center overflow-hidden transition-all duration-700 ease-in-out"
-                style={{
-                  maxHeight: activeIndex === index ? '300px' : '0px',
-                  opacity: activeIndex === index ? 1 : 0,
-                }}
-              >
-                <div className="w-0.5 bg-brave-teal transition-all duration-500" style={{ height: activeIndex === index ? '40px' : '0px' }} />
-                <div className="w-3 h-3 rounded-full bg-brave-teal -mt-1" />
-                <div className="bg-white border-2 border-brave-teal rounded-lg p-4 mt-2 shadow-lg max-w-sm">
-                  <h3 className="font-bold text-lg mb-2 text-brave-gray">{entry.title}</h3>
-                  <p className="text-gray-600 text-sm leading-relaxed">{entry.description}</p>
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-
-        {/* Tablet: 2-column grid */}
-        <div className="hidden md:grid lg:hidden grid-cols-2 gap-8 max-w-3xl mx-auto">
-          {timelineEntries.map((entry, index) => (
-            <div key={entry.year} className="flex flex-col items-center">
-              <button
-                onClick={() => handleImageClick(index)}
-                className="relative w-full group focus:outline-none"
-              >
-                <div className={`rounded-lg overflow-hidden shadow-lg border-4 transition-all duration-300 ${
-                  activeIndex === index ? 'border-brave-teal scale-[1.02]' : 'border-white hover:border-brave-teal/50'
-                }`}>
-                  <img
-                    src={entry.image}
-                    alt={entry.alt}
-                    className="w-full h-48 object-cover"
-                  />
-                  <div className="bg-white px-3 py-2 text-center">
-                    <span className="font-bold text-brave-teal text-sm">{entry.year}</span>
-                    <span className="mx-2 text-gray-300">|</span>
-                    <span className="text-xs font-semibold text-gray-500 uppercase tracking-wider">{entry.caption}</span>
-                  </div>
-                </div>
-                <div className="absolute top-2 right-2 bg-brave-teal text-white text-xs px-2 py-1 rounded-full opacity-80 group-hover:opacity-100">
-                  Click to reveal
-                </div>
-              </button>
-
-              <div
-                className="flex flex-col items-center overflow-hidden transition-all duration-700 ease-in-out"
-                style={{
-                  maxHeight: activeIndex === index ? '350px' : '0px',
-                  opacity: activeIndex === index ? 1 : 0,
-                }}
-              >
-                <div className="w-0.5 bg-brave-teal transition-all duration-500" style={{ height: activeIndex === index ? '60px' : '0px' }} />
-                <div className="w-3 h-3 rounded-full bg-brave-teal -mt-1" />
-                <div className="bg-white border-2 border-brave-teal rounded-lg p-4 mt-2 shadow-lg">
-                  <h3 className="font-bold text-lg mb-2 text-brave-gray">{entry.title}</h3>
-                  <p className="text-gray-600 text-sm leading-relaxed">{entry.description}</p>
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-
-        {/* Desktop: Horizontal scrollable timeline */}
-        <div className="hidden lg:block">
-          <div className="flex gap-6 justify-center flex-wrap max-w-7xl mx-auto">
+        {/* Mobile & Tablet: Vertical Timeline */}
+        <div className="lg:hidden max-w-2xl mx-auto">
+          <div className="relative">
+            {/* Vertical line */}
+            <div className="absolute left-8 top-0 bottom-0 w-0.5 bg-brave-teal opacity-30"></div>
+            
             {timelineEntries.map((entry, index) => (
-              <div key={entry.year} className="flex flex-col items-center" style={{ width: '200px' }}>
-                <button
-                  onClick={() => handleImageClick(index)}
-                  className="relative w-full group focus:outline-none cursor-pointer"
-                >
-                  <div className={`rounded-lg overflow-hidden shadow-lg border-4 transition-all duration-300 ${
-                    activeIndex === index ? 'border-brave-teal scale-105' : 'border-white hover:border-brave-teal/50 hover:scale-[1.02]'
-                  }`}>
-                    <img
+              <div key={entry.year} className="relative flex items-start mb-12 last:mb-0">
+                {/* Timeline dot */}
+                <div className="flex-shrink-0 w-16 h-16 bg-brave-teal rounded-full flex items-center justify-center text-white font-bold text-sm z-10">
+                  {entry.year.split('-')[0]}
+                </div>
+                
+                {/* Content card */}
+                <div className="ml-6 flex-1">
+                  <div className="bg-white rounded-lg shadow-lg overflow-hidden border border-gray-200">
+                    <img 
                       src={entry.image}
                       alt={entry.alt}
-                      className="w-full h-40 object-cover"
+                      className="w-full h-48 object-cover"
                     />
-                    <div className="bg-white px-2 py-2 text-center">
-                      <p className="font-bold text-brave-teal text-sm">{entry.year}</p>
-                      <p className="text-[10px] font-semibold text-gray-500 uppercase tracking-wider mt-0.5">{entry.caption}</p>
+                    <div className="p-4">
+                      <div className="flex items-center justify-between mb-2">
+                        <span className="text-sm font-semibold text-brave-teal bg-brave-teal bg-opacity-10 px-2 py-1 rounded">
+                          {entry.year}
+                        </span>
+                        <span className="text-xs font-bold text-gray-500 uppercase tracking-wider">
+                          {entry.caption}
+                        </span>
+                      </div>
+                      <h3 className="font-bold text-lg mb-2">{entry.title}</h3>
+                      <p className="text-gray-600 text-sm leading-relaxed">{entry.description}</p>
                     </div>
-                  </div>
-                </button>
-
-                <div
-                  className="flex flex-col items-center overflow-hidden transition-all duration-700 ease-in-out"
-                  style={{
-                    maxHeight: activeIndex === index ? '400px' : '0px',
-                    opacity: activeIndex === index ? 1 : 0,
-                  }}
-                >
-                  <div 
-                    className="w-0.5 bg-gradient-to-b from-brave-teal to-brave-teal/60 transition-all duration-500 ease-out"
-                    style={{ height: activeIndex === index ? '150px' : '0px' }}
-                  />
-                  <div className="w-4 h-4 rounded-full bg-brave-teal -mt-2 shadow-md flex items-center justify-center">
-                    <div className="w-2 h-2 rounded-full bg-white" />
-                  </div>
-                  <div className="bg-white border-2 border-brave-teal rounded-lg p-4 mt-2 shadow-xl w-56 transform transition-all duration-300">
-                    <h3 className="font-bold text-base mb-2 text-brave-gray">{entry.title}</h3>
-                    <p className="text-gray-600 text-xs leading-relaxed">{entry.description}</p>
                   </div>
                 </div>
               </div>
@@ -242,40 +170,87 @@ const PolaroidTimeline = () => {
           </div>
         </div>
 
-        {/* Horizontal Timeline Below */}
-        <div className="mt-20">
-          <div className="relative">
-            <div className="overflow-x-auto pb-8 scrollbar-thin">
-              <div className="inline-flex items-start min-w-max px-8 relative">
-                <div className="absolute left-0 right-0 top-[90px] h-0.5 bg-brave-teal/30" />
+        {/* Desktop: Horizontal Interactive Timeline */}
+        <div className="hidden lg:block">
+          {/* Timeline Navigation */}
+          <div className="flex justify-center items-center mb-8">
+            <div className="flex items-center space-x-2 bg-white rounded-full shadow-lg p-2 border border-gray-200">
+              {timelineEntries.map((_, index) => (
+                <button
+                  key={index}
+                  onClick={() => navigateToStep(index)}
+                  onKeyDown={(e) => handleKeyDown(e, index)}
+                  disabled={isTransitioning}
+                  className={`w-3 h-3 rounded-full transition-all duration-300 ${
+                    index === currentStep 
+                      ? 'bg-brave-teal shadow-md scale-125' 
+                      : index < currentStep 
+                      ? 'bg-brave-teal opacity-50'
+                      : 'bg-gray-300 hover:bg-gray-400'
+                  }`}
+                  aria-label={`Go to ${timelineEntries[index].year}`}
+                />
+              ))}
+            </div>
+          </div>
 
-                {timelineEntries.map((entry, index) => (
-                  <div key={`htimeline-${entry.year}`} className="flex flex-col items-center mx-4" style={{ width: '180px' }}>
-                    <div className="rounded-lg overflow-hidden shadow-lg border border-gray-200 w-full bg-white">
-                      <img
-                        src={entry.image}
-                        alt={entry.alt}
-                        className="w-full h-28 object-cover"
-                      />
-                    </div>
-
-                    <div className="flex flex-col items-center mt-2">
-                      <div className="w-0.5 h-6 bg-brave-teal/40" />
-                      <div className="w-4 h-4 rounded-full bg-brave-teal border-3 border-white shadow-md z-10 flex items-center justify-center">
-                        <div className="w-2 h-2 rounded-full bg-white" />
-                      </div>
-                      <div className="w-0.5 h-6 bg-brave-teal/40" />
-                    </div>
-
-                    <div className="text-center mt-1">
-                      <span className="inline-block text-xs font-bold text-white bg-brave-teal px-3 py-1 rounded-full">
-                        {entry.year}
-                      </span>
-                      <h3 className="font-bold text-sm text-brave-gray mt-2 leading-tight">{entry.title}</h3>
-                      <p className="text-[10px] font-semibold text-gray-400 uppercase tracking-wider mt-1">{entry.caption}</p>
-                    </div>
+          {/* Main Content Display */}
+          <div className="max-w-4xl mx-auto">
+            <div className="bg-white rounded-xl shadow-xl overflow-hidden border border-gray-200">
+              <div className="md:flex">
+                {/* Image */}
+                <div className="md:w-1/2">
+                  <img 
+                    src={timelineEntries[currentStep].image}
+                    alt={timelineEntries[currentStep].alt}
+                    className="w-full h-64 md:h-full object-cover"
+                  />
+                </div>
+                
+                {/* Content */}
+                <div className="md:w-1/2 p-8">
+                  <div className="flex items-center justify-between mb-4">
+                    <span className="text-2xl font-bold text-brave-teal">
+                      {timelineEntries[currentStep].year}
+                    </span>
+                    <span className="text-sm font-bold text-gray-500 uppercase tracking-wider">
+                      {timelineEntries[currentStep].caption}
+                    </span>
                   </div>
-                ))}
+                  
+                  <h3 className="text-2xl font-bold mb-4">
+                    {timelineEntries[currentStep].title}
+                  </h3>
+                  
+                  <p className="text-gray-600 leading-relaxed mb-6">
+                    {timelineEntries[currentStep].description}
+                  </p>
+
+                  {/* Navigation Controls */}
+                  <div className="flex items-center justify-between">
+                    <button
+                      onClick={prevStep}
+                      disabled={currentStep === 0 || isTransitioning}
+                      className="flex items-center space-x-2 px-4 py-2 bg-gray-100 hover:bg-gray-200 disabled:opacity-50 disabled:cursor-not-allowed rounded-lg transition-all duration-200"
+                    >
+                      <ChevronLeft className="h-4 w-4" />
+                      <span className="text-sm font-medium">Previous</span>
+                    </button>
+
+                    <span className="text-sm text-gray-500 px-4 py-2 bg-gray-50 rounded-lg">
+                      {currentStep + 1} of {timelineEntries.length}
+                    </span>
+
+                    <button
+                      onClick={nextStep}
+                      disabled={currentStep === timelineEntries.length - 1 || isTransitioning}
+                      className="flex items-center space-x-2 px-4 py-2 bg-brave-teal text-white hover:bg-brave-teal-dark disabled:opacity-50 disabled:cursor-not-allowed rounded-lg transition-all duration-200"
+                    >
+                      <span className="text-sm font-medium">Next</span>
+                      <ChevronRight className="h-4 w-4" />
+                    </button>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
