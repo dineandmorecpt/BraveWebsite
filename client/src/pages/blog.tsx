@@ -37,6 +37,7 @@ import auderyProfilePhoto from "@assets/Audery_profile_1772468407396.jpeg";
 import alumsPhoto from "@assets/Unknown_1772468665392.jpeg";
 import braveNewsPhoto from "@assets/189537_373818706020764_429577697_n_1772469148544.jpg";
 import storiesFromRoadPhoto from "@assets/13001294_991832724219356_5573586209174522953_n_1772469339048.jpg";
+import rockGirlsPhoto from "@assets/Group-1_1772469561964.jpg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -412,6 +413,7 @@ export default function Blog() {
       author: "BRAVE Team",
       date: "2018-05-22",
       category: "News Articles",
+      image: rockGirlsPhoto,
       slug: "rock-girls-messages-hope",
       externalUrl: "https://brave-girl.org/?p=4614"
     },
