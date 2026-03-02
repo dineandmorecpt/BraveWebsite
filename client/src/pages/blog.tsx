@@ -81,7 +81,8 @@ export default function Blog() {
       date: "2023-08-09",
       category: "News Articles",
       image: traciPhoto3,
-      slug: "national-womens-day-2023-sports"
+      slug: "national-womens-day-2023-sports",
+      externalUrl: "https://brave-girl.org/?p=5702"
     },
     {
       id: 6,
