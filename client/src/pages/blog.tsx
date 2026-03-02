@@ -322,6 +322,7 @@ export default function Blog() {
       date: "2021-08-19",
       category: "News Articles",
       image: ameeraPhoto,
+      containImage: true,
       slug: "interview-mary-magdalene-tal",
       externalUrl: "https://brave-girl.org/?p=5567"
     },
