@@ -107,7 +107,8 @@ export default function Blog() {
       date: "2023-04-27",
       category: "Uncategorized",
       image: freedomDayImg,
-      slug: "freedom-day-really-free"
+      slug: "freedom-day-really-free",
+      containImage: true
     },
     {
       id: 8,
@@ -368,11 +369,11 @@ export default function Blog() {
                 <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
                   {filteredPosts.slice(0, visiblePosts).map((post) => (
                     <Card key={post.id} className="hover:shadow-lg transition-shadow duration-300 border-gray-200">
-                      <div className="bg-gray-200 rounded-t-lg overflow-hidden" style={{ aspectRatio: '4/3' }}>
+                      <div className={`rounded-t-lg overflow-hidden ${post.containImage ? 'bg-red-600' : 'bg-gray-200'}`} style={{ aspectRatio: '4/3' }}>
                         <img 
                           src={post.image} 
                           alt={post.title}
-                          className="w-full h-full object-cover object-top"
+                          className={`w-full h-full ${post.containImage ? 'object-contain' : 'object-cover object-top'}`}
                         />
                       </div>
                       <CardHeader className="pb-3">
@@ -541,11 +542,11 @@ export default function Blog() {
                     </Badge>
                   </div>
                 </DialogHeader>
-                <div className="bg-gray-200 rounded-lg overflow-hidden mb-6" style={{ aspectRatio: '4/3' }}>
+                <div className={`rounded-lg overflow-hidden mb-6 ${blogPosts.find(post => post.id === selectedPost)?.containImage ? 'bg-red-600' : 'bg-gray-200'}`} style={{ aspectRatio: '4/3' }}>
                   <img 
                     src={blogPosts.find(post => post.id === selectedPost)?.image} 
                     alt={blogPosts.find(post => post.id === selectedPost)?.title}
-                    className="w-full h-full object-cover object-top"
+                    className={`w-full h-full ${blogPosts.find(post => post.id === selectedPost)?.containImage ? 'object-contain' : 'object-cover object-top'}`}
                   />
                 </div>
                 <DialogDescription className="text-base text-gray-700 leading-relaxed">
