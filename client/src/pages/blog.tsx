@@ -26,6 +26,7 @@ import strikeAWomanPhoto from "@assets/Strike-a-woman_1772466198775.png";
 import theslinPhoto from "@assets/Theslin_Liebenberg_1772466360192.jpeg";
 import fairozaPhoto from "@assets/IMG-20210327-WA0010_1772466513632.jpg";
 import mountainTopPhoto from "@assets/20201016_072001-scaled_1772466670043.jpg";
+import patsyPhoto from "@assets/IMG-20191111-WA0045_1772466834267.jpg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -266,6 +267,7 @@ export default function Blog() {
       author: "Audery February",
       date: "2021-09-10",
       category: "News Articles",
+      image: patsyPhoto,
       slug: "interview-patsy-daniels",
       externalUrl: "https://brave-girl.org/?p=5588"
     },
