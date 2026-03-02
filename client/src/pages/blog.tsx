@@ -33,7 +33,8 @@ export default function Blog() {
       date: "2023-12-05",
       category: "Uncategorized",
       image: traciPhoto,
-      slug: "activism-education-knowledge-sharing"
+      slug: "activism-education-knowledge-sharing",
+      externalUrl: "https://brave-girl.org/?p=5724"
     },
     {
       id: 2,
@@ -393,8 +394,12 @@ export default function Blog() {
                           variant="link" 
                           className="p-0 h-auto text-teal-600 hover:text-teal-700 font-medium"
                           onClick={() => {
-                            setSelectedPost(post.id);
-                            setIsDialogOpen(true);
+                            if (post.externalUrl) {
+                              window.open(post.externalUrl, '_blank', 'noopener,noreferrer');
+                            } else {
+                              setSelectedPost(post.id);
+                              setIsDialogOpen(true);
+                            }
                           }}
                         >
                           Read More
