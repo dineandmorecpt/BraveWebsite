@@ -12,6 +12,7 @@ import traciPhoto from "@assets/Traci_Hurling_(2)_1772449403304.jpeg";
 import shainaPhoto from "@assets/Shaina_Kemp_(2)_1772449881132.jpeg";
 import traciPhoto2 from "@assets/Traci_Hurling_(2)_1772450289626.jpeg";
 import veronicaPhoto from "@assets/Veronica_Adams_1772450461026.jpeg";
+import traciPhoto3 from "@assets/Traci_Hurling_(2)_1772450670369.jpeg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -75,7 +76,7 @@ export default function Blog() {
       author: "Traci Hurling",
       date: "2023-08-09",
       category: "News Articles",
-      image: "/attached_assets/portrait-5.jpg",
+      image: traciPhoto3,
       slug: "national-womens-day-2023-sports"
     },
     {
