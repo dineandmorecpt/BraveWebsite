@@ -18,6 +18,7 @@ import freedomDayImg from "@assets/freedom-day-image_1772453585287.jpeg";
 import amahnPhoto from "@assets/Amahn_Heuvel_Alumni_jpg_1772453975792.jpeg";
 import chelseaPhoto from "@assets/BRAVE-Chelsea_1772456901095.png";
 import conservationPhoto from "@assets/IMG_0864-scaled_1772459447459.jpg";
+import amahnGradPhoto from "@assets/Amahn_1772459670911.jpeg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -159,6 +160,7 @@ export default function Blog() {
       author: "BRAVE Team",
       date: "2022-09-01",
       category: "News Articles",
+      image: amahnGradPhoto,
       slug: "womens-month-stronger-together",
       externalUrl: "https://brave-girl.org/?p=5646"
     },
