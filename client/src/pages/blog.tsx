@@ -10,6 +10,7 @@ import storytelling from "@assets/portrait-2.jpg";
 import communityVoices from "@assets/radical-meetup-3.jpg";
 import traciPhoto from "@assets/Traci_Hurling_(2)_1772449403304.jpeg";
 import shainaPhoto from "@assets/Shaina_Kemp_(2)_1772449881132.jpeg";
+import traciPhoto2 from "@assets/Traci_Hurling_(2)_1772450289626.jpeg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -62,7 +63,7 @@ export default function Blog() {
       author: "Traci Hurling",
       date: "2023-09-27",
       category: "News Articles",
-      image: "/attached_assets/portrait-4.jpg",
+      image: traciPhoto2,
       slug: "heritage-housing-apartheid-infrastructure"
     },
     {
