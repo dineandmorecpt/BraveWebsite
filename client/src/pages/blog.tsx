@@ -108,7 +108,8 @@ export default function Blog() {
       category: "Uncategorized",
       image: freedomDayImg,
       slug: "freedom-day-really-free",
-      containImage: true
+      containImage: true,
+      externalUrl: "https://brave-girl.org/?p=5691"
     },
     {
       id: 8,
