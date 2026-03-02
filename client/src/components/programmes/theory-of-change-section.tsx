@@ -5,7 +5,7 @@ import earthDayFlowerImg from "@assets/Earth_Day__1771943515273.jpeg";
 import earthDayCaterpillarImg from "@assets/Earth_Day_7_1771943522759.jpeg";
 import earthDayFynbosImg from "@assets/Earth_Day_1771943532925.jpeg";
 import tableMountainHikersImg from "@assets/table-mountain-hikers-786x516_1771943550495.jpg";
-import fynbosGardensImg from "@assets/table-mountain-hikers-786x516_1771943955970.jpg";
+import fynbosGardensImg from "@assets/DDP_Garden_2_(1)_1772438901497.jpg";
 
 const TheoryOfChangeSection = () => {
   const outcomes = [
