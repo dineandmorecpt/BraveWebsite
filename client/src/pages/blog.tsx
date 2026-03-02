@@ -138,42 +138,9 @@ export default function Blog() {
       containImage: true,
       externalUrl: "https://brave-girl.org/?p=5674"
     },
-    {
-      id: 10,
-      title: "BRAVE Road Trip 2023: Journey of Discovery",
-      excerpt: "Our annual road trip takes girls beyond their communities to explore new opportunities, cultures, and experiences that broaden their horizons.",
-      content: "The BRAVE Road Trip 2023 was an incredible journey of discovery and empowerment. Taking 20 girls from Manenberg on a week-long adventure across South Africa, we visited universities, met inspiring women leaders, and explored cultural sites that connected our girls to their heritage. From the mountains of the Drakensberg to the beaches of the Eastern Cape, each destination offered new learning opportunities and experiences that many of our girls had never had before. The road trip is more than just travel - it's about expanding minds, building confidence, and showing girls that the world is full of possibilities. Through these experiences, our girls return home with new perspectives, bigger dreams, and the courage to pursue them.",
-      author: "Road Trip Team",
-      date: "2023-07-15",
-      category: "Travel",
-      image: "/attached_assets/microadventure-1.jpg",
-      slug: "brave-road-trip-2023"
-    },
-    {
-      id: 11,
-      title: "Leadership Workshop: Finding Your Voice",
-      excerpt: "Our monthly leadership workshops focus on developing communication skills, confidence, and the tools girls need to become effective leaders.",
-      content: "The 'Finding Your Voice' leadership workshop was one of our most powerful sessions this year. Over 30 girls participated in activities designed to build their confidence in public speaking, assertive communication, and leadership presence. Through role-playing exercises, group discussions, and personal reflection, participants learned to articulate their thoughts clearly and stand up for their beliefs. The workshop also covered topics like conflict resolution, team building, and community organizing. Many participants said this workshop helped them find the courage to speak up in school, at home, and in their communities. These skills are essential for developing the next generation of girl leaders who will create positive change in their communities.",
-      author: "BRAVE Facilitators",
-      date: "2023-06-20",
-      category: "Workshops",
-      image: "/attached_assets/radical-meetup-1.jpg",
-      slug: "leadership-workshop-finding-voice"
-    },
-    {
-      id: 12,
-      title: "Digital Storytelling Workshop Series",
-      excerpt: "Teaching girls to document their own stories through photography, video, and digital media to amplify their voices and experiences.",
-      content: "Our Digital Storytelling Workshop Series has been transformative for participants, teaching them to use technology as a tool for advocacy and self-expression. Over six sessions, girls learned photography basics, video editing, social media strategy, and how to craft compelling narratives. Each participant created their own digital story project, focusing on issues important to them - from education access to community safety. The workshop series culminated in a showcase where girls presented their projects to families and community members. These digital storytelling skills empower our participants to become youth reporters and advocates, sharing their experiences and perspectives with wider audiences through various media platforms.",
-      author: "Media Team",
-      date: "2023-05-10",
-      category: "Workshops", 
-      image: "/attached_assets/portrait-6.jpg",
-      slug: "digital-storytelling-workshops"
-    }
   ];
 
-  const categories = ["All", "News Articles", "Travel", "Uncategorized", "Workshops"];
+  const categories = ["All", "News Articles", "Uncategorized"];
   
   const filteredPosts = selectedCategory === "All" 
     ? blogPosts 
