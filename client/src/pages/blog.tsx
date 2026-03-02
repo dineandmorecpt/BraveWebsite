@@ -39,6 +39,7 @@ import braveNewsPhoto from "@assets/189537_373818706020764_429577697_n_177246914
 import storiesFromRoadPhoto from "@assets/13001294_991832724219356_5573586209174522953_n_1772469339048.jpg";
 import rockGirlsPhoto from "@assets/Group-1_1772469561964.jpg";
 import micheVideoPhoto from "@assets/Miche_Williams__1772469721400.jpeg";
+import auderyVideoPhoto from "@assets/20210206_150839-scaled_1772469947523.jpg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -461,7 +462,7 @@ export default function Blog() {
       title: "Audery February",
       description: "A story about gang violence in Cape Town, and a call for peace.",
       videoId: "7YqddTcUYqo",
-      image: "/attached_assets/portrait-4.jpg"
+      image: auderyVideoPhoto
     }
   ];
 
