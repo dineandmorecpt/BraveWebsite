@@ -1,5 +1,5 @@
 import { Helmet } from 'react-helmet';
-import auderyPhoto from "@assets/Audery_1754314130005.jpg";
+import auderyPhoto from "@assets/Audery_profile_1772434981615.jpeg";
 import kellyPhoto from "@assets/kelly-petersen.jpg";
 import leeAnnePhoto from "@assets/lee-anne-jenkins.jpg";
 import alexisPhoto from "@assets/alexis-brown.jpg";
