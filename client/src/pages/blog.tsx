@@ -9,6 +9,7 @@ import { useState } from 'react';
 import storytelling from "@assets/portrait-2.jpg";
 import communityVoices from "@assets/radical-meetup-3.jpg";
 import traciPhoto from "@assets/Traci_Hurling_(2)_1772449403304.jpeg";
+import shainaPhoto from "@assets/Shaina_Kemp_(2)_1772449881132.jpeg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -39,7 +40,7 @@ export default function Blog() {
       author: "Shaina Kemp",
       date: "2023-11-29",
       category: "Uncategorized",
-      image: "/attached_assets/portrait-2.jpg",
+      image: shainaPhoto,
       slug: "what-does-it-mean-to-be-woman"
     },
     {
