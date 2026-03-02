@@ -23,6 +23,7 @@ import girlsResilientPhoto from "@assets/Girls-should-have-the-right-to-become-r
 import powerOfListeningPhoto from "@assets/THE-POWER-OF-LISTENING_1772465797733.png";
 import saFlagPhoto from "@assets/IMG-20220427-WA0001-3_1772465979943.jpg";
 import strikeAWomanPhoto from "@assets/Strike-a-woman_1772466198775.png";
+import theslinPhoto from "@assets/Theslin_Liebenberg_1772466360192.jpeg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -227,6 +228,7 @@ export default function Blog() {
       author: "BRAVE Team",
       date: "2021-12-09",
       category: "News Articles",
+      image: theslinPhoto,
       slug: "solidarity-elevating-human-dignity",
       externalUrl: "https://brave-girl.org/?p=5611"
     },
