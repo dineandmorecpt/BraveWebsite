@@ -16,6 +16,7 @@ import traciPhoto3 from "@assets/Traci_Hurling_(2)_1772450670369.jpeg";
 import tamiaPhoto from "@assets/Tamia_Hendricks_1772453013575.jpeg";
 import freedomDayImg from "@assets/freedom-day-image_1772453585287.jpeg";
 import amahnPhoto from "@assets/Amahn_Heuvel_Alumni_jpg_1772453975792.jpeg";
+import chelseaPhoto from "@assets/BRAVE-Chelsea_1772456901095.png";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -132,8 +133,9 @@ export default function Blog() {
       author: "BRAVE Team",
       date: "2022-12-02",
       category: "News Articles",
-      image: "/attached_assets/group-portrait.jpg",
-      slug: "donate-to-educate"
+      image: chelseaPhoto,
+      slug: "donate-to-educate",
+      containImage: true
     },
     {
       id: 10,
