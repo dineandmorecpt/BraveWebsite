@@ -36,6 +36,7 @@ import roadTripBusPhoto from "@assets/c22746db-d5ce-4d47-90dc-1d8c1c6bcdde_17724
 import auderyProfilePhoto from "@assets/Audery_profile_1772468407396.jpeg";
 import alumsPhoto from "@assets/Unknown_1772468665392.jpeg";
 import braveNewsPhoto from "@assets/189537_373818706020764_429577697_n_1772469148544.jpg";
+import storiesFromRoadPhoto from "@assets/13001294_991832724219356_5573586209174522953_n_1772469339048.jpg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -399,6 +400,7 @@ export default function Blog() {
       author: "BRAVE Team",
       date: "2018-05-31",
       category: "News Articles",
+      image: storiesFromRoadPhoto,
       slug: "stories-from-the-road",
       externalUrl: "https://brave-girl.org/?p=5108"
     },
