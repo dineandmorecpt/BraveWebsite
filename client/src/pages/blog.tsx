@@ -25,6 +25,7 @@ import saFlagPhoto from "@assets/IMG-20220427-WA0001-3_1772465979943.jpg";
 import strikeAWomanPhoto from "@assets/Strike-a-woman_1772466198775.png";
 import theslinPhoto from "@assets/Theslin_Liebenberg_1772466360192.jpeg";
 import fairozaPhoto from "@assets/IMG-20210327-WA0010_1772466513632.jpg";
+import mountainTopPhoto from "@assets/20201016_072001-scaled_1772466670043.jpg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -253,6 +254,7 @@ export default function Blog() {
       author: "Youth Reporter",
       date: "2021-11-29",
       category: "News Articles",
+      image: mountainTopPhoto,
       slug: "blinded-by-love-scattered-pieces",
       externalUrl: "https://brave-girl.org/?p=5600"
     },
