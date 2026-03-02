@@ -462,7 +462,8 @@ export default function Blog() {
       title: "Audery February",
       description: "A story about gang violence in Cape Town, and a call for peace.",
       videoId: "7YqddTcUYqo",
-      image: auderyVideoPhoto
+      image: auderyVideoPhoto,
+      imagePosition: "object-[center_25%]"
     }
   ];
 
@@ -702,7 +703,7 @@ export default function Blog() {
                     <img 
                       src={story.image} 
                       alt={story.title}
-                      className="w-full h-full object-cover object-top"
+                      className={`w-full h-full object-cover ${story.imagePosition || 'object-top'}`}
                     />
                     <div className="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
                       <div 
