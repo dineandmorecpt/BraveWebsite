@@ -121,7 +121,8 @@ export default function Blog() {
       date: "2022-12-10",
       category: "News Articles",
       image: amahnPhoto,
-      slug: "because-i-am-woman"
+      slug: "because-i-am-woman",
+      externalUrl: "https://brave-girl.org/?p=5678"
     },
     {
       id: 9,
