@@ -45,7 +45,8 @@ export default function Blog() {
       date: "2023-11-29",
       category: "Uncategorized",
       image: shainaPhoto,
-      slug: "what-does-it-mean-to-be-woman"
+      slug: "what-does-it-mean-to-be-woman",
+      externalUrl: "https://brave-girl.org/?p=5721"
     },
     {
       id: 3,
