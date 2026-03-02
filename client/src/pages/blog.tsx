@@ -38,6 +38,7 @@ import alumsPhoto from "@assets/Unknown_1772468665392.jpeg";
 import braveNewsPhoto from "@assets/189537_373818706020764_429577697_n_1772469148544.jpg";
 import storiesFromRoadPhoto from "@assets/13001294_991832724219356_5573586209174522953_n_1772469339048.jpg";
 import rockGirlsPhoto from "@assets/Group-1_1772469561964.jpg";
+import micheVideoPhoto from "@assets/Miche_Williams__1772469721400.jpeg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -436,7 +437,7 @@ export default function Blog() {
       title: "Miché Williams", 
       description: "A story about role models, resilience and black girl magic.",
       videoId: "fQ1Njor0TYg",
-      image: "/attached_assets/portrait-2.jpg"
+      image: micheVideoPhoto
     },
     {
       title: "Amahn Heuvel",
