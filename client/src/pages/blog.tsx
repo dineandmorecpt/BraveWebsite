@@ -337,7 +337,7 @@ export default function Blog() {
                           <img 
                             src={post.image} 
                             alt={post.title}
-                            className="w-16 h-12 object-cover rounded flex-shrink-0"
+                            className="w-16 h-12 object-cover object-top rounded flex-shrink-0"
                           />
                           <div>
                             <h4 className="text-sm font-medium text-gray-800 leading-tight line-clamp-2">
@@ -360,7 +360,7 @@ export default function Blog() {
                         <img 
                           src={post.image} 
                           alt={post.title}
-                          className="w-full h-full object-cover"
+                          className="w-full h-full object-cover object-top"
                         />
                       </div>
                       <CardHeader className="pb-3">
@@ -529,7 +529,7 @@ export default function Blog() {
                   <img 
                     src={blogPosts.find(post => post.id === selectedPost)?.image} 
                     alt={blogPosts.find(post => post.id === selectedPost)?.title}
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover object-top"
                   />
                 </div>
                 <DialogDescription className="text-base text-gray-700 leading-relaxed">
