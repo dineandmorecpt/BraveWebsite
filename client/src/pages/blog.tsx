@@ -138,6 +138,237 @@ export default function Blog() {
       containImage: true,
       externalUrl: "https://brave-girl.org/?p=5674"
     },
+    {
+      id: 10,
+      title: "Celebrating Girls in Conservation",
+      excerpt: "Brave Rock Girl (BRAVE) inspires and empowers girl leaders and its Daring Disa / Girls in Conservation (DDP) programme is one of the ways it does so.",
+      content: "Brave Rock Girl (BRAVE) inspires and empowers girl leaders and its Daring Disa / Girls in Conservation (DDP) programme is one of the ways it does so. Twenty-two high school girls graduated from the programme, celebrating their learning experiences and the positive impact of conservation education. Through hands-on activities in nature, the girls developed leadership skills, environmental awareness, and a deeper connection to the natural world around them.",
+      author: "BRAVE Team",
+      date: "2022-10-07",
+      category: "News Articles",
+      slug: "celebrating-girls-in-conservation",
+      externalUrl: "https://brave-girl.org/?p=5669"
+    },
+    {
+      id: 11,
+      title: "Women's month: We Are Stronger Together",
+      excerpt: "It is the month of August when South Africa commemorates the women who fought for our rights in the face of racism.",
+      content: "It is the month of August when South Africa commemorates the women who fought for our rights in the face of racism. Women's Month is a time to reflect on the progress we have made and the challenges that remain. Together, we are stronger - when women support each other, we create unstoppable forces for change in our communities and beyond.",
+      author: "BRAVE Team",
+      date: "2022-09-01",
+      category: "News Articles",
+      slug: "womens-month-stronger-together",
+      externalUrl: "https://brave-girl.org/?p=5646"
+    },
+    {
+      id: 12,
+      title: "Open Letter to Brave Rock Girl Parents",
+      excerpt: "Dear Parents, It is with a heavy heart and hope for the future that I write to you today.",
+      content: "Dear Parents, It is with a heavy heart and hope for the future that I write to you today. As we navigate the challenges facing our community, we want you to know that BRAVE remains committed to supporting your daughters and your families. Together, we will continue to create safe spaces and opportunities for our girls to grow, learn, and lead.",
+      author: "BRAVE Team",
+      date: "2022-06-03",
+      category: "News Articles",
+      slug: "open-letter-brave-parents",
+      externalUrl: "https://brave-girl.org/?p=5640"
+    },
+    {
+      id: 13,
+      title: "The Power of Listening",
+      excerpt: "We all experience days where we feel tired, drained, mentally exhausted and if that's not enough you have to balance work and your personal life.",
+      content: "We all experience days where we feel tired, drained, mentally exhausted and if that's not enough you have to balance work and your personal life and sometimes it becomes too much to deal with. The power of listening - truly listening - can make all the difference. When someone takes the time to hear your story, to understand your struggles, it creates a connection that heals and empowers.",
+      author: "BRAVE Team",
+      date: "2022-05-13",
+      category: "News Articles",
+      slug: "power-of-listening",
+      externalUrl: "https://brave-girl.org/?p=5634"
+    },
+    {
+      id: 14,
+      title: "Reflections on Freedom 28 years later",
+      excerpt: "The government's official statement on Freedom Day calls on South Africans to 'pull together' over the coming weeks and months to continue the fight.",
+      content: "The government's official statement on Freedom Day calls on South Africans to 'pull together' over the coming weeks and months to continue the fight against COVID-19. But 28 years after our first democratic election, we must reflect on what freedom truly means for communities like Manenberg. While we celebrate the progress made, we must also acknowledge the challenges that persist and continue working towards true liberation for all.",
+      author: "BRAVE Team",
+      date: "2022-04-27",
+      category: "News Articles",
+      slug: "reflections-freedom-28-years",
+      externalUrl: "https://brave-girl.org/?p=5627"
+    },
+    {
+      id: 15,
+      title: "Fly High Angel",
+      excerpt: "Another young woman's life was taken.",
+      content: "Another young woman's life was taken. In a community where violence claims too many lives too soon, we mourn the loss of another angel. This tribute honours her memory and calls on all of us to work towards a future where no more young lives are cut short by senseless violence.",
+      author: "BRAVE Team",
+      date: "2022-01-14",
+      category: "News Articles",
+      slug: "fly-high-angel",
+      externalUrl: "https://brave-girl.org/?p=5620"
+    },
+    {
+      id: 16,
+      title: "Solidarity in Elevating Human Dignity",
+      excerpt: "16 Days of Activism is a time when we reflect as a nation and show solidarity and join the world in calling for an end to Gender-Based Violence.",
+      content: "16 Days of Activism is a time when we reflect as a nation and show solidarity and join the world in calling for an end to Gender-Based Violence under the banner 'Orange the World: End Violence Against Women Now!' This is a critical time to raise awareness, educate our communities, and take action against the scourge of gender-based violence that affects so many women and girls.",
+      author: "BRAVE Team",
+      date: "2021-12-09",
+      category: "News Articles",
+      slug: "solidarity-elevating-human-dignity",
+      externalUrl: "https://brave-girl.org/?p=5611"
+    },
+    {
+      id: 17,
+      title: "Ending Violence against Women and Girls",
+      excerpt: "Hi my name Fairoza Alia Gennison, 16 years old.",
+      content: "Hi my name Fairoza Alia Gennison, 16 years old. As a young woman growing up in our community, I have witnessed the devastating impact of violence against women and girls. It is time for us to speak up, stand together, and demand an end to all forms of violence. Every girl deserves to feel safe in her home, school, and community.",
+      author: "Fairoza Alia Gennison",
+      date: "2021-12-08",
+      category: "News Articles",
+      slug: "ending-violence-women-girls",
+      externalUrl: "https://brave-girl.org/?p=5608"
+    },
+    {
+      id: 18,
+      title: "Blinded By Love Yet Scattered In Pieces",
+      excerpt: "Blinded by love and scattered in pieces.",
+      content: "Blinded by love and scattered in pieces. This powerful piece explores the complex realities of relationships, love, and loss experienced by young women in our community. Through honest storytelling, we shed light on the emotional journeys that shape our lives and the strength we find to pick up the pieces and move forward.",
+      author: "Youth Reporter",
+      date: "2021-11-29",
+      category: "News Articles",
+      slug: "blinded-by-love-scattered-pieces",
+      externalUrl: "https://brave-girl.org/?p=5600"
+    },
+    {
+      id: 19,
+      title: "Interview with Patsy Daniels by Audery February",
+      excerpt: "Audery February, BRAVE Senior Leader, interviewed Patsy Daniels as part of BRAVE's Women's month focus on inspirational women.",
+      content: "Audery February, BRAVE Senior Leader, interviewed Patsy Daniels as part of BRAVE's Women's month focus on inspirational women. Patsy Daniels shares her journey, the challenges she has overcome, and her advice for young women who aspire to make a difference in their communities.",
+      author: "Audery February",
+      date: "2021-09-10",
+      category: "News Articles",
+      slug: "interview-patsy-daniels",
+      externalUrl: "https://brave-girl.org/?p=5588"
+    },
+    {
+      id: 20,
+      title: "From Manenberg to University of the Western Cape",
+      excerpt: "As we come to the end of women's month, we reflect on why this month is so detrimental for all women and girls.",
+      content: "As we come to the end of women's month, we reflect on why this month is so detrimental for all women and girls. This story follows the inspiring journey of a young woman from Manenberg who made it to the University of the Western Cape, proving that with determination and support, girls from our community can achieve their academic dreams.",
+      author: "BRAVE Team",
+      date: "2021-09-03",
+      category: "News Articles",
+      slug: "manenberg-to-uwc",
+      externalUrl: "https://brave-girl.org/?p=5582"
+    },
+    {
+      id: 21,
+      title: "A Young Leader pens a powerful statement on Gender-Based Violence in South Africa",
+      excerpt: "Imagine not being able to take a morning run, not being able to wear your favourite shirt, not being able to go to the post office.",
+      content: "Imagine not being able to take a morning run, not being able to wear your favourite shirt, not being able to go to the post office. Imagine not being able to live freely and always feel confined because your body and its politics are those of others. Now imagine being a woman in South Africa. For centuries, women in this country have fought for their seat at the table, and yet we continue to face unimaginable challenges.",
+      author: "Youth Reporter",
+      date: "2021-08-25",
+      category: "News Articles",
+      slug: "young-leader-statement-gbv",
+      externalUrl: "https://brave-girl.org/?p=5555"
+    },
+    {
+      id: 22,
+      title: "Interview with Audery February by Traci Hurling",
+      excerpt: "Traci Hurling interviewed Audery February, as part of BRAVE Rock Girl's women's month focus on inspirational women, both are BRAVE Senior Leaders.",
+      content: "Traci Hurling interviewed Audery February, as part of BRAVE Rock Girl's women's month focus on inspirational women, both are BRAVE Senior Leaders. Audery February joined BRAVE 8 years ago at the age of 14. She is a registered tour guide for Escape+Explore, a Cape Town tourism company and the 2020 winner of the Rise Africa award for Up-and-Coming Rising Star at the We Are Africa gathering.",
+      author: "Traci Hurling",
+      date: "2021-08-24",
+      category: "News Articles",
+      slug: "interview-audery-february",
+      externalUrl: "https://brave-girl.org/?p=5572"
+    },
+    {
+      id: 23,
+      title: "Interview with Mary Magdalene Tal by Ameera Allie",
+      excerpt: "Ameera Allie, BRAVE Senior Leader, interviewed Mary Magdalene Tal as part of BRAVE Rock Girl's women's month focus on inspirational women.",
+      content: "Ameera Allie, BRAVE Senior Leader, interviewed Mary Magdalene Tal as part of BRAVE Rock Girl's women's month focus on inspirational women. Mary, a compassionate, dedicated woman who advocates for human rights and a seeker for justice for all humankind. Mary Tal is the founder and Executive Director of Whole World Women Association, an organization that aims to create safe and nurturing spaces for refugee and migrant women.",
+      author: "Ameera Allie",
+      date: "2021-08-19",
+      category: "News Articles",
+      slug: "interview-mary-magdalene-tal",
+      externalUrl: "https://brave-girl.org/?p=5567"
+    },
+    {
+      id: 24,
+      title: "BRAVE Stories: Conquering Faded Fears, Learning from Bob the Turtle, and Facing Oppressive Realities",
+      excerpt: "\"Your Respect is My Strength\" - BRAVE Rock Girl stories from the road of adventure, resilience, and impact.",
+      content: "\"Your Respect is My Strength\" By Isis Amusa, United States BRAVE Rock Girl. It's 7:30 AM, 1:30 AM in the United States. I should be in bed, but I'm here, I'm finally here. Soon after jumping off the bus, we all gather around a bench made by Rock Girl BRAVE in previous years. It reads, \"Your Respect is My Strength\" and \"You Strike a Woman, You Strike a Rock.\"",
+      author: "BRAVE Team",
+      date: "2018-07-23",
+      category: "News Articles",
+      slug: "brave-stories-conquering-fears",
+      externalUrl: "https://brave-girl.org/?p=5467"
+    },
+    {
+      id: 25,
+      title: "BRAVE Fifth Annual Road Trip",
+      excerpt: "We just kicked off our fifth BRAVE Road Trip! This year we bring girls from three countries: USA, Tanzania and South Africa.",
+      content: "We just kicked off our fifth BRAVE Road Trip! This year we bring girls from three countries; USA, Tanzania and South Africa. The girls will surf with other girls from Masiphumele, sleep under the stars in the Cederberg, explore the trails and whales at De Hoop, and meet and interview inspiring girls and iconic women leaders along the way. Trained as youth reporters, filmmakers and photographers, the girls document their journey.",
+      author: "BRAVE Team",
+      date: "2018-07-19",
+      category: "News Articles",
+      slug: "brave-fifth-annual-road-trip",
+      externalUrl: "https://brave-girl.org/BRAVE_Fifth_Annual_Road_Trip"
+    },
+    {
+      id: 26,
+      title: "BRAVE partners with Escape+Explore at We Are Africa",
+      excerpt: "BRAVE Rock Girl Audery February was selected as the first BRAVE Adventure Guide to train full-time with Escape+Explore adventure travel company.",
+      content: "BRAVE Rock Girl Audery February was selected as the first BRAVE Adventure Guide to train full-time with Escape+Explore adventure travel company during the recent We Are Africa conference. Audery led travel experts and journalists from around the world up Table Mountain for a sunrise concert, on stand up paddle boards for morning yoga, and around the Cape Peninsula in the BRAVE mobile studio.",
+      author: "BRAVE Team",
+      date: "2018-05-31",
+      category: "News Articles",
+      slug: "brave-escape-explore-we-are-africa",
+      externalUrl: "https://brave-girl.org/?p=5130"
+    },
+    {
+      id: 27,
+      title: "BRAVE Rock Girl alums leading the way",
+      excerpt: "In late May, four graduates of BRAVE began teaching after school Rock Girl workshops to the next generation of girl leaders.",
+      content: "In late May, four graduates of BRAVE began teaching after school Rock Girl workshops to the next generation of girl leaders. Lee-Anne Jenkins, Kelly Petersen, Ferlin du Preez, and Audery February are inspiring 40 girls between the ages of 10-13 to follow in their footsteps, ensuring that they know how to stay safe and healthy, speak up, and stay in school.",
+      author: "BRAVE Team",
+      date: "2018-05-31",
+      category: "News Articles",
+      slug: "brave-alums-leading-way",
+      externalUrl: "https://brave-girl.org/?p=5127"
+    },
+    {
+      id: 28,
+      title: "BRAVE IN THE NEWS",
+      excerpt: "BRAVE trains girls to become leaders who speak up and demand change. As youth reporters, the girls document their own stories.",
+      content: "BRAVE trains girls to become leaders who speak up and demand change. As youth reporters, the girls document their own stories, and record other girls' stories to advocate for solutions to the challenges they face, including gangsterism, sexual violence, lack of sanitation, poor reproductive health care, HIV-AIDS, and teen pregnancy. The BRAVE Road Trips resonate with people across South Africa, and the globe.",
+      author: "BRAVE Team",
+      date: "2018-05-31",
+      category: "News Articles",
+      slug: "brave-in-the-news",
+      externalUrl: "https://brave-girl.org/?p=5110"
+    },
+    {
+      id: 29,
+      title: "Stories from the road of adventure, resilience, and impact",
+      excerpt: "BRAVE was founded by a group of ten year old girls from one of the most dangerous communities in Africa.",
+      content: "Stories from the road of adventure, resilience, and impact. BRAVE was founded by a group of ten year old girls from one of the most dangerous communities in Africa who experienced gang violence, poverty, sexual assault, lack of opportunities, and entrenched gender inequality every day. Unable to participate in a running program after school, they decided to create their own safe space, then start exploring their world.",
+      author: "BRAVE Team",
+      date: "2018-05-31",
+      category: "News Articles",
+      slug: "stories-from-the-road",
+      externalUrl: "https://brave-girl.org/?p=5108"
+    },
+    {
+      id: 30,
+      title: "'Rock Girls' exchange messages of hope",
+      excerpt: "A message of hope from one distraught community to another was exchanged when 12 girls from the Cape Flats visited Bredasdorp for Youth Day.",
+      content: "A message of hope from one distraught community to another was exchanged when 12 girls from the Cape Flats visited Bredasdorp for Youth Day. The Rock Girls brought their stories of resilience and courage, exchanging messages of solidarity and hope with young people facing similar challenges in another community.",
+      author: "BRAVE Team",
+      date: "2018-05-22",
+      category: "News Articles",
+      slug: "rock-girls-messages-hope",
+      externalUrl: "https://brave-girl.org/?p=4614"
+    },
   ];
 
   const categories = ["All", "News Articles", "Uncategorized"];
