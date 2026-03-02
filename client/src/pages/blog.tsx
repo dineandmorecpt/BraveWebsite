@@ -21,6 +21,7 @@ import conservationPhoto from "@assets/IMG_0864-scaled_1772459447459.jpg";
 import amahnGradPhoto from "@assets/Amahn_1772459670911.jpeg";
 import girlsResilientPhoto from "@assets/Girls-should-have-the-right-to-become-resilient-bright-inquisi_1772463816673.png";
 import powerOfListeningPhoto from "@assets/THE-POWER-OF-LISTENING_1772465797733.png";
+import saFlagPhoto from "@assets/IMG-20220427-WA0001-3_1772465979943.jpg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -200,6 +201,7 @@ export default function Blog() {
       author: "BRAVE Team",
       date: "2022-04-27",
       category: "News Articles",
+      image: saFlagPhoto,
       slug: "reflections-freedom-28-years",
       externalUrl: "https://brave-girl.org/?p=5627"
     },
