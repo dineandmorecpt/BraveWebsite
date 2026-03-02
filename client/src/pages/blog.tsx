@@ -94,7 +94,8 @@ export default function Blog() {
       date: "2023-06-01",
       category: "News Articles",
       image: tamiaPhoto,
-      slug: "soul-fighting-freedom-day"
+      slug: "soul-fighting-freedom-day",
+      externalUrl: "https://brave-girl.org/?p=5696"
     },
     {
       id: 7,
