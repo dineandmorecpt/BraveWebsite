@@ -33,6 +33,7 @@ import auderyInterviewPhoto from "@assets/20210206_150839-scaled_1772467539294.j
 import ameeraPhoto from "@assets/Ameera_Allie_1772467760842.jpeg";
 import isisPhoto from "@assets/Copy-of-Isis_1772468018746.jpg";
 import roadTripBusPhoto from "@assets/c22746db-d5ce-4d47-90dc-1d8c1c6bcdde_1772468209568.jpg";
+import auderyProfilePhoto from "@assets/Audery_profile_1772468407396.jpeg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -360,6 +361,7 @@ export default function Blog() {
       author: "BRAVE Team",
       date: "2018-05-31",
       category: "News Articles",
+      image: auderyProfilePhoto,
       slug: "brave-escape-explore-we-are-africa",
       externalUrl: "https://brave-girl.org/?p=5130"
     },
