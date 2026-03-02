@@ -27,6 +27,7 @@ import theslinPhoto from "@assets/Theslin_Liebenberg_1772466360192.jpeg";
 import fairozaPhoto from "@assets/IMG-20210327-WA0010_1772466513632.jpg";
 import mountainTopPhoto from "@assets/20201016_072001-scaled_1772466670043.jpg";
 import patsyPhoto from "@assets/IMG-20191111-WA0045_1772466834267.jpg";
+import michePhoto from "@assets/Miche_Williams__1772467096889.jpeg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -280,6 +281,7 @@ export default function Blog() {
       author: "BRAVE Team",
       date: "2021-09-03",
       category: "News Articles",
+      image: michePhoto,
       slug: "manenberg-to-uwc",
       externalUrl: "https://brave-girl.org/?p=5582"
     },
