@@ -69,7 +69,8 @@ export default function Blog() {
       date: "2023-09-27",
       category: "News Articles",
       image: traciPhoto2,
-      slug: "heritage-housing-apartheid-infrastructure"
+      slug: "heritage-housing-apartheid-infrastructure",
+      externalUrl: "https://brave-girl.org/?p=5709"
     },
     {
       id: 5,
