@@ -17,6 +17,7 @@ import tamiaPhoto from "@assets/Tamia_Hendricks_1772453013575.jpeg";
 import freedomDayImg from "@assets/freedom-day-image_1772453585287.jpeg";
 import amahnPhoto from "@assets/Amahn_Heuvel_Alumni_jpg_1772453975792.jpeg";
 import chelseaPhoto from "@assets/BRAVE-Chelsea_1772456901095.png";
+import conservationPhoto from "@assets/IMG_0864-scaled_1772459447459.jpg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -146,6 +147,7 @@ export default function Blog() {
       author: "BRAVE Team",
       date: "2022-10-07",
       category: "News Articles",
+      image: conservationPhoto,
       slug: "celebrating-girls-in-conservation",
       externalUrl: "https://brave-girl.org/?p=5669"
     },
