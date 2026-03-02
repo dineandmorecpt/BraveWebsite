@@ -11,6 +11,7 @@ import communityVoices from "@assets/radical-meetup-3.jpg";
 import traciPhoto from "@assets/Traci_Hurling_(2)_1772449403304.jpeg";
 import shainaPhoto from "@assets/Shaina_Kemp_(2)_1772449881132.jpeg";
 import traciPhoto2 from "@assets/Traci_Hurling_(2)_1772450289626.jpeg";
+import veronicaPhoto from "@assets/Veronica_Adams_1772450461026.jpeg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -52,7 +53,7 @@ export default function Blog() {
       author: "Community Worker",
       date: "2023-11-27",
       category: "Uncategorized",
-      image: "/attached_assets/portrait-3.jpg",
+      image: veronicaPhoto,
       slug: "reflection-gang-violence"
     },
     {
