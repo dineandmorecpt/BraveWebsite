@@ -13,6 +13,7 @@ import shainaPhoto from "@assets/Shaina_Kemp_(2)_1772449881132.jpeg";
 import traciPhoto2 from "@assets/Traci_Hurling_(2)_1772450289626.jpeg";
 import veronicaPhoto from "@assets/Veronica_Adams_1772450461026.jpeg";
 import traciPhoto3 from "@assets/Traci_Hurling_(2)_1772450670369.jpeg";
+import tamiaPhoto from "@assets/Tamia_Hendricks_1772453013575.jpeg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -92,7 +93,7 @@ export default function Blog() {
       author: "Youth Reporter",
       date: "2023-06-01",
       category: "News Articles",
-      image: "/attached_assets/portrait-6.jpg",
+      image: tamiaPhoto,
       slug: "soul-fighting-freedom-day"
     },
     {
