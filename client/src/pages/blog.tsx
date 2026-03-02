@@ -19,6 +19,7 @@ import amahnPhoto from "@assets/Amahn_Heuvel_Alumni_jpg_1772453975792.jpeg";
 import chelseaPhoto from "@assets/BRAVE-Chelsea_1772456901095.png";
 import conservationPhoto from "@assets/IMG_0864-scaled_1772459447459.jpg";
 import amahnGradPhoto from "@assets/Amahn_1772459670911.jpeg";
+import girlsResilientPhoto from "@assets/Girls-should-have-the-right-to-become-resilient-bright-inquisi_1772463816673.png";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -172,6 +173,8 @@ export default function Blog() {
       author: "BRAVE Team",
       date: "2022-06-03",
       category: "News Articles",
+      image: girlsResilientPhoto,
+      containImage: true,
       slug: "open-letter-brave-parents",
       externalUrl: "https://brave-girl.org/?p=5640"
     },
