@@ -29,6 +29,7 @@ import mountainTopPhoto from "@assets/20201016_072001-scaled_1772466670043.jpg";
 import patsyPhoto from "@assets/IMG-20191111-WA0045_1772466834267.jpg";
 import michePhoto from "@assets/Miche_Williams__1772467096889.jpeg";
 import michePhoto2 from "@assets/Miche_Williams__1772467395837.jpeg";
+import auderyInterviewPhoto from "@assets/20210206_150839-scaled_1772467539294.jpg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -306,6 +307,7 @@ export default function Blog() {
       author: "Traci Hurling",
       date: "2021-08-24",
       category: "News Articles",
+      image: auderyInterviewPhoto,
       slug: "interview-audery-february",
       externalUrl: "https://brave-girl.org/?p=5572"
     },
