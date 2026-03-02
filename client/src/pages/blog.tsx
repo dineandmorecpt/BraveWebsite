@@ -308,6 +308,7 @@ export default function Blog() {
       date: "2021-08-24",
       category: "News Articles",
       image: auderyInterviewPhoto,
+      containImage: true,
       slug: "interview-audery-february",
       externalUrl: "https://brave-girl.org/?p=5572"
     },
