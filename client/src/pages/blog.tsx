@@ -268,6 +268,7 @@ export default function Blog() {
       date: "2021-09-10",
       category: "News Articles",
       image: patsyPhoto,
+      containImage: true,
       slug: "interview-patsy-daniels",
       externalUrl: "https://brave-girl.org/?p=5588"
     },
