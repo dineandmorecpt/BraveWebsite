@@ -135,7 +135,8 @@ export default function Blog() {
       category: "News Articles",
       image: chelseaPhoto,
       slug: "donate-to-educate",
-      containImage: true
+      containImage: true,
+      externalUrl: "https://brave-girl.org/?p=5674"
     },
     {
       id: 10,
