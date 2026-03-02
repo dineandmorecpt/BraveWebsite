@@ -32,6 +32,7 @@ import michePhoto2 from "@assets/Miche_Williams__1772467395837.jpeg";
 import auderyInterviewPhoto from "@assets/20210206_150839-scaled_1772467539294.jpg";
 import ameeraPhoto from "@assets/Ameera_Allie_1772467760842.jpeg";
 import isisPhoto from "@assets/Copy-of-Isis_1772468018746.jpg";
+import roadTripBusPhoto from "@assets/c22746db-d5ce-4d47-90dc-1d8c1c6bcdde_1772468209568.jpg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -347,6 +348,7 @@ export default function Blog() {
       author: "BRAVE Team",
       date: "2018-07-19",
       category: "News Articles",
+      image: roadTripBusPhoto,
       slug: "brave-fifth-annual-road-trip",
       externalUrl: "https://brave-girl.org/BRAVE_Fifth_Annual_Road_Trip"
     },
