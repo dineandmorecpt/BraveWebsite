@@ -57,7 +57,8 @@ export default function Blog() {
       date: "2023-11-27",
       category: "Uncategorized",
       image: veronicaPhoto,
-      slug: "reflection-gang-violence"
+      slug: "reflection-gang-violence",
+      externalUrl: "https://brave-girl.org/?p=5718"
     },
     {
       id: 4,
