@@ -14,6 +14,7 @@ import traciPhoto2 from "@assets/Traci_Hurling_(2)_1772450289626.jpeg";
 import veronicaPhoto from "@assets/Veronica_Adams_1772450461026.jpeg";
 import traciPhoto3 from "@assets/Traci_Hurling_(2)_1772450670369.jpeg";
 import tamiaPhoto from "@assets/Tamia_Hendricks_1772453013575.jpeg";
+import freedomDayImg from "@assets/freedom-day-image_1772453585287.jpeg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -105,7 +106,7 @@ export default function Blog() {
       author: "Youth Reporter",
       date: "2023-04-27",
       category: "Uncategorized",
-      image: "/attached_assets/portrait-7.jpg",
+      image: freedomDayImg,
       slug: "freedom-day-really-free"
     },
     {
