@@ -626,7 +626,7 @@ export default function Blog() {
                 <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
                   {filteredPosts.slice(0, visiblePosts).map((post) => (
                     <Card key={post.id} className="hover:shadow-lg transition-shadow duration-300 border-gray-200">
-                      <div className={`rounded-t-lg overflow-hidden ${post.containImage ? 'bg-red-600' : 'bg-gray-200'}`} style={{ aspectRatio: '4/3' }}>
+                      <div className={`rounded-t-lg overflow-hidden ${post.containImage ? 'bg-white' : 'bg-gray-200'}`} style={{ aspectRatio: '4/3' }}>
                         <img 
                           src={post.image} 
                           alt={post.title}
@@ -799,7 +799,7 @@ export default function Blog() {
                     </Badge>
                   </div>
                 </DialogHeader>
-                <div className={`rounded-lg overflow-hidden mb-6 ${blogPosts.find(post => post.id === selectedPost)?.containImage ? 'bg-red-600' : 'bg-gray-200'}`} style={{ aspectRatio: '4/3' }}>
+                <div className={`rounded-lg overflow-hidden mb-6 ${blogPosts.find(post => post.id === selectedPost)?.containImage ? 'bg-white' : 'bg-gray-200'}`} style={{ aspectRatio: '4/3' }}>
                   <img 
                     src={blogPosts.find(post => post.id === selectedPost)?.image} 
                     alt={blogPosts.find(post => post.id === selectedPost)?.title}
