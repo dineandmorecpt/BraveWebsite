@@ -38,6 +38,7 @@ import alumsPhoto from "@assets/Unknown_1772468665392.jpeg";
 import braveNewsPhoto from "@assets/189537_373818706020764_429577697_n_1772469148544.jpg";
 import storiesFromRoadPhoto from "@assets/13001294_991832724219356_5573586209174522953_n_1772469339048.jpg";
 import rockGirlsPhoto from "@assets/Group-1_1772469561964.jpg";
+import braveLogo from "@assets/brave-logo-teal.png";
 import micheVideoPhoto from "@assets/Miche_Williams__1772469721400.jpeg";
 import auderyVideoPhoto from "@assets/20210206_150839-scaled_1772469947523.jpg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
@@ -131,7 +132,7 @@ export default function Blog() {
       author: "Youth Reporter",
       date: "2023-04-27",
       category: "Uncategorized",
-      image: freedomDayImg,
+      image: braveLogo,
       slug: "freedom-day-really-free",
       containImage: true,
       externalUrl: "https://brave-girl.org/?p=5691"
@@ -156,7 +157,7 @@ export default function Blog() {
       author: "BRAVE Team",
       date: "2022-12-02",
       category: "News Articles",
-      image: chelseaPhoto,
+      image: braveLogo,
       slug: "donate-to-educate",
       containImage: true,
       externalUrl: "https://brave-girl.org/?p=5674"
@@ -193,7 +194,7 @@ export default function Blog() {
       author: "BRAVE Team",
       date: "2022-06-03",
       category: "News Articles",
-      image: girlsResilientPhoto,
+      image: braveLogo,
       containImage: true,
       slug: "open-letter-brave-parents",
       externalUrl: "https://brave-girl.org/?p=5640"
@@ -206,7 +207,7 @@ export default function Blog() {
       author: "BRAVE Team",
       date: "2022-05-13",
       category: "News Articles",
-      image: powerOfListeningPhoto,
+      image: braveLogo,
       containImage: true,
       slug: "power-of-listening",
       externalUrl: "https://brave-girl.org/?p=5634"
@@ -219,7 +220,8 @@ export default function Blog() {
       author: "BRAVE Team",
       date: "2022-04-27",
       category: "News Articles",
-      image: saFlagPhoto,
+      image: braveLogo,
+      containImage: true,
       slug: "reflections-freedom-28-years",
       externalUrl: "https://brave-girl.org/?p=5627"
     },
@@ -231,7 +233,7 @@ export default function Blog() {
       author: "BRAVE Team",
       date: "2022-01-14",
       category: "News Articles",
-      image: strikeAWomanPhoto,
+      image: braveLogo,
       containImage: true,
       slug: "fly-high-angel",
       externalUrl: "https://brave-girl.org/?p=5620"
