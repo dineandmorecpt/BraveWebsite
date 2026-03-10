@@ -8,6 +8,39 @@ import { useState } from 'react';
 // BRAVE storytelling photos
 import storytelling from "@assets/portrait-2.jpg";
 import communityVoices from "@assets/radical-meetup-3.jpg";
+import traciPhoto from "@assets/Traci_Hurling_(2)_1772449403304.jpeg";
+import shainaPhoto from "@assets/Shaina_Kemp_(2)_1772449881132.jpeg";
+import traciPhoto2 from "@assets/Traci_Hurling_(2)_1772450289626.jpeg";
+import veronicaPhoto from "@assets/Veronica_Adams_1772450461026.jpeg";
+import traciPhoto3 from "@assets/Traci_Hurling_(2)_1772450670369.jpeg";
+import tamiaPhoto from "@assets/Tamia_Hendricks_1772453013575.jpeg";
+import freedomDayImg from "@assets/freedom-day-image_1772453585287.jpeg";
+import amahnPhoto from "@assets/Amahn_Heuvel_Alumni_jpg_1772453975792.jpeg";
+import chelseaPhoto from "@assets/BRAVE-Chelsea_1772456901095.png";
+import conservationPhoto from "@assets/IMG_0864-scaled_1772459447459.jpg";
+import amahnGradPhoto from "@assets/Amahn_1772459670911.jpeg";
+import girlsResilientPhoto from "@assets/Girls-should-have-the-right-to-become-resilient-bright-inquisi_1772463816673.png";
+import powerOfListeningPhoto from "@assets/THE-POWER-OF-LISTENING_1772465797733.png";
+import saFlagPhoto from "@assets/IMG-20220427-WA0001-3_1772465979943.jpg";
+import strikeAWomanPhoto from "@assets/Strike-a-woman_1772466198775.png";
+import theslinPhoto from "@assets/Theslin_Liebenberg_1772466360192.jpeg";
+import fairozaPhoto from "@assets/IMG-20210327-WA0010_1772466513632.jpg";
+import mountainTopPhoto from "@assets/20201016_072001-scaled_1772466670043.jpg";
+import patsyPhoto from "@assets/IMG-20191111-WA0045_1772466834267.jpg";
+import michePhoto from "@assets/Miche_Williams__1772467096889.jpeg";
+import michePhoto2 from "@assets/Miche_Williams__1772467395837.jpeg";
+import auderyInterviewPhoto from "@assets/20210206_150839-scaled_1772467539294.jpg";
+import ameeraPhoto from "@assets/Ameera_Allie_1772467760842.jpeg";
+import isisPhoto from "@assets/Copy-of-Isis_1772468018746.jpg";
+import roadTripBusPhoto from "@assets/c22746db-d5ce-4d47-90dc-1d8c1c6bcdde_1772468209568.jpg";
+import auderyProfilePhoto from "@assets/Audery_profile_1772468407396.jpeg";
+import alumsPhoto from "@assets/Unknown_1772468665392.jpeg";
+import braveNewsPhoto from "@assets/189537_373818706020764_429577697_n_1772469148544.jpg";
+import storiesFromRoadPhoto from "@assets/13001294_991832724219356_5573586209174522953_n_1772469339048.jpg";
+import rockGirlsPhoto from "@assets/Group-1_1772469561964.jpg";
+import braveLogo from "@assets/brave-logo-teal.png";
+import micheVideoPhoto from "@assets/Miche_Williams__1772469721400.jpeg";
+import auderyVideoPhoto from "@assets/20210206_150839-scaled_1772469947523.jpg";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function Blog() {
@@ -27,8 +60,9 @@ export default function Blog() {
       author: "Traci Hurling",
       date: "2023-12-05",
       category: "Uncategorized",
-      image: "/attached_assets/portrait-1.jpg",
-      slug: "activism-education-knowledge-sharing"
+      image: traciPhoto,
+      slug: "activism-education-knowledge-sharing",
+      externalUrl: "https://brave-girl.org/?p=5724"
     },
     {
       id: 2,
@@ -38,8 +72,9 @@ export default function Blog() {
       author: "Shaina Kemp",
       date: "2023-11-29",
       category: "Uncategorized",
-      image: "/attached_assets/portrait-2.jpg",
-      slug: "what-does-it-mean-to-be-woman"
+      image: shainaPhoto,
+      slug: "what-does-it-mean-to-be-woman",
+      externalUrl: "https://brave-girl.org/?p=5721"
     },
     {
       id: 3,
@@ -49,8 +84,9 @@ export default function Blog() {
       author: "Community Worker",
       date: "2023-11-27",
       category: "Uncategorized",
-      image: "/attached_assets/portrait-3.jpg",
-      slug: "reflection-gang-violence"
+      image: veronicaPhoto,
+      slug: "reflection-gang-violence",
+      externalUrl: "https://brave-girl.org/?p=5718"
     },
     {
       id: 4,
@@ -60,8 +96,9 @@ export default function Blog() {
       author: "Traci Hurling",
       date: "2023-09-27",
       category: "News Articles",
-      image: "/attached_assets/portrait-4.jpg",
-      slug: "heritage-housing-apartheid-infrastructure"
+      image: traciPhoto2,
+      slug: "heritage-housing-apartheid-infrastructure",
+      externalUrl: "https://brave-girl.org/?p=5709"
     },
     {
       id: 5,
@@ -71,8 +108,9 @@ export default function Blog() {
       author: "Traci Hurling",
       date: "2023-08-09",
       category: "News Articles",
-      image: "/attached_assets/portrait-5.jpg",
-      slug: "national-womens-day-2023-sports"
+      image: traciPhoto3,
+      slug: "national-womens-day-2023-sports",
+      externalUrl: "https://brave-girl.org/?p=5702"
     },
     {
       id: 6,
@@ -82,8 +120,9 @@ export default function Blog() {
       author: "Youth Reporter",
       date: "2023-06-01",
       category: "News Articles",
-      image: "/attached_assets/portrait-6.jpg",
-      slug: "soul-fighting-freedom-day"
+      image: tamiaPhoto,
+      slug: "soul-fighting-freedom-day",
+      externalUrl: "https://brave-girl.org/?p=5696"
     },
     {
       id: 7,
@@ -93,8 +132,10 @@ export default function Blog() {
       author: "Youth Reporter",
       date: "2023-04-27",
       category: "Uncategorized",
-      image: "/attached_assets/portrait-7.jpg",
-      slug: "freedom-day-really-free"
+      image: braveLogo,
+      slug: "freedom-day-really-free",
+      containImage: true,
+      externalUrl: "https://brave-girl.org/?p=5691"
     },
     {
       id: 8,
@@ -104,8 +145,9 @@ export default function Blog() {
       author: "Youth Reporter",
       date: "2022-12-10",
       category: "News Articles",
-      image: "/attached_assets/portrait-featured.jpg",
-      slug: "because-i-am-woman"
+      image: amahnPhoto,
+      slug: "because-i-am-woman",
+      externalUrl: "https://brave-girl.org/?p=5678"
     },
     {
       id: 9,
@@ -115,45 +157,273 @@ export default function Blog() {
       author: "BRAVE Team",
       date: "2022-12-02",
       category: "News Articles",
-      image: "/attached_assets/group-portrait.jpg",
-      slug: "donate-to-educate"
+      image: braveLogo,
+      slug: "donate-to-educate",
+      containImage: true,
+      externalUrl: "https://brave-girl.org/?p=5674"
     },
     {
       id: 10,
-      title: "BRAVE Road Trip 2023: Journey of Discovery",
-      excerpt: "Our annual road trip takes girls beyond their communities to explore new opportunities, cultures, and experiences that broaden their horizons.",
-      content: "The BRAVE Road Trip 2023 was an incredible journey of discovery and empowerment. Taking 20 girls from Manenberg on a week-long adventure across South Africa, we visited universities, met inspiring women leaders, and explored cultural sites that connected our girls to their heritage. From the mountains of the Drakensberg to the beaches of the Eastern Cape, each destination offered new learning opportunities and experiences that many of our girls had never had before. The road trip is more than just travel - it's about expanding minds, building confidence, and showing girls that the world is full of possibilities. Through these experiences, our girls return home with new perspectives, bigger dreams, and the courage to pursue them.",
-      author: "Road Trip Team",
-      date: "2023-07-15",
-      category: "Travel",
-      image: "/attached_assets/microadventure-1.jpg",
-      slug: "brave-road-trip-2023"
+      title: "Celebrating Girls in Conservation",
+      excerpt: "Brave Rock Girl (BRAVE) inspires and empowers girl leaders and its Daring Disa / Girls in Conservation (DDP) programme is one of the ways it does so.",
+      content: "Brave Rock Girl (BRAVE) inspires and empowers girl leaders and its Daring Disa / Girls in Conservation (DDP) programme is one of the ways it does so. Twenty-two high school girls graduated from the programme, celebrating their learning experiences and the positive impact of conservation education. Through hands-on activities in nature, the girls developed leadership skills, environmental awareness, and a deeper connection to the natural world around them.",
+      author: "BRAVE Team",
+      date: "2022-10-07",
+      category: "News Articles",
+      image: conservationPhoto,
+      slug: "celebrating-girls-in-conservation",
+      externalUrl: "https://brave-girl.org/?p=5669"
     },
     {
       id: 11,
-      title: "Leadership Workshop: Finding Your Voice",
-      excerpt: "Our monthly leadership workshops focus on developing communication skills, confidence, and the tools girls need to become effective leaders.",
-      content: "The 'Finding Your Voice' leadership workshop was one of our most powerful sessions this year. Over 30 girls participated in activities designed to build their confidence in public speaking, assertive communication, and leadership presence. Through role-playing exercises, group discussions, and personal reflection, participants learned to articulate their thoughts clearly and stand up for their beliefs. The workshop also covered topics like conflict resolution, team building, and community organizing. Many participants said this workshop helped them find the courage to speak up in school, at home, and in their communities. These skills are essential for developing the next generation of girl leaders who will create positive change in their communities.",
-      author: "BRAVE Facilitators",
-      date: "2023-06-20",
-      category: "Workshops",
-      image: "/attached_assets/radical-meetup-1.jpg",
-      slug: "leadership-workshop-finding-voice"
+      title: "Women's month: We Are Stronger Together",
+      excerpt: "It is the month of August when South Africa commemorates the women who fought for our rights in the face of racism.",
+      content: "It is the month of August when South Africa commemorates the women who fought for our rights in the face of racism. Women's Month is a time to reflect on the progress we have made and the challenges that remain. Together, we are stronger - when women support each other, we create unstoppable forces for change in our communities and beyond.",
+      author: "BRAVE Team",
+      date: "2022-09-01",
+      category: "News Articles",
+      image: amahnGradPhoto,
+      slug: "womens-month-stronger-together",
+      externalUrl: "https://brave-girl.org/?p=5646"
     },
     {
       id: 12,
-      title: "Digital Storytelling Workshop Series",
-      excerpt: "Teaching girls to document their own stories through photography, video, and digital media to amplify their voices and experiences.",
-      content: "Our Digital Storytelling Workshop Series has been transformative for participants, teaching them to use technology as a tool for advocacy and self-expression. Over six sessions, girls learned photography basics, video editing, social media strategy, and how to craft compelling narratives. Each participant created their own digital story project, focusing on issues important to them - from education access to community safety. The workshop series culminated in a showcase where girls presented their projects to families and community members. These digital storytelling skills empower our participants to become youth reporters and advocates, sharing their experiences and perspectives with wider audiences through various media platforms.",
-      author: "Media Team",
-      date: "2023-05-10",
-      category: "Workshops", 
-      image: "/attached_assets/portrait-6.jpg",
-      slug: "digital-storytelling-workshops"
-    }
+      title: "Open Letter to Brave Rock Girl Parents",
+      excerpt: "Dear Parents, It is with a heavy heart and hope for the future that I write to you today.",
+      content: "Dear Parents, It is with a heavy heart and hope for the future that I write to you today. As we navigate the challenges facing our community, we want you to know that BRAVE remains committed to supporting your daughters and your families. Together, we will continue to create safe spaces and opportunities for our girls to grow, learn, and lead.",
+      author: "BRAVE Team",
+      date: "2022-06-03",
+      category: "News Articles",
+      image: braveLogo,
+      containImage: true,
+      slug: "open-letter-brave-parents",
+      externalUrl: "https://brave-girl.org/?p=5640"
+    },
+    {
+      id: 13,
+      title: "The Power of Listening",
+      excerpt: "We all experience days where we feel tired, drained, mentally exhausted and if that's not enough you have to balance work and your personal life.",
+      content: "We all experience days where we feel tired, drained, mentally exhausted and if that's not enough you have to balance work and your personal life and sometimes it becomes too much to deal with. The power of listening - truly listening - can make all the difference. When someone takes the time to hear your story, to understand your struggles, it creates a connection that heals and empowers.",
+      author: "BRAVE Team",
+      date: "2022-05-13",
+      category: "News Articles",
+      image: braveLogo,
+      containImage: true,
+      slug: "power-of-listening",
+      externalUrl: "https://brave-girl.org/?p=5634"
+    },
+    {
+      id: 14,
+      title: "Reflections on Freedom 28 years later",
+      excerpt: "The government's official statement on Freedom Day calls on South Africans to 'pull together' over the coming weeks and months to continue the fight.",
+      content: "The government's official statement on Freedom Day calls on South Africans to 'pull together' over the coming weeks and months to continue the fight against COVID-19. But 28 years after our first democratic election, we must reflect on what freedom truly means for communities like Manenberg. While we celebrate the progress made, we must also acknowledge the challenges that persist and continue working towards true liberation for all.",
+      author: "BRAVE Team",
+      date: "2022-04-27",
+      category: "News Articles",
+      image: braveLogo,
+      containImage: true,
+      slug: "reflections-freedom-28-years",
+      externalUrl: "https://brave-girl.org/?p=5627"
+    },
+    {
+      id: 15,
+      title: "Fly High Angel",
+      excerpt: "Another young woman's life was taken.",
+      content: "Another young woman's life was taken. In a community where violence claims too many lives too soon, we mourn the loss of another angel. This tribute honours her memory and calls on all of us to work towards a future where no more young lives are cut short by senseless violence.",
+      author: "BRAVE Team",
+      date: "2022-01-14",
+      category: "News Articles",
+      image: braveLogo,
+      containImage: true,
+      slug: "fly-high-angel",
+      externalUrl: "https://brave-girl.org/?p=5620"
+    },
+    {
+      id: 16,
+      title: "Solidarity in Elevating Human Dignity",
+      excerpt: "16 Days of Activism is a time when we reflect as a nation and show solidarity and join the world in calling for an end to Gender-Based Violence.",
+      content: "16 Days of Activism is a time when we reflect as a nation and show solidarity and join the world in calling for an end to Gender-Based Violence under the banner 'Orange the World: End Violence Against Women Now!' This is a critical time to raise awareness, educate our communities, and take action against the scourge of gender-based violence that affects so many women and girls.",
+      author: "BRAVE Team",
+      date: "2021-12-09",
+      category: "News Articles",
+      image: theslinPhoto,
+      slug: "solidarity-elevating-human-dignity",
+      externalUrl: "https://brave-girl.org/?p=5611"
+    },
+    {
+      id: 17,
+      title: "Ending Violence against Women and Girls",
+      excerpt: "Hi my name Fairoza Alia Gennison, 16 years old.",
+      content: "Hi my name Fairoza Alia Gennison, 16 years old. As a young woman growing up in our community, I have witnessed the devastating impact of violence against women and girls. It is time for us to speak up, stand together, and demand an end to all forms of violence. Every girl deserves to feel safe in her home, school, and community.",
+      author: "Fairoza Alia Gennison",
+      date: "2021-12-08",
+      category: "News Articles",
+      image: fairozaPhoto,
+      slug: "ending-violence-women-girls",
+      externalUrl: "https://brave-girl.org/?p=5608"
+    },
+    {
+      id: 18,
+      title: "Blinded By Love Yet Scattered In Pieces",
+      excerpt: "Blinded by love and scattered in pieces.",
+      content: "Blinded by love and scattered in pieces. This powerful piece explores the complex realities of relationships, love, and loss experienced by young women in our community. Through honest storytelling, we shed light on the emotional journeys that shape our lives and the strength we find to pick up the pieces and move forward.",
+      author: "Youth Reporter",
+      date: "2021-11-29",
+      category: "News Articles",
+      image: mountainTopPhoto,
+      slug: "blinded-by-love-scattered-pieces",
+      externalUrl: "https://brave-girl.org/?p=5600"
+    },
+    {
+      id: 19,
+      title: "Interview with Patsy Daniels by Audery February",
+      excerpt: "Audery February, BRAVE Senior Leader, interviewed Patsy Daniels as part of BRAVE's Women's month focus on inspirational women.",
+      content: "Audery February, BRAVE Senior Leader, interviewed Patsy Daniels as part of BRAVE's Women's month focus on inspirational women. Patsy Daniels shares her journey, the challenges she has overcome, and her advice for young women who aspire to make a difference in their communities.",
+      author: "Audery February",
+      date: "2021-09-10",
+      category: "News Articles",
+      image: patsyPhoto,
+      containImage: true,
+      slug: "interview-patsy-daniels",
+      externalUrl: "https://brave-girl.org/?p=5588"
+    },
+    {
+      id: 20,
+      title: "From Manenberg to University of the Western Cape",
+      excerpt: "As we come to the end of women's month, we reflect on why this month is so detrimental for all women and girls.",
+      content: "As we come to the end of women's month, we reflect on why this month is so detrimental for all women and girls. This story follows the inspiring journey of a young woman from Manenberg who made it to the University of the Western Cape, proving that with determination and support, girls from our community can achieve their academic dreams.",
+      author: "BRAVE Team",
+      date: "2021-09-03",
+      category: "News Articles",
+      image: michePhoto,
+      slug: "manenberg-to-uwc",
+      externalUrl: "https://brave-girl.org/?p=5582"
+    },
+    {
+      id: 21,
+      title: "A Young Leader pens a powerful statement on Gender-Based Violence in South Africa",
+      excerpt: "Imagine not being able to take a morning run, not being able to wear your favourite shirt, not being able to go to the post office.",
+      content: "Imagine not being able to take a morning run, not being able to wear your favourite shirt, not being able to go to the post office. Imagine not being able to live freely and always feel confined because your body and its politics are those of others. Now imagine being a woman in South Africa. For centuries, women in this country have fought for their seat at the table, and yet we continue to face unimaginable challenges.",
+      author: "Youth Reporter",
+      date: "2021-08-25",
+      category: "News Articles",
+      image: michePhoto2,
+      slug: "young-leader-statement-gbv",
+      externalUrl: "https://brave-girl.org/?p=5555"
+    },
+    {
+      id: 22,
+      title: "Interview with Audery February by Traci Hurling",
+      excerpt: "Traci Hurling interviewed Audery February, as part of BRAVE Rock Girl's women's month focus on inspirational women, both are BRAVE Senior Leaders.",
+      content: "Traci Hurling interviewed Audery February, as part of BRAVE Rock Girl's women's month focus on inspirational women, both are BRAVE Senior Leaders. Audery February joined BRAVE 8 years ago at the age of 14. She is a registered tour guide for Escape+Explore, a Cape Town tourism company and the 2020 winner of the Rise Africa award for Up-and-Coming Rising Star at the We Are Africa gathering.",
+      author: "Traci Hurling",
+      date: "2021-08-24",
+      category: "News Articles",
+      image: auderyInterviewPhoto,
+      containImage: true,
+      slug: "interview-audery-february",
+      externalUrl: "https://brave-girl.org/?p=5572"
+    },
+    {
+      id: 23,
+      title: "Interview with Mary Magdalene Tal by Ameera Allie",
+      excerpt: "Ameera Allie, BRAVE Senior Leader, interviewed Mary Magdalene Tal as part of BRAVE Rock Girl's women's month focus on inspirational women.",
+      content: "Ameera Allie, BRAVE Senior Leader, interviewed Mary Magdalene Tal as part of BRAVE Rock Girl's women's month focus on inspirational women. Mary, a compassionate, dedicated woman who advocates for human rights and a seeker for justice for all humankind. Mary Tal is the founder and Executive Director of Whole World Women Association, an organization that aims to create safe and nurturing spaces for refugee and migrant women.",
+      author: "Ameera Allie",
+      date: "2021-08-19",
+      category: "News Articles",
+      image: ameeraPhoto,
+      containImage: true,
+      slug: "interview-mary-magdalene-tal",
+      externalUrl: "https://brave-girl.org/?p=5567"
+    },
+    {
+      id: 24,
+      title: "BRAVE Stories: Conquering Faded Fears, Learning from Bob the Turtle, and Facing Oppressive Realities",
+      excerpt: "\"Your Respect is My Strength\" - BRAVE Rock Girl stories from the road of adventure, resilience, and impact.",
+      content: "\"Your Respect is My Strength\" By Isis Amusa, United States BRAVE Rock Girl. It's 7:30 AM, 1:30 AM in the United States. I should be in bed, but I'm here, I'm finally here. Soon after jumping off the bus, we all gather around a bench made by Rock Girl BRAVE in previous years. It reads, \"Your Respect is My Strength\" and \"You Strike a Woman, You Strike a Rock.\"",
+      author: "BRAVE Team",
+      date: "2018-07-23",
+      category: "News Articles",
+      image: isisPhoto,
+      slug: "brave-stories-conquering-fears",
+      externalUrl: "https://brave-girl.org/?p=5467"
+    },
+    {
+      id: 25,
+      title: "BRAVE Fifth Annual Road Trip",
+      excerpt: "We just kicked off our fifth BRAVE Road Trip! This year we bring girls from three countries: USA, Tanzania and South Africa.",
+      content: "We just kicked off our fifth BRAVE Road Trip! This year we bring girls from three countries; USA, Tanzania and South Africa. The girls will surf with other girls from Masiphumele, sleep under the stars in the Cederberg, explore the trails and whales at De Hoop, and meet and interview inspiring girls and iconic women leaders along the way. Trained as youth reporters, filmmakers and photographers, the girls document their journey.",
+      author: "BRAVE Team",
+      date: "2018-07-19",
+      category: "News Articles",
+      image: roadTripBusPhoto,
+      slug: "brave-fifth-annual-road-trip",
+      externalUrl: "https://brave-girl.org/BRAVE_Fifth_Annual_Road_Trip"
+    },
+    {
+      id: 26,
+      title: "BRAVE partners with Escape+Explore at We Are Africa",
+      excerpt: "BRAVE Rock Girl Audery February was selected as the first BRAVE Adventure Guide to train full-time with Escape+Explore adventure travel company.",
+      content: "BRAVE Rock Girl Audery February was selected as the first BRAVE Adventure Guide to train full-time with Escape+Explore adventure travel company during the recent We Are Africa conference. Audery led travel experts and journalists from around the world up Table Mountain for a sunrise concert, on stand up paddle boards for morning yoga, and around the Cape Peninsula in the BRAVE mobile studio.",
+      author: "BRAVE Team",
+      date: "2018-05-31",
+      category: "News Articles",
+      image: auderyProfilePhoto,
+      slug: "brave-escape-explore-we-are-africa",
+      externalUrl: "https://brave-girl.org/?p=5130"
+    },
+    {
+      id: 27,
+      title: "BRAVE Rock Girl alums leading the way",
+      excerpt: "In late May, four graduates of BRAVE began teaching after school Rock Girl workshops to the next generation of girl leaders.",
+      content: "In late May, four graduates of BRAVE began teaching after school Rock Girl workshops to the next generation of girl leaders. Lee-Anne Jenkins, Kelly Petersen, Ferlin du Preez, and Audery February are inspiring 40 girls between the ages of 10-13 to follow in their footsteps, ensuring that they know how to stay safe and healthy, speak up, and stay in school.",
+      author: "BRAVE Team",
+      date: "2018-05-31",
+      category: "News Articles",
+      image: alumsPhoto,
+      slug: "brave-alums-leading-way",
+      externalUrl: "https://brave-girl.org/?p=5127"
+    },
+    {
+      id: 28,
+      title: "BRAVE IN THE NEWS",
+      excerpt: "BRAVE trains girls to become leaders who speak up and demand change. As youth reporters, the girls document their own stories.",
+      content: "BRAVE trains girls to become leaders who speak up and demand change. As youth reporters, the girls document their own stories, and record other girls' stories to advocate for solutions to the challenges they face, including gangsterism, sexual violence, lack of sanitation, poor reproductive health care, HIV-AIDS, and teen pregnancy. The BRAVE Road Trips resonate with people across South Africa, and the globe.",
+      author: "BRAVE Team",
+      date: "2018-05-31",
+      category: "News Articles",
+      image: braveNewsPhoto,
+      slug: "brave-in-the-news",
+      externalUrl: "https://brave-girl.org/?p=5110"
+    },
+    {
+      id: 29,
+      title: "Stories from the road of adventure, resilience, and impact",
+      excerpt: "BRAVE was founded by a group of ten year old girls from one of the most dangerous communities in Africa.",
+      content: "Stories from the road of adventure, resilience, and impact. BRAVE was founded by a group of ten year old girls from one of the most dangerous communities in Africa who experienced gang violence, poverty, sexual assault, lack of opportunities, and entrenched gender inequality every day. Unable to participate in a running program after school, they decided to create their own safe space, then start exploring their world.",
+      author: "BRAVE Team",
+      date: "2018-05-31",
+      category: "News Articles",
+      image: storiesFromRoadPhoto,
+      slug: "stories-from-the-road",
+      externalUrl: "https://brave-girl.org/?p=5108"
+    },
+    {
+      id: 30,
+      title: "'Rock Girls' exchange messages of hope",
+      excerpt: "A message of hope from one distraught community to another was exchanged when 12 girls from the Cape Flats visited Bredasdorp for Youth Day.",
+      content: "A message of hope from one distraught community to another was exchanged when 12 girls from the Cape Flats visited Bredasdorp for Youth Day. The Rock Girls brought their stories of resilience and courage, exchanging messages of solidarity and hope with young people facing similar challenges in another community.",
+      author: "BRAVE Team",
+      date: "2018-05-22",
+      category: "News Articles",
+      image: rockGirlsPhoto,
+      slug: "rock-girls-messages-hope",
+      externalUrl: "https://brave-girl.org/?p=4614"
+    },
   ];
 
-  const categories = ["All", "News Articles", "Travel", "Uncategorized", "Workshops"];
+  const categories = ["All", "News Articles", "Uncategorized"];
   
   const filteredPosts = selectedCategory === "All" 
     ? blogPosts 
@@ -170,7 +440,7 @@ export default function Blog() {
       title: "Miché Williams", 
       description: "A story about role models, resilience and black girl magic.",
       videoId: "fQ1Njor0TYg",
-      image: "/attached_assets/portrait-2.jpg"
+      image: micheVideoPhoto
     },
     {
       title: "Amahn Heuvel",
@@ -194,7 +464,8 @@ export default function Blog() {
       title: "Audery February",
       description: "A story about gang violence in Cape Town, and a call for peace.",
       videoId: "7YqddTcUYqo",
-      image: "/attached_assets/portrait-4.jpg"
+      image: auderyVideoPhoto,
+      imagePosition: "object-[center_25%]"
     }
   ];
 
@@ -336,7 +607,7 @@ export default function Blog() {
                           <img 
                             src={post.image} 
                             alt={post.title}
-                            className="w-16 h-12 object-cover rounded flex-shrink-0"
+                            className="w-16 h-12 object-cover object-top rounded flex-shrink-0"
                           />
                           <div>
                             <h4 className="text-sm font-medium text-gray-800 leading-tight line-clamp-2">
@@ -355,11 +626,11 @@ export default function Blog() {
                 <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
                   {filteredPosts.slice(0, visiblePosts).map((post) => (
                     <Card key={post.id} className="hover:shadow-lg transition-shadow duration-300 border-gray-200">
-                      <div className="aspect-video bg-gray-200 rounded-t-lg overflow-hidden">
+                      <div className={`rounded-t-lg overflow-hidden ${post.containImage ? 'bg-white' : 'bg-gray-200'}`} style={{ aspectRatio: '4/3' }}>
                         <img 
                           src={post.image} 
                           alt={post.title}
-                          className="w-full h-full object-cover"
+                          className={`w-full h-full ${post.containImage ? 'object-contain' : 'object-cover object-top'}`}
                         />
                       </div>
                       <CardHeader className="pb-3">
@@ -388,8 +659,12 @@ export default function Blog() {
                           variant="link" 
                           className="p-0 h-auto text-teal-600 hover:text-teal-700 font-medium"
                           onClick={() => {
-                            setSelectedPost(post.id);
-                            setIsDialogOpen(true);
+                            if (post.externalUrl) {
+                              window.open(post.externalUrl, '_blank', 'noopener,noreferrer');
+                            } else {
+                              setSelectedPost(post.id);
+                              setIsDialogOpen(true);
+                            }
                           }}
                         >
                           Read More
@@ -430,7 +705,7 @@ export default function Blog() {
                     <img 
                       src={story.image} 
                       alt={story.title}
-                      className="w-full h-full object-cover object-top"
+                      className={`w-full h-full object-cover ${story.imagePosition || 'object-top'}`}
                     />
                     <div className="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
                       <div 
@@ -524,11 +799,11 @@ export default function Blog() {
                     </Badge>
                   </div>
                 </DialogHeader>
-                <div className="aspect-video bg-gray-200 rounded-lg overflow-hidden mb-6">
+                <div className={`rounded-lg overflow-hidden mb-6 ${blogPosts.find(post => post.id === selectedPost)?.containImage ? 'bg-white' : 'bg-gray-200'}`} style={{ aspectRatio: '4/3' }}>
                   <img 
                     src={blogPosts.find(post => post.id === selectedPost)?.image} 
                     alt={blogPosts.find(post => post.id === selectedPost)?.title}
-                    className="w-full h-full object-cover"
+                    className={`w-full h-full ${blogPosts.find(post => post.id === selectedPost)?.containImage ? 'object-contain' : 'object-cover object-top'}`}
                   />
                 </div>
                 <DialogDescription className="text-base text-gray-700 leading-relaxed">

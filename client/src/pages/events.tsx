@@ -3,6 +3,7 @@ import { Calendar, MapPin, Clock } from 'lucide-react';
 import PageTransitionWrapper from "@/components/ui/page-transition-wrapper";
 
 import eventsBgImage from "@assets/events-hero-bg-new.jpg";
+import upcomingEventsPhoto from "@assets/_DSC6308_1772470407131.jpeg";
 import danceClub1 from "@assets/dance-club-1.jpg";
 import danceClub2 from "@assets/dance-club-2.jpg";
 import danceClub3 from "@assets/dance-club-3.jpg";
@@ -384,8 +385,8 @@ const Events = () => {
               <div 
                 className="h-96 lg:h-[500px] bg-cover bg-center bg-no-repeat rounded-lg shadow-lg"
                 style={{
-                  backgroundImage: `url('/attached_assets/image_1756714598367.png')`,
-                  backgroundPosition: 'center 30%'
+                  backgroundImage: `url(${upcomingEventsPhoto})`,
+                  backgroundPosition: 'center top'
                 }}
               >
                 <div className="absolute inset-0 bg-black bg-opacity-20 rounded-lg"></div>

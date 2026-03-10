@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { QuoteIcon } from "lucide-react";
 import LazyImage from "@/components/ui/lazy-image";
+import braveLogo from "@assets/brave-logo-teal.png";
 
 interface Testimonial {
   content: string;
@@ -15,19 +16,19 @@ const TestimonialsSection = () => {
       content: "Being part of BRAVE changed everything for me. Before, I didn't believe I could go to university or have a career. The mentors showed me what's possible and helped me realize my own strength. Now I'm studying education and plan to return to Manenberg as a teacher to help other girls like me.",
       name: "Sarah M.",
       role: "Program Graduate, University Student",
-      image: "/attached_assets/portrait-1.jpg"
+      image: braveLogo
     },
     {
       content: "BRAVE gave me the confidence to speak up and believe in my ideas. Through their leadership program, I discovered my voice and learned that my perspective matters. The skills I gained have helped me excel in school and take on leadership roles in my community.",
       name: "Olivia K.",
       role: "Current Program Participant",
-      image: "/attached_assets/portrait-2.jpg"
+      image: braveLogo
     },
     {
       content: "As a single mother, I've seen firsthand how BRAVE has transformed my daughter. She's more engaged in school, talks about her future with excitement, and has developed a network of supportive peers. The program has become like family to us, and I'm grateful for the positive influence they've had.",
       name: "Ruth N.",
       role: "Parent of Program Participant",
-      image: "/attached_assets/portrait-3.jpg"
+      image: braveLogo
     }
   ];
 
@@ -59,7 +60,7 @@ const TestimonialsSection = () => {
                 <LazyImage 
                   src={testimonials[activeIndex].image} 
                   alt={`${testimonials[activeIndex].name} testimonial`} 
-                  className="w-16 h-16 rounded-full object-cover object-top mr-4 ring-2 ring-brave-teal/20"
+                  className="w-16 h-16 rounded-full object-contain bg-white p-2 mr-4 ring-2 ring-brave-teal/20"
                   placeholderClassName="w-16 h-16 rounded-full bg-gray-200 animate-pulse mr-4"
                 />
                 <div className="absolute -bottom-1 -right-2 w-6 h-6 bg-gradient-to-br from-brave-teal to-brave-orange rounded-full ring-2 ring-white"></div>
